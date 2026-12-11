@@ -1,0 +1,4786 @@
+{
+  "initialized": true,
+  "sources": [
+    {
+      "id": "riken-ja",
+      "name": "理化学研究所 プレスリリース",
+      "enabled": true,
+      "genre": "science",
+      "topic": "科学 物理 生命 情報 理化学研究所",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "jaxa-ja",
+      "name": "JAXA プレスリリース",
+      "enabled": true,
+      "genre": "science",
+      "topic": "科学 宇宙 航空 JAXA",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "ndl-ja",
+      "name": "国立国会図書館 カレントアウェアネス-R",
+      "enabled": true,
+      "genre": "culture",
+      "topic": "文化 歴史 図書館 資料保存 アーカイブ",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "hf-ai",
+      "name": "Hugging Face Blog",
+      "enabled": true,
+      "genre": "ai",
+      "topic": "AI LLM エージェント",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "windows-pc",
+      "name": "Windows Experience Blog",
+      "enabled": true,
+      "genre": "pc",
+      "topic": "PC ハードウェア ソフトウェア",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "fed-economy",
+      "name": "Federal Reserve",
+      "enabled": true,
+      "genre": "economy",
+      "topic": "経済 金融 株式市場",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "un-society",
+      "name": "UN News",
+      "enabled": true,
+      "genre": "world",
+      "topic": "国際情勢 外交 政治",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "nasa-science",
+      "name": "NASA News Releases",
+      "enabled": true,
+      "genre": "science",
+      "topic": "科学 宇宙 研究",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "loc-culture",
+      "name": "Library of Congress: Timeless",
+      "enabled": true,
+      "genre": "culture",
+      "topic": "文化 芸術 歴史",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "eia-environment",
+      "name": "EIA Today in Energy",
+      "enabled": true,
+      "genre": "environment",
+      "topic": "環境 エネルギー 資源",
+      "intervalMinutes": 1440
+    }
+  ],
+  "worker": {
+    "active": false,
+    "lastSeenAt": "2026-12-06T13:05:17.042Z"
+  },
+  "notes": [
+    {
+      "id": "8efbebe2-d348-4747-bfc3-b59f7b519156",
+      "jobId": "8efbebe2-d348-4747-bfc3-b59f7b519156",
+      "title": "「2026 – A year in recap – Windows Accessibility」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-06T13:05:17.042Z",
+      "genre": "pc",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "b497f9be-efad-4801-8e76-ad09054555c5",
+      "jobId": "b497f9be-efad-4801-8e76-ad09054555c5",
+      "title": "「APOD: 2026 December 6: Parker: Sounds of the Solar Wind」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-06T09:05:15.213Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "d40ff92c-7079-482f-9004-42d66d7bf4d9",
+      "jobId": "d40ff92c-7079-482f-9004-42d66d7bf4d9",
+      "title": "「Artemis III Crew Inspects Orion」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-05T23:02:05.513Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "71f36d8c-1b34-489e-b9dd-c09e7e9b3012",
+      "jobId": "71f36d8c-1b34-489e-b9dd-c09e7e9b3012",
+      "title": "「Sols 5091-5096: The Little Camera That Could」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-05T13:00:10.406Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "3308ac40-9772-49c1-aa77-8b5828aa72ce",
+      "jobId": "3308ac40-9772-49c1-aa77-8b5828aa72ce",
+      "title": "「Federal Reserve Board announces approval of application by First Bancorp」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-05T11:03:41.815Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "a5beb699-ce4b-4acd-805c-b1da02c97f8b",
+      "jobId": "a5beb699-ce4b-4acd-805c-b1da02c97f8b",
+      "title": "「Natural gas generation set summer record as renewables gained market share」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-04T21:04:59.483Z",
+      "genre": "environment",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "a6a2625a-3794-4ade-b389-72b2e3341092",
+      "jobId": "a6a2625a-3794-4ade-b389-72b2e3341092",
+      "title": "「Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-04T06:04:43.619Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "5af81209-2ce9-421f-8c64-03dfce06e524",
+      "jobId": "5af81209-2ce9-421f-8c64-03dfce06e524",
+      "title": "「NASA Launches Foundation Model to Support Medical Research」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-02T09:11:13.732Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "1008a22f-ba46-45dd-969d-8e52637b2f1c",
+      "jobId": "1008a22f-ba46-45dd-969d-8e52637b2f1c",
+      "title": "「Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-02T09:08:09.988Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "482aec84-5fa2-413c-9b41-67349630f350",
+      "jobId": "482aec84-5fa2-413c-9b41-67349630f350",
+      "title": "「NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-30T13:28:40.803Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "d538e930-253c-4bfa-aba7-6cb2c44c8fbc",
+      "jobId": "d538e930-253c-4bfa-aba7-6cb2c44c8fbc",
+      "title": "「Alpenglow Bathes Himalayas in Gold」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-30T13:25:54.297Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "d7118294-1f2f-4f4c-9480-f6f4af8119cb",
+      "jobId": "d7118294-1f2f-4f4c-9480-f6f4af8119cb",
+      "title": "「APOD: 2026 November 30 – Supermoon Before Star Cluster」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-30T13:22:59.006Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "7d53094a-f1b6-4e34-8d5f-e0b919d3d763",
+      "jobId": "7d53094a-f1b6-4e34-8d5f-e0b919d3d763",
+      "title": "「Minutes of the Federal Open Market Committee, October 27-28, 2026」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-29T14:04:50.461Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "479c529f-a599-4c38-b1ea-5a0e3e19f9a8",
+      "jobId": "479c529f-a599-4c38-b1ea-5a0e3e19f9a8",
+      "title": "「APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-11-29T12:46:53.928Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "abd956c3-e96a-4b47-b25e-cac404c6f4d4",
+      "jobId": "abd956c3-e96a-4b47-b25e-cac404c6f4d4",
+      "title": "「NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-24T05:43:52.286Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "584fbeb8-3131-4d3f-8dc6-bfc0639b9ec7",
+      "jobId": "584fbeb8-3131-4d3f-8dc6-bfc0639b9ec7",
+      "title": "「65 Years of Human Spaceflight at NASA Johnson」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-11-22T21:05:33.103Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "e436677f-a834-44ec-8514-e1d8820e9f8d",
+      "jobId": "e436677f-a834-44ec-8514-e1d8820e9f8d",
+      "title": "「Federal Reserve announces College Fed Challenge winners」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-22T13:11:16.398Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "a0e5b468-8626-4380-a220-03ba66422f65",
+      "jobId": "a0e5b468-8626-4380-a220-03ba66422f65",
+      "title": "「“I Love Lucy” … in the Kitchen」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-22T09:07:36.518Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "ede19d87-3360-4eab-b12d-3fb167869af8",
+      "jobId": "ede19d87-3360-4eab-b12d-3fb167869af8",
+      "title": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "createdAt": "2026-11-22T01:06:58.512Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "700d9076-82d8-46b4-821d-4494e176b403",
+      "jobId": "700d9076-82d8-46b4-821d-4494e176b403",
+      "title": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "createdAt": "2026-11-13T11:45:31.895Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "4302d52a-8374-476a-87b3-e6f2469cc278",
+      "jobId": "4302d52a-8374-476a-87b3-e6f2469cc278",
+      "title": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "createdAt": "2026-11-13T11:35:15.781Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "6bb3edd1-7cfd-4f68-870b-70b2a230d769",
+      "jobId": "6bb3edd1-7cfd-4f68-870b-70b2a230d769",
+      "title": "「From a ship frozen into Arctic ice, a warning to world leaders: Trust the science」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-08T09:13:20.210Z",
+      "genre": "world",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "a89e52f4-c731-4f51-a8fd-8057dc6e3c49",
+      "jobId": "a89e52f4-c731-4f51-a8fd-8057dc6e3c49",
+      "title": "「Hugging Face and IBM partner on watsonx.ai, the next-generation enterprise studio for AI builders」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-07T21:08:55.815Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "ea0da455-c1d4-4d64-8273-0f5baf1594fa",
+      "jobId": "ea0da455-c1d4-4d64-8273-0f5baf1594fa",
+      "title": "「欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-07T07:03:15.762Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "f49636ca-13f4-4652-b65f-0214a7d6b2f9",
+      "jobId": "f49636ca-13f4-4652-b65f-0214a7d6b2f9",
+      "title": "「機械学習で酵素の強さと能力の高さを両立化」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-07T06:53:30.991Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "51181183-35e0-46ad-8326-42e32f526a4e",
+      "jobId": "51181183-35e0-46ad-8326-42e32f526a4e",
+      "title": "「NASA Announces X-70 Experimental Aircraft to Advance Flight Research」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-06T21:07:10.870Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "2792d907-2977-44d8-ac08-7ed325a91e49",
+      "jobId": "2792d907-2977-44d8-ac08-7ed325a91e49",
+      "title": "「APOD: 2026 November 5 – Enceladus in Silhouette」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-05T23:04:29.397Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "c13b03cd-a969-4dd1-b076-7c23d2936ca2",
+      "jobId": "c13b03cd-a969-4dd1-b076-7c23d2936ca2",
+      "title": "「Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-05T22:58:23.112Z",
+      "genre": "ai",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "f6138789-2fdb-4597-a7b7-9dc02f1bc23f",
+      "jobId": "f6138789-2fdb-4597-a7b7-9dc02f1bc23f",
+      "title": "「Can we trust LLMs to judge whether a research idea is novel?」: もし、プロンプトの変更や入力の構造に依存せず、複数の異なる評価軸（例：技術的実現可能性、既存分野との距離など）を組み合わせて評価した場合に、判断の一貫性が保たれるという観測・資料が得られれば、この見解の優先順位を下げる。",
+      "createdAt": "2026-11-05T22:49:32.994Z",
+      "genre": "ai",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "65ad8653-ea0c-48b4-88e5-20b035901b6a",
+      "jobId": "65ad8653-ea0c-48b4-88e5-20b035901b6a",
+      "title": "「APOD: 2026 November 1 – Colors of the Moon」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "createdAt": "2026-11-05T09:12:35.159Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "9754c1f8-b6cc-44c5-9c3c-c8c5a719c4cb",
+      "jobId": "9754c1f8-b6cc-44c5-9c3c-c8c5a719c4cb",
+      "title": "「Can we trust LLMs to judge whether a research idea is novel?」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-05T09:00:25.846Z",
+      "genre": "ai",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "cc8a03be-d88f-4c63-a02e-a8e165782a55",
+      "jobId": "cc8a03be-d88f-4c63-a02e-a8e165782a55",
+      "title": "「Federal Reserve issues FOMC statement」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-04T21:04:57.190Z",
+      "genre": "economy",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "3763a918-d5b8-4133-a720-196453b2b785",
+      "jobId": "3763a918-d5b8-4133-a720-196453b2b785",
+      "title": "「APOD: 2026 November 2 – A Long Cloud on Mars」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-04T13:05:03.365Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "4f3b33f5-3c6f-4707-91e9-182eb75ce15a",
+      "jobId": "4f3b33f5-3c6f-4707-91e9-182eb75ce15a",
+      "title": "「Sudan conflict: Peace efforts resume to end ‘drone war’ fuelling humanitarian crisis」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-04T09:05:11.342Z",
+      "genre": "world",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "f6dce3c8-c1f0-4282-ad85-bd320ef759ce",
+      "jobId": "f6dce3c8-c1f0-4282-ad85-bd320ef759ce",
+      "title": "「TB 26-10 Printed Circuit Board Assembly Chip Resistor Body Cracking」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-11-03T21:03:40.879Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "37e92d93-bf77-4417-9d86-d47a43453c88",
+      "jobId": "37e92d93-bf77-4417-9d86-d47a43453c88",
+      "title": "「What’s new in Windows 11: Everyday experiences, reimagined」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-03T13:03:57.014Z",
+      "genre": "pc",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "74b5e968-6260-4510-92aa-a62a4197b9ac",
+      "jobId": "74b5e968-6260-4510-92aa-a62a4197b9ac",
+      "title": "「APOD: 2026 November 2 – A Long Cloud on Mars」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "createdAt": "2026-11-03T09:04:53.666Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "e86169cc-294e-49fe-8d65-afee9802e642",
+      "jobId": "e86169cc-294e-49fe-8d65-afee9802e642",
+      "title": "「Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-02T21:04:51.553Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "d57ee417-0e6a-4902-a325-3744a64a5d76",
+      "jobId": "d57ee417-0e6a-4902-a325-3744a64a5d76",
+      "title": "「Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of Ame」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-02T13:05:14.200Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "f9a2c41b-75d5-4728-8757-2f1cb76776a6",
+      "jobId": "f9a2c41b-75d5-4728-8757-2f1cb76776a6",
+      "title": "「APOD: 2026 November 1 – Colors of the Moon」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "createdAt": "2026-11-02T09:03:35.077Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "ceab5449-4c5e-42e0-8cfe-216454c76b05",
+      "jobId": "ceab5449-4c5e-42e0-8cfe-216454c76b05",
+      "title": "「Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-11-01T21:04:52.547Z",
+      "genre": "economy",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "bb8aa154-9284-4ce4-adb8-bb4282a41750",
+      "jobId": "bb8aa154-9284-4ce4-adb8-bb4282a41750",
+      "title": "「APOD: 2026 November 1 – Colors of the Moon」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-11-01T13:02:45.004Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "749edf8f-d0ed-4f6f-82d5-f1c22eb5c1b4",
+      "jobId": "749edf8f-d0ed-4f6f-82d5-f1c22eb5c1b4",
+      "title": "「「World News in Brief: Ethiopians flee to Kenya amidst renewed conflict, new head of UN’s food programme, UN mission in Somalia concludes」を手掛かりに、目立つ出来事から、何を一時的な変化と見て、何を続く仕組みの変化と見るか。」の記述は別の独立した情報源でも確認で",
+      "createdAt": "2026-11-01T09:04:48.451Z",
+      "genre": "world",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "071786ba-7035-4825-a15c-0999c2126680",
+      "jobId": "071786ba-7035-4825-a15c-0999c2126680",
+      "title": "「NASA’s James Webb Space Telescope Captures Eerie Cat’s Head」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-31T21:05:36.691Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "1bd41ad9-2e0a-4a58-b635-625552885dab",
+      "jobId": "1bd41ad9-2e0a-4a58-b635-625552885dab",
+      "title": "「スイス国立図書館、改修工事のために一時移転：2034年に竣工予定」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-31T13:05:39.349Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "d9ad8220-f77c-4df6-b2c2-5f790d88d4bf",
+      "jobId": "d9ad8220-f77c-4df6-b2c2-5f790d88d4bf",
+      "title": "「APOD: 2026 October 31 – Night on a Spooky Planet」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-31T09:05:32.421Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "1a59028f-117b-4c19-9790-7ca82123d02a",
+      "jobId": "1a59028f-117b-4c19-9790-7ca82123d02a",
+      "title": "「NASA Releases MAX POWER Key Events for Media, Participants」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-30T21:04:20.429Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "d5a7250a-81e4-4635-ba04-b56bda8b8081",
+      "jobId": "d5a7250a-81e4-4635-ba04-b56bda8b8081",
+      "title": "「Federal Reserve Board announces approval of application by The Bank of Nova Scotia」: もし、個別の監督措置の終了が、制度的な判断基準の恒久的な変更を伴う旨の明確な記述を伴う観測が得られれば、この見解の優先順位を下げる。",
+      "createdAt": "2026-10-30T13:05:15.737Z",
+      "genre": "economy",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "986393b7-04a6-4378-bbf1-348c743eb3d4",
+      "jobId": "986393b7-04a6-4378-bbf1-348c743eb3d4",
+      "title": "「「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。」の記述は別の独立した情報源でも確認できるか。",
+      "createdAt": "2026-10-30T09:05:10.684Z",
+      "genre": "economy",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "3d75ecbe-196a-4315-afeb-0eec67b416b6",
+      "jobId": "3d75ecbe-196a-4315-afeb-0eec67b416b6",
+      "title": "「NASA Names Troy Asher Armstrong Flight Research Center Director」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-29T21:03:00.660Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "ba778f0f-04ac-405a-9e37-5232ef4e02c2",
+      "jobId": "ba778f0f-04ac-405a-9e37-5232ef4e02c2",
+      "title": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-29T14:06:38.446Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "4686e167-4d7c-48e4-9a0e-50aa4b44f576",
+      "jobId": "4686e167-4d7c-48e4-9a0e-50aa4b44f576",
+      "title": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-29T13:56:41.263Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "3999324d-6b23-40ed-af06-b9f2ad97ac20",
+      "jobId": "3999324d-6b23-40ed-af06-b9f2ad97ac20",
+      "title": "「「組上燈籠絵」講演会＆ワークショップ 開催決定！ | 公益財団法人松竹大谷図書館」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-29T10:50:53.830Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "7f734352-521f-4701-bd3f-22d972286a0d",
+      "jobId": "7f734352-521f-4701-bd3f-22d972286a0d",
+      "title": "「「組上燈籠絵」講演会＆ワークショップ 開催決定！ | 公益財団法人松竹大谷図書館」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-29T10:39:12.805Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "399a22c4-317e-45b7-a1aa-283c961dc3a2",
+      "jobId": "399a22c4-317e-45b7-a1aa-283c961dc3a2",
+      "title": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-29T10:33:05.611Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "d4e7f9df-c312-4aac-a103-fb9f8a4ee783",
+      "jobId": "d4e7f9df-c312-4aac-a103-fb9f8a4ee783",
+      "title": "「Can we trust LLMs to judge whether a research idea is novel?」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-29T10:30:08.274Z",
+      "genre": "ai",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "3c93d95b-9bc6-4c4c-9568-d7633aaa56c1",
+      "jobId": "3c93d95b-9bc6-4c4c-9568-d7633aaa56c1",
+      "title": "「世界で初めてX線レーザー照射による固体からのテラヘルツ波放射を観測」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-29T10:27:00.417Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "53e4101c-c1b1-4e03-8554-bf5bc81b9998",
+      "jobId": "53e4101c-c1b1-4e03-8554-bf5bc81b9998",
+      "title": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-28T22:11:07.036Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "31bfd184-6b94-4bcb-adcc-7e0e1d3c6ea9",
+      "jobId": "31bfd184-6b94-4bcb-adcc-7e0e1d3c6ea9",
+      "title": "「Can we trust LLMs to judge whether a research idea is novel?」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-28T22:05:49.886Z",
+      "genre": "ai",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "gemma4:e4b",
+      "published": true
+    },
+    {
+      "id": "e4017b53-739e-4b5e-abb6-11843ee81954",
+      "jobId": "e4017b53-739e-4b5e-abb6-11843ee81954",
+      "title": "「世界で初めてX線レーザー照射による固体からのテラヘルツ波放射を観測」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-10-28T22:02:06.382Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
+    {
+      "id": "b45b5429-0c97-4bcf-8640-ee8d2437f0b1",
+      "jobId": "b45b5429-0c97-4bcf-8640-ee8d2437f0b1",
+      "title": "「Some of the Spookiest Specters in the Library&#8217;s Archives」を手掛かりに、資料を残すことを、将来の読み直しにつながる価値へどう変えるか。",
+      "createdAt": "2026-10-27T21:01:37.647Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen3:4b-q4_K_M",
+      "published": true
+    },
+    {
+      "id": "f9badd81-f25c-457d-ae9a-95b887119869",
+      "jobId": "f9badd81-f25c-457d-ae9a-95b887119869",
+      "title": "「「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。」の記述は別の独立した情報源でも確認できるか。",
+      "createdAt": "2026-10-27T13:01:25.047Z",
+      "genre": "economy",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen3:4b-q4_K_M",
+      "published": true
+    },
+    {
+      "id": "70917937-3f3f-470c-a15f-d88be4479f45",
+      "jobId": "70917937-3f3f-470c-a15f-d88be4479f45",
+      "title": "「World News in Brief: Ethiopians flee to Kenya amidst renewed conflict, new head of UN’s food programme, UN mission in Somalia concludes」を手掛かりに、目立つ出来事から、何を一時的な変化と見て、何を続く仕組みの変化と見るか。",
+      "createdAt": "2026-10-27T09:41:39.089Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen3:4b-q4_K_M",
+      "published": true
+    },
+    {
+      "id": "1c6034e7-e80c-43cb-b3b8-3580c2347e9b",
+      "jobId": "1c6034e7-e80c-43cb-b3b8-3580c2347e9b",
+      "title": "「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。",
+      "createdAt": "2026-10-27T09:36:58.993Z",
+      "genre": "economy",
+      "status": "generated",
+      "provider": "deterministic",
+      "model": "reflection-v3",
+      "published": true
+    },
+    {
+      "id": "7e67fade-c711-40bb-8baf-5779f6f8a6de",
+      "jobId": "7e67fade-c711-40bb-8baf-5779f6f8a6de",
+      "title": "「Meet the new Photos app on Windows 11」を手掛かりに、機能が増える価値を、普段の操作の速さや互換性とどう比較するか。",
+      "createdAt": "2026-10-26T13:03:13.341Z",
+      "genre": "pc",
+      "status": "generated",
+      "provider": "deterministic",
+      "model": "reflection-v3",
+      "published": true
+    },
+    {
+      "id": "f0a8519b-aae8-4cc5-9e95-c67eb54fb35d",
+      "jobId": "f0a8519b-aae8-4cc5-9e95-c67eb54fb35d",
+      "title": "「LitPivot: Developing research ideas through dynamic contextualization within the literature landscape」を手掛かりに、文献に沿った案を作ることと、従来の枠を超える問いを作ることをどう両立するか。",
+      "createdAt": "2026-10-26T12:09:21.523Z",
+      "genre": "ai",
+      "status": "generated",
+      "provider": "deterministic",
+      "model": "reflection-v3",
+      "published": true
+    },
+    {
+      "id": "4ed03138-0d95-44d7-bf92-fc8c5eb7b020",
+      "jobId": "4ed03138-0d95-44d7-bf92-fc8c5eb7b020",
+      "title": "「Why do planes keep circling before landing? The UN has a plan to fix it」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-26T09:01:49.546Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "0daf118a-0d5a-48ed-abb4-6e625b1eb02c",
+      "jobId": "0daf118a-0d5a-48ed-abb4-6e625b1eb02c",
+      "title": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」を手掛かりに、作品が別の媒体へ移るとき、何を保ち、何を変えることに価値があるか。",
+      "createdAt": "2026-10-26T09:01:33.380Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "505815bf-855b-475d-8b58-05664e1444e2",
+      "jobId": "505815bf-855b-475d-8b58-05664e1444e2",
+      "title": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "createdAt": "2026-10-26T09:01:20.230Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "6da3b63f-532f-4a9c-877c-fd8307180806",
+      "jobId": "6da3b63f-532f-4a9c-877c-fd8307180806",
+      "title": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "createdAt": "2026-10-26T08:26:46.943Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "6e2f32ac-6514-47e4-b3ea-cfc6c830ca8c",
+      "jobId": "6e2f32ac-6514-47e4-b3ea-cfc6c830ca8c",
+      "title": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "createdAt": "2026-10-26T08:20:07.258Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "71040a6d-71fd-44ca-a6f8-1d2bd4949b5c",
+      "jobId": "71040a6d-71fd-44ca-a6f8-1d2bd4949b5c",
+      "title": "「Why do planes keep circling before landing? The UN has a plan to fix it」を手掛かりに、待機や混雑を、個々の機体の問題と全体の調整の問題のどちらから考えるか。",
+      "createdAt": "2026-10-26T08:14:49.590Z",
+      "genre": "world",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "b4248184-ca0d-45aa-8a04-127505204164",
+      "jobId": "b4248184-ca0d-45aa-8a04-127505204164",
+      "title": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-26T08:07:32.200Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "a5010ce3-3940-419c-9bd9-37aed31a8448",
+      "jobId": "a5010ce3-3940-419c-9bd9-37aed31a8448",
+      "title": "「RS-25 Engine Tests at NASA Stennis」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-10-26T08:07:21.098Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "972da5c3-70b3-4a1e-83e7-00865b38102f",
+      "jobId": "972da5c3-70b3-4a1e-83e7-00865b38102f",
+      "title": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」を手掛かりに、作品が別の媒体へ移るとき、何を保ち、何を変えることに価値があるか。",
+      "createdAt": "2026-10-26T08:01:04.936Z",
+      "genre": "culture",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "8d31dc34-121a-4c3d-b7c0-3673c9ddcc24",
+      "jobId": "8d31dc34-121a-4c3d-b7c0-3673c9ddcc24",
+      "title": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "createdAt": "2026-10-26T08:00:54.660Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "3edbeb45-8247-42b7-a3da-f2ab43735c85",
+      "jobId": "3edbeb45-8247-42b7-a3da-f2ab43735c85",
+      "title": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "createdAt": "2026-10-26T06:56:51.877Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "e2f6e307-03f8-49b1-9d69-dff895733ccb",
+      "jobId": "e2f6e307-03f8-49b1-9d69-dff895733ccb",
+      "title": "「Why do planes keep circling before landing? The UN has a plan to fix it」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "createdAt": "2026-10-26T06:50:00.707Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "8f0e2d25-f09e-4fc0-9d81-2b7c9c52e146",
+      "jobId": "8f0e2d25-f09e-4fc0-9d81-2b7c9c52e146",
+      "title": "「RS-25 Engine Tests at NASA Stennis」の主張を検証するには、どの観測と比較条件が必要か。",
+      "createdAt": "2026-10-26T06:49:55.757Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "f5bf2542-9e0e-476b-8164-d412dcfa55bc",
+      "jobId": "f5bf2542-9e0e-476b-8164-d412dcfa55bc",
+      "title": "「RS-25 Engine Tests at NASA Stennis」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "createdAt": "2026-10-26T06:42:55.997Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "0e7efc49-bdc4-4f78-a4f4-b310a15f0bca",
+      "jobId": "0e7efc49-bdc4-4f78-a4f4-b310a15f0bca",
+      "title": "「Why do planes keep circling before landing? The UN has a plan to fix it」の主張を検証するには、どの観測と比較条件が必要か。",
+      "createdAt": "2026-10-26T06:42:48.320Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "b95e79da-6f5e-49e9-89ae-f93d8768d3c0",
+      "jobId": "b95e79da-6f5e-49e9-89ae-f93d8768d3c0",
+      "title": "文化 歴史 Libraryをめぐる記録と考察",
+      "createdAt": "2026-10-26T05:57:12.219Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "b86806e7-dbcc-47d1-84ee-428fda7fcb4f",
+      "jobId": "b86806e7-dbcc-47d1-84ee-428fda7fcb4f",
+      "title": "社会 国際 United Nationsをめぐる記録と考察",
+      "createdAt": "2026-10-26T05:57:02.321Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "9b87ca4f-5133-4842-870e-faea4f746075",
+      "jobId": "9b87ca4f-5133-4842-870e-faea4f746075",
+      "title": "科学 自然 NASAをめぐる記録と考察",
+      "createdAt": "2026-10-26T05:56:53.892Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "c9bc8a96-26bd-41b2-ac59-0fed16f29dd9",
+      "jobId": "c9bc8a96-26bd-41b2-ac59-0fed16f29dd9",
+      "title": "科学 自然 NASAをめぐる記録と考察",
+      "createdAt": "2026-10-26T05:30:05.597Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "da066c4e-59f4-43d1-ab05-6ba131075381",
+      "jobId": "da066c4e-59f4-43d1-ab05-6ba131075381",
+      "title": "科学 自然 NASAをめぐる記録と考察",
+      "createdAt": "2026-10-26T05:10:25.457Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "8e5b1ab4-0363-440f-9d45-c7c204bf2393",
+      "jobId": "8e5b1ab4-0363-440f-9d45-c7c204bf2393",
+      "title": "科学 自然 NASAをめぐる記録と考察",
+      "createdAt": "2026-10-26T04:56:56.311Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "deterministic",
+      "model": "rules-v1",
+      "published": true
+    },
+    {
+      "id": "ef24f615-5733-45b4-bd59-23f290b1c87f",
+      "jobId": "ef24f615-5733-45b4-bd59-23f290b1c87f",
+      "title": "社会 国際 United Nationsをめぐる記録と考察",
+      "createdAt": "2026-10-26T04:56:49.868Z",
+      "genre": "world",
+      "status": "generated",
+      "provider": "ollama",
+      "model": "qwen2.5-coder:1.5b",
+      "published": true
+    },
+    {
+      "id": "844d01a9-76a7-4174-b050-ff29cc2d7ce5",
+      "jobId": "844d01a9-76a7-4174-b050-ff29cc2d7ce5",
+      "title": "文化 歴史 Libraryをめぐる記録と考察",
+      "createdAt": "2026-10-26T04:56:37.118Z",
+      "genre": "culture",
+      "status": "generated",
+      "provider": "deterministic",
+      "model": "rules-v1",
+      "published": true
+    }
+  ],
+  "news": [
+    {
+      "id": "a69c0655-2793-49ec-8ba3-f473a8acf696",
+      "title": "2026 – A year in recap – Windows Accessibility",
+      "source": "Windows Experience Blog",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "fetchedAt": "2026-12-06T13:05:13.706Z",
+      "summary": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by",
+      "content": "On this International Day of Persons with Disabilities, we are reflecting on how Windows 11 changed this year, shaped by",
+      "truncated": true,
+      "genre": "pc"
+    },
+    {
+      "id": "95a3b33e-af4f-48d4-91d4-d1ebd99e06d4",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "publishedAt": "2026-12-06T05:05:00.000Z",
+      "fetchedAt": "2026-12-06T09:05:12.576Z",
+      "summary": "A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and",
+      "content": "A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "5f503179-8b9a-486d-9368-133e036aba92",
+      "title": "Artemis III Crew Inspects Orion",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "publishedAt": "2026-12-04T17:19:39.000Z",
+      "fetchedAt": "2026-12-05T23:02:02.713Z",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency)",
+      "content": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency)",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "12a4e0ce-43f2-46f2-b2e0-528bd0fb644d",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "publishedAt": "2026-12-05T00:20:06.000Z",
+      "fetchedAt": "2026-12-05T13:00:08.933Z",
+      "summary": "Earth planning date: Friday, Dec. 4, 2026",
+      "content": "Earth planning date: Friday, Dec. 4, 2026",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "7cc34065-2d92-4f4b-a82f-0142ff6fb21b",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "publishedAt": "2026-12-04T21:30:00.000Z",
+      "fetchedAt": "2026-12-05T11:03:36.806Z",
+      "summary": "The Federal Reserve Board on Friday announced its approval of the application by First Bancorp, of Southern Pines, North Carolina,",
+      "content": "The Federal Reserve Board on Friday announced its approval of the application by First Bancorp, of Southern Pines, North Carolina,",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "3c8c0323-cf37-41aa-a3a3-14b77b7852b4",
+      "title": "Natural gas generation set summer record as renewables gained market share",
+      "source": "EIA Today in Energy",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "fetchedAt": "2026-12-04T21:04:55.421Z",
+      "summary": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased",
+      "content": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased",
+      "truncated": true,
+      "genre": "environment"
+    },
+    {
+      "id": "5b4641e1-4872-473c-a178-f894c763614c",
+      "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
+      "publishedAt": "2026-11-09T21:00:00.000Z",
+      "fetchedAt": "2026-12-04T06:04:41.004Z",
+      "summary": "The Federal Reserve Board on Monday announced its approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp,",
+      "content": "The Federal Reserve Board on Monday announced its approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp,",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "9b2a9537-7ca7-424b-8224-dcae67bf8b5b",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "publishedAt": "2026-12-01T20:00:48.000Z",
+      "fetchedAt": "2026-12-02T09:11:13.199Z",
+      "summary": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes,",
+      "content": "BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes,",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "7c5c86d1-ddd6-4c9e-ae65-69842c07335d",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "publishedAt": "2026-12-01T21:00:00.000Z",
+      "fetchedAt": "2026-12-02T09:08:06.634Z",
+      "summary": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries",
+      "content": "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "d2ec1166-6cd0-4bb1-9e9d-0089cdedb984",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "publishedAt": "2026-11-29T20:17:39.000Z",
+      "fetchedAt": "2026-11-30T13:28:39.031Z",
+      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch",
+      "content": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "5d526066-f87e-4d62-b73a-4f9cef9395d2",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "publishedAt": "2026-11-30T05:01:00.000Z",
+      "fetchedAt": "2026-11-30T13:25:53.846Z",
+      "summary": "Because the station completes an orbit around Earth approximately every 90 minutes and travels at about 28,000 kilometers (17,500 miles)",
+      "content": "Because the station completes an orbit around Earth approximately every 90 minutes and travels at about 28,000 kilometers (17,500 miles)",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "b89d4d94-73e5-4701-906f-067a07c3b42e",
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "publishedAt": "2026-11-30T05:05:00.000Z",
+      "fetchedAt": "2026-11-30T13:22:58.560Z",
+      "summary": "Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster,",
+      "content": "Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster,",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "d9ef93d0-b618-4f6b-ad4f-98ab9f27acfd",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "publishedAt": "2026-11-18T19:00:00.000Z",
+      "fetchedAt": "2026-11-29T13:05:06.166Z",
+      "summary": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on October",
+      "content": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on October",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "e3f2ebc0-3c05-4e86-b457-ff96a2fdbbb9",
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "publishedAt": "2026-11-29T05:05:00.000Z",
+      "fetchedAt": "2026-11-29T12:40:44.098Z",
+      "summary": "What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
+      "content": "What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "6253e814-8f00-4a8f-af0c-2d0189237b4d",
+      "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
+      "publishedAt": "2026-11-23T15:00:00.000Z",
+      "fetchedAt": "2026-11-24T05:36:15.557Z",
+      "summary": "Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and",
+      "content": "Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "b065e71f-7da6-415f-841f-11d2cdbace9e",
+      "title": "65 Years of Human Spaceflight at NASA Johnson",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/65-years-of-human-spaceflight-at-nasa-johnson/",
+      "publishedAt": "2026-11-22T19:13:25.000Z",
+      "fetchedAt": "2026-11-22T21:00:33.235Z",
+      "summary": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated",
+      "content": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "4c2eb81c-b94e-47d5-95e8-4ae04ab54863",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
+      "publishedAt": "2026-11-20T21:15:00.000Z",
+      "fetchedAt": "2026-11-22T13:04:53.370Z",
+      "summary": "The University of California, Los Angeles won the 23rd Annual National College Fed Challenge.",
+      "content": "The University of California, Los Angeles won the 23rd Annual National College Fed Challenge.",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "cb2bb8e7-5844-4848-8d84-cc84b8cc15cc",
+      "title": "“I Love Lucy” … in the Kitchen",
+      "source": "Library of Congress: Timeless",
+      "url": "https://blogs.loc.gov/loc/2026/11/i-love-lucy-in-the-kitchen/",
+      "publishedAt": "2026-11-19T14:00:47.000Z",
+      "fetchedAt": "2026-11-22T09:00:29.618Z",
+      "summary": "—This is a guest post by Ellie Hart, an archives processing technician in the Music Division.",
+      "content": "—This is a guest post by Ellie Hart, an archives processing technician in the Music Division.",
+      "truncated": true,
+      "genre": "culture"
+    },
+    {
+      "id": "6a5f2c50-67e1-49f9-b5bc-fa62edbff3d2",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "fetchedAt": "2026-11-22T01:06:56.071Z",
+      "summary": "The Federal Reserve Board on Thursday announced the execution of the enforcement action listed below:",
+      "content": "The Federal Reserve Board on Thursday announced the execution of the enforcement action listed below:",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "a2c4180b-0a5d-4d42-847b-84a2fba1dd80",
+      "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+      "publishedAt": "2026-11-12T17:45:00.000Z",
+      "fetchedAt": "2026-11-13T11:37:54.253Z",
+      "summary": "The Federal Reserve on Thursday announced a revised tentative schedule of Federal Open Market Committee meetings in 2027.",
+      "content": "The Federal Reserve on Thursday announced a revised tentative schedule of Federal Open Market Committee meetings in 2027.",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "0901888c-1300-4460-8086-33900b5f27bb",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+      "publishedAt": "2026-11-12T16:00:00.000Z",
+      "fetchedAt": "2026-11-13T11:34:59.472Z",
+      "summary": "The Federal Reserve Board on Thursday announced the execution of the enforcement action listed below:",
+      "content": "The Federal Reserve Board on Thursday announced the execution of the enforcement action listed below:",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "cfecf902-d9ad-4044-9556-0f6a08c5ca8c",
+      "title": "From a ship frozen into Arctic ice, a warning to world leaders: Trust the science",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168751",
+      "publishedAt": "2026-11-06T12:00:00.000Z",
+      "fetchedAt": "2026-11-08T09:05:37.620Z",
+      "summary": "Somewhere in the darkness of the Arctic Ocean, 12 people and a dog named Örkki are drifting right now across",
+      "content": "Somewhere in the darkness of the Arctic Ocean, 12 people and a dog named Örkki are drifting right now across",
+      "truncated": true,
+      "genre": "world"
+    },
+    {
+      "id": "308a072e-b277-4cb7-90b3-eaa38b03bca5",
+      "title": "NASA Seeks Next Generation of Explorers to Join Astronaut Corps",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/",
+      "publishedAt": "2026-11-07T18:11:57.000Z",
+      "fetchedAt": "2026-11-07T21:00:40.372Z",
+      "summary": "U.S. citizens interested in joining the astronaut corps have until 11:59 p.m. EST Thursday, Dec. 3, to submit their completed",
+      "content": "U.S. citizens interested in joining the astronaut corps have until 11:59 p.m. EST Thursday, Dec. 3, to submit their completed",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "68bf16e5-53fa-449d-a83c-a957d8768970",
+      "title": "欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大",
+      "source": "国立国会図書館 カレントアウェアネス-R",
+      "url": "https://current.ndl.go.jp/car/286865",
+      "publishedAt": "2026-11-05T09:06:15.000Z",
+      "fetchedAt": "2026-11-07T06:54:49.762Z",
+      "summary": "2026年11月2日、欧州における人文・社会科学分野のオープンな学術コミュニケーション発展のための研究基盤OPERASのブログにおいて、欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大され、OREの資金提供の対象となっている11か国に拠点を置く研究機関に所属する250万人以",
+      "content": "2026年11月2日、欧州における人文・社会科学分野のオープンな学術コミュニケーション発展のための研究基盤OPERASのブログにおいて、欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大され、OREの資金提供の対象となっている11か国に拠点を置く研究機関に所属する250万人以",
+      "truncated": true,
+      "genre": "culture"
+    },
+    {
+      "id": "016ba11a-219f-429d-bb20-d3cc4d64134d",
+      "title": "機械学習で酵素の強さと能力の高さを両立化",
+      "source": "理化学研究所 プレスリリース",
+      "url": "https://www.riken.jp/press/2026/20261106_3/index.html",
+      "publishedAt": "2026-11-05T15:00:00.000Z",
+      "fetchedAt": "2026-11-07T06:45:19.423Z",
+      "summary": "理化学研究所（理研）環境資源科学研究センター バイオものづくりデザイン研究チームの白井 智量 チームディレクター、小川 友希 研究員、細胞生産研究チーム（研究当時）の近藤 昭彦 チームディレクター（研究当時）の研究チームは酵素の環境変化に強い「安定性」や物質変換の能力である高い「反応性」などの複数機能を、機械学習[1]を用いて同時に最適化する技術を開発しまし",
+      "content": "理化学研究所（理研）環境資源科学研究センター バイオものづくりデザイン研究チームの白井 智量 チームディレクター、小川 友希 研究員、細胞生産研究チーム（研究当時）の近藤 昭彦 チームディレクター（研究当時）の研究チームは酵素の環境変化に強い「安定性」や物質変換の能力である高い「反応性」などの複数機能を、機械学習[1]を用いて同時に最適化する技術を開発しまし",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "ae93d9a3-b18e-4624-b177-fd5d87c339d5",
+      "title": "NASA Announces X-70 Experimental Aircraft to Advance Flight Research",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/news-release/nasa-announces-x-70-experimental-aircraft-to-advance-flight-research/",
+      "publishedAt": "2026-11-05T01:43:21.000Z",
+      "fetchedAt": "2026-11-06T21:00:45.354Z",
+      "summary": "This high-performance, highly adaptable research platform is designed to accelerate the development and testing of advanced aviation technologies.",
+      "content": "This high-performance, highly adaptable research platform is designed to accelerate the development and testing of advanced aviation technologies.",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "78758294-c42d-4cd9-9e4d-4c80ab993b05",
+      "title": "Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation",
+      "source": "Hugging Face Blog",
+      "url": "https://arxiv.org/abs/2610.02022",
+      "publishedAt": "2026-09-30T15:00:00.000Z",
+      "fetchedAt": "2026-10-28T22:02:29.621Z",
+      "summary": "We build an evaluation set automatically, mining OpenReview for passages where reviewers explicitly affirm or dispute a paper's originality and",
+      "content": "We build an evaluation set automatically, mining OpenReview for passages where reviewers explicitly affirm or dispute a paper's originality and",
+      "truncated": true,
+      "genre": "ai"
+    },
+    {
+      "id": "a5808825-16bc-4548-b2e3-c0e1fdb5d22d",
+      "title": "APOD: 2026 November 5 – Enceladus in Silhouette",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-5-enceladus-in-silhouette/",
+      "publishedAt": "2026-11-05T05:05:00.000Z",
+      "fetchedAt": "2026-11-05T22:59:52.707Z",
+      "summary": "Explanation: One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image",
+      "content": "Explanation: One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "4ae1804d-c3cd-4426-a47e-75189eb08aa4",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "publishedAt": "2026-09-16T18:00:00.000Z",
+      "fetchedAt": "2026-11-04T21:00:52.658Z",
+      "summary": "The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:",
+      "content": "The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "8b47525f-afca-476c-aaff-cf919d4d764a",
+      "title": "APOD: 2026 November 4 – The Not-So-Hidden Galaxy, IC 342",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-4-the-not-so-hidden-galaxy-ic-342/",
+      "publishedAt": "2026-11-04T05:05:00.000Z",
+      "fetchedAt": "2026-11-04T13:00:59.229Z",
+      "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "0e1ff4c2-9355-4d41-99f8-a8104fb197db",
+      "title": "‘This is not about politics. This is about people’: UN warns of impact of deadly drone strikes in Sudan",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168731",
+      "publishedAt": "2026-11-03T12:00:00.000Z",
+      "fetchedAt": "2026-11-04T09:00:49.018Z",
+      "summary": "This is about people’: UN warns of impact of deadly drone strikes in Sudan",
+      "content": "This is about people’: UN warns of impact of deadly drone strikes in Sudan",
+      "truncated": true,
+      "genre": "world"
+    },
+    {
+      "id": "1d616cb4-8dd9-4362-b279-a2aa271d107f",
+      "title": "TB 26-10 Printed Circuit Board Assembly Chip Resistor Body Cracking",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-10-printed-circuit-board-assembly-chip-resistor-body-cracking/",
+      "publishedAt": "2026-11-03T15:35:14.000Z",
+      "fetchedAt": "2026-11-03T21:00:56.798Z",
+      "summary": "The bulletin recommends careful component placement, finite element analysis, controlled solder fillet height, thorough inspection, and functional thermal shock testing",
+      "content": "The bulletin recommends careful component placement, finite element analysis, controlled solder fillet height, thorough inspection, and functional thermal shock testing",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "4ab34597-7c7a-415b-bca9-c131555ab179",
+      "title": "What’s new in Windows 11: Everyday experiences, reimagined",
+      "source": "Windows Experience Blog",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/15/whats-new-in-windows-11-everyday-experiences-reimagined/",
+      "publishedAt": "2026-10-15T13:00:41.000Z",
+      "fetchedAt": "2026-11-03T13:00:20.020Z",
+      "summary": "That same care shapes our latest Windows experiences, building on these foundational improvements with new possibilities that make everyday moments",
+      "content": "That same care shapes our latest Windows experiences, building on these foundational improvements with new possibilities that make everyday moments",
+      "truncated": true,
+      "genre": "pc"
+    },
+    {
+      "id": "24d26e41-93ad-48da-8edf-f2f1e5e8c0b1",
+      "title": "APOD: 2026 November 3 – Comet PanSTARRs and Rainbow Meteor",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-3-comet-panstarrs-and-rainbow-meteor/",
+      "publishedAt": "2026-11-03T05:05:00.000Z",
+      "fetchedAt": "2026-11-03T09:01:05.394Z",
+      "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "564c9254-f169-43a2-9ff2-97ef5ae8a491",
+      "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+      "publishedAt": "2026-10-02T20:00:00.000Z",
+      "fetchedAt": "2026-11-02T21:00:49.489Z",
+      "summary": "The Federal Reserve Board announced Friday that it will extend, until November 4, the comment period on its proposal to",
+      "content": "The Federal Reserve Board announced Friday that it will extend, until November 4, the comment period on its proposal to",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "4cc65e77-796f-4142-a31c-3e65f6f12cb2",
+      "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+      "publishedAt": "2026-10-09T14:00:00.000Z",
+      "fetchedAt": "2026-11-02T13:00:49.922Z",
+      "summary": "The Federal Reserve Board on Friday released the results of the 2025 Survey of Consumer Finances, which provides the public",
+      "content": "The Federal Reserve Board on Friday released the results of the 2025 Survey of Consumer Finances, which provides the public",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "d5bfb0a4-9362-4fc0-bed7-09e0d07f6ab0",
+      "title": "APOD: 2026 November 2 – A Long Cloud on Mars",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-2-a-long-cloud-on-mars/",
+      "publishedAt": "2026-11-02T05:05:00.000Z",
+      "fetchedAt": "2026-11-02T09:00:25.007Z",
+      "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "670ba206-0a92-4eab-a598-4f70018ca61a",
+      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+      "publishedAt": "2026-10-07T18:00:00.000Z",
+      "fetchedAt": "2026-11-01T21:00:56.407Z",
+      "summary": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on September",
+      "content": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on September",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "22339b1f-8aa5-475e-b52c-ee5ff3b257e4",
+      "title": "APOD: 2026 November 1 – Colors of the Moon",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-1-colors-of-the-moon/",
+      "publishedAt": "2026-11-01T04:05:00.000Z",
+      "fetchedAt": "2026-11-01T13:00:24.137Z",
+      "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "0ffe51e5-3eea-4e20-a97c-32ac04ee9e3f",
+      "title": "Somalia looks to the future as the UN's political mission closes",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/10/1168714",
+      "publishedAt": "2026-10-31T12:00:00.000Z",
+      "fetchedAt": "2026-11-01T09:00:38.228Z",
+      "summary": "The UN Transitional Assistance Mission in Somalia, known as UNTMIS, wraps up its work on Saturday and according to Mr.",
+      "content": "The UN Transitional Assistance Mission in Somalia, known as UNTMIS, wraps up its work on Saturday and according to Mr.",
+      "truncated": true,
+      "genre": "world"
+    },
+    {
+      "id": "ce68e4b9-1069-441b-8f29-094df6899758",
+      "title": "NASA’s James Webb Space Telescope Captures Eerie Cat’s Head",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/image-article/nasas-james-webb-space-telescope-captures-eerie-cats-head/",
+      "publishedAt": "2026-10-30T15:56:26.000Z",
+      "fetchedAt": "2026-10-31T21:01:04.891Z",
+      "summary": "Intricate structures within the Cat’s Head Nebula are illuminated in this mid-infrared view from NASA’s James Webb Space Telescope released",
+      "content": "Intricate structures within the Cat’s Head Nebula are illuminated in this mid-infrared view from NASA’s James Webb Space Telescope released",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "267153ca-1543-4084-98cf-572622ad6e60",
+      "title": "スイス国立図書館、改修工事のために一時移転：2034年に竣工予定",
+      "source": "国立国会図書館 カレントアウェアネス-R",
+      "url": "https://current.ndl.go.jp/car/286401",
+      "publishedAt": "2026-10-30T07:47:54.000Z",
+      "fetchedAt": "2026-10-31T13:00:44.182Z",
+      "summary": "2026年10月31日から11月29日まで、スイス国立図書館が、改修工事に伴う仮庁舎への移転のために一時閉館します。",
+      "content": "2026年10月31日から11月29日まで、スイス国立図書館が、改修工事に伴う仮庁舎への移転のために一時閉館します。",
+      "truncated": true,
+      "genre": "culture"
+    },
+    {
+      "id": "ecfcbcc9-6685-4aa6-9ae7-9fa884e24993",
+      "title": "APOD: 2026 October 31 – Night on a Spooky Planet",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/image-article/apod-2026-october-31-night-on-a-spooky-planet/",
+      "publishedAt": "2026-10-31T04:05:00.000Z",
+      "fetchedAt": "2026-10-31T09:00:50.988Z",
+      "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "db8c0138-8aca-4621-980a-3fd76c290311",
+      "title": "NASA Releases MAX POWER Key Events for Media, Participants",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-max-power-key-events-for-media-participants/",
+      "publishedAt": "2026-10-30T19:31:02.000Z",
+      "fetchedAt": "2026-10-30T21:01:06.776Z",
+      "summary": "AmAmerica’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events",
+      "content": "AmAmerica’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "631d70fd-8154-49f6-98c7-21e0477b89a1",
+      "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
+      "publishedAt": "2026-10-02T20:45:00.000Z",
+      "fetchedAt": "2026-10-30T13:01:03.687Z",
+      "summary": "The Federal Reserve Board on Friday announced its approval of the application by Fleur Capital Corporation to acquire Simmesport State",
+      "content": "The Federal Reserve Board on Friday announced its approval of the application by Fleur Capital Corporation to acquire Simmesport State",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "0bf74f48-1209-4b39-9016-bfc1a63f62ac",
+      "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+      "publishedAt": "2026-10-29T20:30:00.000Z",
+      "fetchedAt": "2026-10-30T09:00:32.111Z",
+      "summary": "The Federal Reserve Board on Thursday announced its approval of the application by The Bank of Nova Scotia, of Toronto,",
+      "content": "The Federal Reserve Board on Thursday announced its approval of the application by The Bank of Nova Scotia, of Toronto,",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "93f40faa-75be-4289-97db-2e84c5c4cd72",
+      "title": "NASA Names Troy Asher Armstrong Flight Research Center Director",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/news-release/nasa-names-troy-asher-armstrong-flight-research-center-director/",
+      "publishedAt": "2026-10-29T18:00:35.000Z",
+      "fetchedAt": "2026-10-29T21:00:08.393Z",
+      "summary": "NASA Administrator Jared Isaacman has named Troy Asher director of the agency’s Armstrong Flight Research Center in Edwards, California.",
+      "content": "NASA Administrator Jared Isaacman has named Troy Asher director of the agency’s Armstrong Flight Research Center in Edwards, California.",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "2de81eb0-c5d6-43b2-a2b5-4d977fccc942",
+      "title": "松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催",
+      "source": "国立国会図書館 カレントアウェアネス-R",
+      "url": "https://current.ndl.go.jp/car/286298",
+      "publishedAt": "2026-10-28T08:54:02.000Z",
+      "fetchedAt": "2026-10-28T22:05:53.594Z",
+      "summary": "2026年11月15日、公益財団法人松竹大谷図書館（東京都中央区）が、「中央区まるごとミュージアム2026」において、「江戸のおもちゃ絵 知る！",
+      "content": "2026年11月15日、公益財団法人松竹大谷図書館（東京都中央区）が、「中央区まるごとミュージアム2026」において、「江戸のおもちゃ絵 知る！",
+      "truncated": true,
+      "genre": "culture"
+    },
+    {
+      "id": "d8537c03-83d0-41c7-bfeb-25e96e6d360f",
+      "title": "Can we trust LLMs to judge whether a research idea is novel?",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/novelty-bench",
+      "publishedAt": "2026-10-27T16:12:42.000Z",
+      "fetchedAt": "2026-10-28T22:02:14.096Z",
+      "summary": "In one experiment, changing just a few words in a prompt shifts a model’s accuracy in identifying which of two",
+      "content": "In one experiment, changing just a few words in a prompt shifts a model’s accuracy in identifying which of two",
+      "truncated": true,
+      "genre": "ai"
+    },
+    {
+      "id": "1c217f43-8688-4862-8069-56ac8c952df1",
+      "title": "世界で初めてX線レーザー照射による固体からのテラヘルツ波放射を観測",
+      "source": "理化学研究所 プレスリリース",
+      "url": "https://www.riken.jp/press/2026/20261028_1/index.html",
+      "publishedAt": "2026-10-27T15:00:00.000Z",
+      "fetchedAt": "2026-10-28T21:52:59.398Z",
+      "summary": "高輝度光科学研究センター XFEL利用研究推進室の貴田 徳明 主幹研究員（理化学研究所 放射光科学研究センター 客員研究員）、理化学研究所 放射光科学研究センターの澤田 桂 高度研究支援専門職らは、X線自由電子レーザー（XFEL）施設SACLAを用いて、X線レーザー照射による固体からのテラヘルツ波放射の観測に世界で初めて成功しました。",
+      "content": "高輝度光科学研究センター XFEL利用研究推進室の貴田 徳明 主幹研究員（理化学研究所 放射光科学研究センター 客員研究員）、理化学研究所 放射光科学研究センターの澤田 桂 高度研究支援専門職らは、X線自由電子レーザー（XFEL）施設SACLAを用いて、X線レーザー照射による固体からのテラヘルツ波放射の観測に世界で初めて成功しました。",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "ea5689de-2e7c-4a75-a377-a0d0b256125b",
+      "title": "Some of the Spookiest Specters in the Library&#8217;s Archives",
+      "source": "Library of Congress: Timeless",
+      "url": "https://blogs.loc.gov/loc/2026/10/some-of-the-spookiest-specters-in-the-librarys-archives/",
+      "publishedAt": "2026-10-26T14:08:52.000Z",
+      "fetchedAt": "2026-10-27T21:00:40.155Z",
+      "summary": "In the Prints and Photographs Division, spirit photography in the 19th century reflected how grief and loss fueled a spiritualism",
+      "content": "In the Prints and Photographs Division, spirit photography in the 19th century reflected how grief and loss fueled a spiritualism",
+      "truncated": true,
+      "genre": "culture"
+    },
+    {
+      "id": "8aec006d-b00a-4c81-b44c-e5a9562adbf3",
+      "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm",
+      "publishedAt": "2026-10-08T20:30:00.000Z",
+      "fetchedAt": "2026-10-27T13:00:39.596Z",
+      "summary": "The Federal Reserve Board on Thursday announced an enforcement action against American Express Company to address, among other things, the",
+      "content": "The Federal Reserve Board on Thursday announced an enforcement action against American Express Company to address, among other things, the",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "dfb68d47-a77d-4ea0-b26a-c78af9d1003f",
+      "title": "World News in Brief: Ethiopians flee to Kenya amidst renewed conflict, new head of UN’s food programme, UN mission in Somalia concludes",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/10/1168674",
+      "publishedAt": "2026-10-26T12:00:00.000Z",
+      "fetchedAt": "2026-10-27T09:39:19.346Z",
+      "summary": "Amongst those who fled, nearly 11,000 have sought sanctuary within the large compound of the Oriental Mission Church (OMC), a",
+      "content": "Amongst those who fled, nearly 11,000 have sought sanctuary within the large compound of the Oriental Mission Church (OMC), a",
+      "truncated": true,
+      "genre": "world"
+    },
+    {
+      "id": "e96ec0dc-8a88-42d8-b3aa-a226bcd6795b",
+      "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm",
+      "publishedAt": "2026-10-16T15:00:00.000Z",
+      "fetchedAt": "2026-10-27T09:36:57.142Z",
+      "summary": "The Federal Reserve Board on Friday announced the termination of the enforcement actions listed below:",
+      "content": "The Federal Reserve Board on Friday announced the termination of the enforcement actions listed below:",
+      "truncated": true,
+      "genre": "economy"
+    },
+    {
+      "id": "fed298ef-7b09-4c0f-acb4-406048b62bc1",
+      "title": "Meet the new Photos app on Windows 11",
+      "source": "Windows Experience Blog",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/15/meet-the-new-photos-app-on-windows-11/",
+      "publishedAt": "2026-10-15T13:00:43.000Z",
+      "fetchedAt": "2026-10-26T13:00:12.156Z",
+      "summary": "Photos now preserves the rich color and contrast of HDR throughout the editing process and lets you edit and save",
+      "content": "Photos now preserves the rich color and contrast of HDR throughout the editing process and lets you edit and save",
+      "truncated": true,
+      "genre": "pc"
+    },
+    {
+      "id": "451b511e-07b1-4867-bed6-29538c17ffd6",
+      "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/allenai/litpivot",
+      "publishedAt": "2026-10-23T16:15:50.000Z",
+      "fetchedAt": "2026-10-26T12:06:19.773Z",
+      "summary": "In a study with 17 researchers, domain experts rated research ideas developed with LitPivot as better grounded in the literature",
+      "content": "In a study with 17 researchers, domain experts rated research ideas developed with LitPivot as better grounded in the literature",
+      "truncated": true,
+      "genre": "ai"
+    },
+    {
+      "id": "6c95b075-51ad-448e-97b9-363afcbf87af",
+      "title": "RS-25 Engine Tests at NASA Stennis",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/image-article/rs-25-engine-tests-at-nasa-stennis/",
+      "publishedAt": "2026-10-23T18:57:04.000Z",
+      "fetchedAt": "2026-10-26T06:42:50.645Z",
+      "summary": "Teams at NASA’s Stennis Space Center near Bay St. Louis, Mississippi tested RS-25 engine No. 10001 on Oct. 21, 2026.",
+      "content": "Teams at NASA’s Stennis Space Center near Bay St. Louis, Mississippi tested RS-25 engine No. 10001 on Oct. 21, 2026.",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
+      "id": "001b0f54-65a3-4eaf-8a94-e4241e6a234e",
+      "title": "Why do planes keep circling before landing? The UN has a plan to fix it",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/10/1168666",
+      "publishedAt": "2026-10-25T12:00:00.000Z",
+      "fetchedAt": "2026-10-26T06:42:42.725Z",
+      "summary": "In the Americas, collaborative trials supported by ICAO saved more than 265,000 minutes of flying time in 2026, about 4,400",
+      "content": "In the Americas, collaborative trials supported by ICAO saved more than 265,000 minutes of flying time in 2026, about 4,400",
+      "truncated": true,
+      "genre": "world"
+    },
+    {
+      "id": "1d389a8b-683e-4367-96cf-050289344ca8",
+      "title": "&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV",
+      "source": "Library of Congress: Timeless",
+      "url": "https://blogs.loc.gov/loc/2026/09/east-of-eden-is-at-the-library-now-it-comes-to-tv/",
+      "publishedAt": "2026-09-30T13:00:39.000Z",
+      "fetchedAt": "2026-10-26T09:01:21.412Z",
+      "summary": "",
+      "content": "",
+      "truncated": true,
+      "genre": "culture"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "dd95ad31-8e3e-43eb-b624-66a2ae51404d",
+      "topic": "「2026 – A year in recap – Windows Accessibility」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-06T13:05:14.884Z"
+    },
+    {
+      "id": "ae709b26-104e-40c3-b24e-a7472aa1471d",
+      "topic": "「APOD: 2026 December 6: Parker: Sounds of the Solar Wind」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-06T09:05:13.256Z"
+    },
+    {
+      "id": "31a7834a-746d-44e1-9e70-f8b183b1a3b2",
+      "topic": "「Artemis III Crew Inspects Orion」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-05T23:02:02.831Z"
+    },
+    {
+      "id": "a27c718e-78c9-48d3-b391-45e0fb783273",
+      "topic": "「Sols 5091-5096: The Little Camera That Could」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-05T13:00:09.669Z"
+    },
+    {
+      "id": "80f1db28-b211-4cc7-b5f9-e3181ae4db3f",
+      "topic": "「Federal Reserve Board announces approval of application by First Bancorp」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-05T11:03:37.413Z"
+    },
+    {
+      "id": "ab93fd5c-1e2c-4c9b-b9b3-0d7c4baed36f",
+      "topic": "「Natural gas generation set summer record as renewables gained market share」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-04T21:04:56.027Z"
+    },
+    {
+      "id": "b87e12e0-6e62-468b-9fbe-3d862744867b",
+      "topic": "「Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-04T06:04:41.185Z"
+    },
+    {
+      "id": "f1d0b69b-f5de-43cc-95c6-2ac54e051133",
+      "topic": "「NASA Launches Foundation Model to Support Medical Research」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-02T09:11:13.477Z"
+    },
+    {
+      "id": "d461191b-7986-42b6-ab20-11d35ce4ca79",
+      "topic": "「Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-02T09:08:07.116Z"
+    },
+    {
+      "id": "97d38b29-73d6-43da-8d24-7d83dd47b600",
+      "topic": "「NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-30T13:28:39.174Z"
+    },
+    {
+      "id": "c3ff9e44-b188-41df-adf9-90b72f7cc4b2",
+      "topic": "「Alpenglow Bathes Himalayas in Gold」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-30T13:25:54.048Z"
+    },
+    {
+      "id": "f13d4e6b-130e-467d-b7ec-0687f24cb9ab",
+      "topic": "「APOD: 2026 November 30 – Supermoon Before Star Cluster」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-30T13:22:58.659Z"
+    },
+    {
+      "id": "0eb67c3b-32df-44a4-8dd9-c32c92babf9e",
+      "topic": "「Minutes of the Federal Open Market Committee, October 27-28, 2026」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-29T13:05:06.404Z"
+    },
+    {
+      "id": "937ed7e2-d568-4045-b892-5ae1fb12daa9",
+      "topic": "「APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-29T12:40:44.233Z"
+    },
+    {
+      "id": "91220e36-6b31-4ec3-b286-8380a02b9147",
+      "topic": "「NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-24T05:36:16.951Z"
+    },
+    {
+      "id": "cd85485a-00da-4728-8edc-0f7fba8b83da",
+      "topic": "「65 Years of Human Spaceflight at NASA Johnson」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-22T21:00:33.904Z"
+    },
+    {
+      "id": "51345324-86f4-4ee5-81a7-11eade14d778",
+      "topic": "「Federal Reserve announces College Fed Challenge winners」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-22T13:04:54.276Z"
+    },
+    {
+      "id": "77fbe316-f249-4d8d-962e-be0304aa2f13",
+      "topic": "「“I Love Lucy” … in the Kitchen」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-22T09:00:30.666Z"
+    },
+    {
+      "id": "e6d78b0d-0974-4ad4-8565-53b6c8509f62",
+      "topic": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-22T01:06:56.413Z"
+    },
+    {
+      "id": "c14012ca-ef79-4b22-81ce-d4ff9eb84532",
+      "topic": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-13T11:37:56.262Z"
+    },
+    {
+      "id": "da447098-0b51-4ee6-978d-e107afbf8b5a",
+      "topic": "「Federal Reserve issues FOMC statement」: もし、4ae1804d-c3cd-4426-a47e-75189eb08aa4の政策決定の背景として、3aa9cf27-4c0f-41b5-937c-f44a0ccfd6c9やad751d29-9f6e-49b6-a800-640ca331bf71のような具体的な違反事例の解決が不可欠であったという因果関係を示す観測",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-13T11:35:12.389Z"
+    },
+    {
+      "id": "fcc56bcc-195e-45e5-a50e-53d0cded454f",
+      "topic": "「From a ship frozen into Arctic ice, a warning to world leaders: Trust the science」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-08T09:05:39.169Z"
+    },
+    {
+      "id": "25a0ad36-af42-43ca-a0bb-9d4da5673aaf",
+      "topic": "「Hugging Face and IBM partner on watsonx.ai, the next-generation enterprise studio for AI builders」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-07T21:00:40.630Z"
+    },
+    {
+      "id": "4d85a6c8-de7e-4d96-a283-67a662bd1cf1",
+      "topic": "「欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-07T06:54:48.240Z"
+    },
+    {
+      "id": "caadf3fa-6dd8-46a1-b93d-b2977d36083a",
+      "topic": "「機械学習で酵素の強さと能力の高さを両立化」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-07T06:45:18.158Z"
+    },
+    {
+      "id": "700dcea6-3c2a-4e08-9ea7-c729f3c40d93",
+      "topic": "「NASA Announces X-70 Experimental Aircraft to Advance Flight Research」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-06T21:00:45.499Z"
+    },
+    {
+      "id": "2e5c7574-f234-49b9-813e-33e8b2a7bc1f",
+      "topic": "「APOD: 2026 November 5 – Enceladus in Silhouette」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-05T22:59:46.019Z"
+    },
+    {
+      "id": "05fb2e8c-6b69-42c5-894f-84e0924d26a4",
+      "topic": "「Old Ideas, Novel Problems: The Instability of LLM-Based Novelty Evaluation」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-05T22:50:45.067Z"
+    },
+    {
+      "id": "71fee1d1-eb37-4aa8-a9af-21c3c44899fa",
+      "topic": "「Can we trust LLMs to judge whether a research idea is novel?」: もし、プロンプトの変更や入力の構造に依存せず、複数の異なる評価軸（例：技術的実現可能性、既存分野との距離など）を組み合わせて評価した場合に、判断の一貫性が保たれるという観測・資料が得られれば、この見解の優先順位を下げる。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-05T22:40:33.828Z"
+    },
+    {
+      "id": "acb60c05-377b-43f7-80e7-f3d8aa3be456",
+      "topic": "「APOD: 2026 November 1 – Colors of the Moon」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-05T09:06:43.242Z"
+    },
+    {
+      "id": "6415d4d0-1346-4cd1-a249-cf0adda29bb1",
+      "topic": "「Can we trust LLMs to judge whether a research idea is novel?」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-05T08:54:30.804Z"
+    },
+    {
+      "id": "4c545208-227d-4e05-b412-7d3f8bb75735",
+      "topic": "「Federal Reserve issues FOMC statement」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-04T21:00:52.757Z"
+    },
+    {
+      "id": "305c2145-7082-4bbb-a956-69087db25213",
+      "topic": "「APOD: 2026 November 2 – A Long Cloud on Mars」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-04T13:00:59.313Z"
+    },
+    {
+      "id": "abc9e015-5aa7-4f40-835d-2a92e99c3002",
+      "topic": "「Sudan conflict: Peace efforts resume to end ‘drone war’ fuelling humanitarian crisis」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-04T09:00:49.219Z"
+    },
+    {
+      "id": "907d2966-4fa1-427e-a09c-b6f065a30071",
+      "topic": "「TB 26-10 Printed Circuit Board Assembly Chip Resistor Body Cracking」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-03T21:00:56.969Z"
+    },
+    {
+      "id": "493b4f35-f330-448d-9331-99fed96c4735",
+      "topic": "「What’s new in Windows 11: Everyday experiences, reimagined」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-03T13:00:20.261Z"
+    },
+    {
+      "id": "f7039c9f-e7f5-4995-bcbe-765b1497f7da",
+      "topic": "「APOD: 2026 November 2 – A Long Cloud on Mars」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-03T09:01:05.455Z"
+    },
+    {
+      "id": "8151520f-b765-4d65-a56d-486483b2d3c6",
+      "topic": "「Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-02T21:00:49.559Z"
+    },
+    {
+      "id": "db5e2d84-4035-41a0-ad8c-ebd5542bc607",
+      "topic": "「Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of Ame」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-02T13:00:49.998Z"
+    },
+    {
+      "id": "6f1bc3c8-935f-492d-b3ac-b3aea36f2f37",
+      "topic": "「APOD: 2026 November 1 – Colors of the Moon」: もし、解説の専門分野が特定の天文学分野に極端に偏り、他の分野の取り上げ方が極端に少ない傾向が確認された場合、この見解の優先順位を下げる。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-02T09:00:25.069Z"
+    },
+    {
+      "id": "1cc7a641-74fb-4e4a-81f2-1279d14257cc",
+      "topic": "「Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-01T21:00:56.486Z"
+    },
+    {
+      "id": "07fb246c-db30-4b90-92e2-e4d3eb0e0e20",
+      "topic": "「APOD: 2026 November 1 – Colors of the Moon」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-01T13:00:24.211Z"
+    },
+    {
+      "id": "9ece3bb6-f539-407b-8ba2-1c649a17978f",
+      "topic": "「「World News in Brief: Ethiopians flee to Kenya amidst renewed conflict, new head of UN’s food programme, UN mission in Somalia concludes」を手掛かりに、目立つ出来事から、何を一時的な変化と見て、何を続く仕組みの変化と見るか。」の記述は別の独立した情報源でも確認で",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-11-01T09:00:38.888Z"
+    },
+    {
+      "id": "ff149d48-deae-4fba-96ea-d41275cbb75c",
+      "topic": "「NASA’s James Webb Space Telescope Captures Eerie Cat’s Head」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-31T21:01:07.095Z"
+    },
+    {
+      "id": "f993f3d7-f1a6-4f85-b945-15aa819f9b02",
+      "topic": "「スイス国立図書館、改修工事のために一時移転：2034年に竣工予定」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-31T13:00:47.358Z"
+    },
+    {
+      "id": "c150980e-05f1-43a9-b1ac-293e30588d3e",
+      "topic": "「APOD: 2026 October 31 – Night on a Spooky Planet」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-31T09:00:52.175Z"
+    },
+    {
+      "id": "b59a5230-e367-4e4a-9094-f937b864bbc6",
+      "topic": "「NASA Releases MAX POWER Key Events for Media, Participants」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-30T21:01:08.951Z"
+    },
+    {
+      "id": "bb56097d-3feb-462d-99ed-791c66429df1",
+      "topic": "「Federal Reserve Board announces approval of application by The Bank of Nova Scotia」: もし、個別の監督措置の終了が、制度的な判断基準の恒久的な変更を伴う旨の明確な記述を伴う観測が得られれば、この見解の優先順位を下げる。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-30T13:01:04.412Z"
+    },
+    {
+      "id": "336e4b84-c0be-47af-9ae7-f05657ff5f30",
+      "topic": "「「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。」の記述は別の独立した情報源でも確認できるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-30T09:00:34.276Z"
+    },
+    {
+      "id": "b5866ab1-2084-4665-b44e-f224719a5885",
+      "topic": "「NASA Names Troy Asher Armstrong Flight Research Center Director」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T21:00:09.153Z"
+    },
+    {
+      "id": "1c56dcc7-1490-41e4-91f1-6f80bdce1359",
+      "topic": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T14:02:12.025Z"
+    },
+    {
+      "id": "506b3038-34f5-4f22-a995-ba7834f8f397",
+      "topic": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T13:52:19.434Z"
+    },
+    {
+      "id": "5bcf86d6-742e-4a90-898f-f0b329b02962",
+      "topic": "「「組上燈籠絵」講演会＆ワークショップ 開催決定！ | 公益財団法人松竹大谷図書館」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T10:47:08.491Z"
+    },
+    {
+      "id": "b550f06d-9d0f-417e-be9b-8f2e2d63690c",
+      "topic": "「「組上燈籠絵」講演会＆ワークショップ 開催決定！ | 公益財団法人松竹大谷図書館」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T10:36:22.316Z"
+    },
+    {
+      "id": "17b72594-f582-41aa-ab08-757eed07e189",
+      "topic": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T10:30:08.611Z"
+    },
+    {
+      "id": "ee56066b-11ff-4266-ba22-bd6c98959d67",
+      "topic": "「Can we trust LLMs to judge whether a research idea is novel?」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T10:27:04.013Z"
+    },
+    {
+      "id": "582f7772-5942-4ee6-bf59-ed5d39a25929",
+      "topic": "「世界で初めてX線レーザー照射による固体からのテラヘルツ波放射を観測」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-29T10:23:35.633Z"
+    },
+    {
+      "id": "6e94d550-780d-4675-80e0-fd43373ac177",
+      "topic": "「松竹大谷図書館、江戸時代のおもちゃ絵「組上燈籠絵」をリデザインし現代版ワークショップキットを制作：特別イベントも開催」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-28T22:05:50.931Z"
+    },
+    {
+      "id": "b67f774e-521d-403e-83fe-b40a8e622716",
+      "topic": "「Can we trust LLMs to judge whether a research idea is novel?」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-28T22:02:10.665Z"
+    },
+    {
+      "id": "d6a5bbd8-4e27-4d49-a997-b0faa51409d5",
+      "topic": "「世界で初めてX線レーザー照射による固体からのテラヘルツ波放射を観測」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-28T21:52:58.024Z"
+    },
+    {
+      "id": "8c91eaf5-2de3-4128-ba8f-3c02157a8537",
+      "topic": "「Some of the Spookiest Specters in the Library&#8217;s Archives」を手掛かりに、資料を残すことを、将来の読み直しにつながる価値へどう変えるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-27T21:00:40.479Z"
+    },
+    {
+      "id": "b6c17464-c6a3-4740-9384-5e69767d9aaf",
+      "topic": "「「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。」の記述は別の独立した情報源でも確認できるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-27T13:00:39.889Z"
+    },
+    {
+      "id": "94a7f2d4-f7c3-4ea0-a073-af7ad989c189",
+      "topic": "「World News in Brief: Ethiopians flee to Kenya amidst renewed conflict, new head of UN’s food programme, UN mission in Somalia concludes」を手掛かりに、目立つ出来事から、何を一時的な変化と見て、何を続く仕組みの変化と見るか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-27T09:39:19.479Z"
+    },
+    {
+      "id": "ccd67c8c-0310-4f0f-a7e8-1b4e4e22866d",
+      "topic": "「Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank」を手掛かりに、個別の監督措置の終了から、どこまで金融機関や制度全体を評価してよいか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-27T09:36:57.282Z"
+    },
+    {
+      "id": "c71c1eaa-d7a5-44aa-bb84-6436cec92e91",
+      "topic": "「Meet the new Photos app on Windows 11」を手掛かりに、機能が増える価値を、普段の操作の速さや互換性とどう比較するか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T13:00:12.299Z"
+    },
+    {
+      "id": "c964098a-d1da-464f-bbca-6bd6e1aca8ea",
+      "topic": "「LitPivot: Developing research ideas through dynamic contextualization within the literature landscape」を手掛かりに、文献に沿った案を作ることと、従来の枠を超える問いを作ることをどう両立するか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T12:06:19.880Z"
+    },
+    {
+      "id": "e9d341c5-cb2e-4f04-b9b2-320462b57ff9",
+      "topic": "「Why do planes keep circling before landing? The UN has a plan to fix it」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T09:01:03.436Z"
+    },
+    {
+      "id": "59399b8b-5893-4c6e-a645-df22ea5affc1",
+      "topic": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」を手掛かりに、作品が別の媒体へ移るとき、何を保ち、何を変えることに価値があるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T09:01:03.436Z"
+    },
+    {
+      "id": "14ea5188-f1bc-4413-b993-64d2e81be225",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T09:01:03.436Z"
+    },
+    {
+      "id": "8dc34cf3-0feb-4691-bb0e-d10b95fce03c",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:26:04.086Z"
+    },
+    {
+      "id": "6f8c3ba5-1ef3-4376-9cf6-506eadcb8d9c",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:19:18.059Z"
+    },
+    {
+      "id": "5da34c4c-51b3-4959-8ea3-995535427350",
+      "topic": "「Why do planes keep circling before landing? The UN has a plan to fix it」を手掛かりに、待機や混雑を、個々の機体の問題と全体の調整の問題のどちらから考えるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:14:21.128Z"
+    },
+    {
+      "id": "e62cbc5e-8c95-48b0-ba86-839faafa6655",
+      "topic": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:07:02.951Z"
+    },
+    {
+      "id": "e0dfce8e-544d-407c-b6b4-9295f6148feb",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:07:01.595Z"
+    },
+    {
+      "id": "fbef469f-4ef8-4da8-a3ff-1671ea07dce7",
+      "topic": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」を手掛かりに、作品が別の媒体へ移るとき、何を保ち、何を変えることに価値があるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:00:39.328Z"
+    },
+    {
+      "id": "f94a629c-9e7e-4a67-a88b-20ac567921ad",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」を手掛かりに、試験で得た手応えを、どこまで次の設計・運用判断へ移してよいか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T08:00:39.328Z"
+    },
+    {
+      "id": "b7134200-fadd-4d3a-914d-02c9b2946130",
+      "topic": "「&#8220;East of Eden&#8221; Is at the Library; Now It Comes to TV」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T06:56:47.026Z"
+    },
+    {
+      "id": "b4c4dc60-e519-4d1a-ba7d-c5dba5d2d96f",
+      "topic": "「Why do planes keep circling before landing? The UN has a plan to fix it」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T06:49:48.038Z"
+    },
+    {
+      "id": "416d98b0-7f49-4bbd-a654-456757ae7c99",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」の主張を検証するには、どの観測と比較条件が必要か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T06:49:47.447Z"
+    },
+    {
+      "id": "b29a08dc-34b7-4b5d-a7e5-1a711747d831",
+      "topic": "「RS-25 Engine Tests at NASA Stennis」で報告された変化は何か。予定と確認済みの結果を区別できるか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T06:42:38.466Z"
+    },
+    {
+      "id": "8b155a05-bd3a-48c8-b043-93b8b81f7d5c",
+      "topic": "「Why do planes keep circling before landing? The UN has a plan to fix it」の主張を検証するには、どの観測と比較条件が必要か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T06:42:38.466Z"
+    },
+    {
+      "id": "6cbe10a5-9e3c-47bf-b5e2-2f3269afad67",
+      "topic": "文化 歴史 Libraryをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T05:56:46.253Z"
+    },
+    {
+      "id": "5dfd23a5-6d1f-4f3b-afbe-e89f40e8d58d",
+      "topic": "社会 国際 United Nationsをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T05:56:46.253Z"
+    },
+    {
+      "id": "39fb7dd9-2355-4d58-bcd6-0f827fa01959",
+      "topic": "科学 自然 NASAをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T05:56:46.253Z"
+    },
+    {
+      "id": "e8639c72-f27b-46ea-989a-08cbfe595595",
+      "topic": "科学 自然 NASAをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T05:29:50.261Z"
+    },
+    {
+      "id": "b8140dc4-7cc6-43b4-b51a-31cb3ab3b7da",
+      "topic": "科学 自然 NASAをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T05:10:12.438Z"
+    },
+    {
+      "id": "e0cdf582-190b-4c58-861e-bac89af69d19",
+      "topic": "科学 自然 NASAをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T04:56:31.040Z"
+    },
+    {
+      "id": "3a78d202-5a2f-4abd-a7f3-3a4d5ae2dd84",
+      "topic": "社会 国際 United Nationsをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T04:56:31.040Z"
+    },
+    {
+      "id": "06f9de08-f0a7-4ed3-9647-07e555c3ca2b",
+      "topic": "文化 歴史 Libraryをめぐる記録と考察",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-10-26T04:56:31.040Z"
+    }
+  ],
+  "memories": [],
+  "interests": [],
+  "operation": {
+    "operation": {
+      "id": "continuous-20261027",
+      "startsAt": "2026-10-27T11:00:00.000Z",
+      "endsAt": null,
+      "dailyAt": "20:00",
+      "runTimes": [
+        "06:00",
+        "18:00",
+        "22:00"
+      ],
+      "intervalDays": 1,
+      "maxArticles": 1,
+      "genres": [
+        "ai",
+        "pc",
+        "economy",
+        "world",
+        "science",
+        "culture",
+        "environment"
+      ],
+      "continuous": true
+    },
+    "timezone": "Asia/Tokyo",
+    "state": "active",
+    "nextRunAt": "2026-12-06T21:00:00.000Z",
+    "lastRunAt": "2026-12-06T13:05:04.778Z",
+    "days": [
+      {
+        "day": "2026-11-22@06:00",
+        "dueAt": "2026-11-21T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-22T00:59:58.764Z",
+        "finishedAt": "2026-11-22T01:06:58.753Z",
+        "articles": [
+          {
+            "jobId": "e6d78b0d-0974-4ad4-8565-53b6c8509f62",
+            "genre": "economy",
+            "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-22T01:06:56.413Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 83,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1427,
+                "summaryMs": 10,
+                "generationMs": 16,
+                "validationMs": 20
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "7af36a04e50a6955b2b47d5dc8b4ba1bd60266d4f868b63a55e1dc9cc58c063f",
+                  "inputCharacters": 4713,
+                  "outputCharacters": 0,
+                  "elapsedMs": 6,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "086c0e09dba60b1b28c270ae24ef4840b705dcaa71c6c0de452ecef2e4b01a18",
+                  "inputCharacters": 8287,
+                  "outputCharacters": 0,
+                  "elapsedMs": 4,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-22@18:00",
+        "dueAt": "2026-11-22T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-22T09:00:12.671Z",
+        "finishedAt": "2026-11-22T09:07:36.929Z",
+        "articles": [
+          {
+            "jobId": "77fbe316-f249-4d8d-962e-be0304aa2f13",
+            "genre": "culture",
+            "title": "“I Love Lucy” … in the Kitchen",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-22T09:00:30.666Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 424826,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": true,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 64,
+                "summaryMs": 160334,
+                "generationMs": 263453,
+                "validationMs": 210
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "5200019fca7438c24d7841abd48496187ba880f6d8098f114c4b553bcad48f84",
+                  "inputCharacters": 5558,
+                  "outputCharacters": 161,
+                  "elapsedMs": 160298,
+                  "attempts": 2,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 1554,
+                  "outputTokens": 80,
+                  "totalMs": 116228.8086,
+                  "loadMs": 73757.9742,
+                  "evaluationMs": 8525.573
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "7e2b8f690e0c8343e441b0e5e1ffae9d4d15611c75b80ebfcfc0d6a4e2005640",
+                  "inputCharacters": 5154,
+                  "outputCharacters": 1744,
+                  "elapsedMs": 263440,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 2241,
+                  "outputTokens": 2145,
+                  "totalMs": 263422.2268,
+                  "loadMs": 43.3958,
+                  "evaluationMs": 251558.193
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-22@22:00",
+        "dueAt": "2026-11-22T13:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-22T13:04:45.454Z",
+        "finishedAt": "2026-11-22T13:11:17.384Z",
+        "articles": [
+          {
+            "jobId": "51345324-86f4-4ee5-81a7-11eade14d778",
+            "genre": "economy",
+            "title": "Federal Reserve announces College Fed Challenge winners",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-22T13:04:54.276Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 375121,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": true,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 2466,
+                "summaryMs": 74273,
+                "generationMs": 300717,
+                "validationMs": 115
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "1f51ec3b481d23460501b98fabce56faf84d90394050ed075ab7232e846bc99f",
+                  "inputCharacters": 6220,
+                  "outputCharacters": 596,
+                  "elapsedMs": 74251,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 1813,
+                  "outputTokens": 236,
+                  "totalMs": 74237.4181,
+                  "loadMs": 38002.936,
+                  "evaluationMs": 24971.78
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "676eefafc5c65a14453431b246c7c962013b6d91ea09bc7b51790781ccdd6d21",
+                  "inputCharacters": 8838,
+                  "outputCharacters": 2450,
+                  "elapsedMs": 300634,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 3749,
+                  "outputTokens": 2427,
+                  "totalMs": 300610.0897,
+                  "loadMs": 9.6854,
+                  "evaluationMs": 279403.609
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-23@06:00",
+        "dueAt": "2026-11-22T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-22T21:00:25.425Z",
+        "finishedAt": "2026-11-22T21:05:33.302Z",
+        "articles": [
+          {
+            "jobId": "cd85485a-00da-4728-8edc-0f7fba8b83da",
+            "genre": "science",
+            "title": "65 Years of Human Spaceflight at NASA Johnson",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-22T21:00:33.904Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "ollama/gemma4:e4b",
+              "elapsedMs": 297376,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 131,
+                "summaryMs": 66321,
+                "generationMs": 230880,
+                "validationMs": 145
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "b91d47e05734dc4a58bd9d62377da850bf412e624ad0300c81dd14dd1bcebb45",
+                  "inputCharacters": 8052,
+                  "outputCharacters": 206,
+                  "elapsedMs": 55001,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 2022,
+                  "outputTokens": 91,
+                  "totalMs": 54977.9733,
+                  "loadMs": 33669.7456,
+                  "evaluationMs": 9765.725,
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E1"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "cf485ed3fc7bd8ccc318d690219c88b78112214574321e178bc59e407408e30b",
+                  "inputCharacters": 8518,
+                  "outputCharacters": 205,
+                  "elapsedMs": 11291,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 2251,
+                  "outputTokens": 91,
+                  "totalMs": 11277.9139,
+                  "loadMs": 10.7707,
+                  "evaluationMs": 9449.001
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "1d3893437cbe379d1d3ec5ff1f0e7e86233678f225be225cd4bbb0d779ef2324",
+                  "inputCharacters": 5593,
+                  "outputCharacters": 1681,
+                  "elapsedMs": 230871,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 2265,
+                  "outputTokens": 1960,
+                  "totalMs": 230834.662,
+                  "loadMs": 6.2832,
+                  "evaluationMs": 219344.756
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-23@18:00",
+        "dueAt": "2026-11-23T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-24T05:35:48.025Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-23@22:00",
+        "dueAt": "2026-11-23T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-24T05:35:48.025Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-24@06:00",
+        "dueAt": "2026-11-23T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-24T05:35:48.025Z",
+        "finishedAt": "2026-11-24T05:43:52.542Z",
+        "articles": [
+          {
+            "jobId": "91220e36-6b31-4ec3-b286-8380a02b9147",
+            "genre": "science",
+            "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-24T05:36:16.951Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "ollama/gemma4:e4b",
+              "elapsedMs": 443727,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 7400,
+                "summaryMs": 88309,
+                "generationMs": 355043,
+                "validationMs": 332
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "7d3dd7f65748d7ac2887dec02947be0e5bac027896abf4a6c22256f40f464d4c",
+                  "inputCharacters": 6405,
+                  "outputCharacters": 444,
+                  "elapsedMs": 62741,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 1803,
+                  "outputTokens": 235,
+                  "totalMs": 62626.2163,
+                  "loadMs": 25542.1771,
+                  "evaluationMs": 27685.334,
+                  "validationIssues": [
+                    "SUMMARY_MODALITY_LOST:E1"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "93e5be0a6b02df297c9242f4c6ace124dae1ea12ef6a6d36c8fcc238404016fe",
+                  "inputCharacters": 7108,
+                  "outputCharacters": 358,
+                  "elapsedMs": 25406,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 2161,
+                  "outputTokens": 198,
+                  "totalMs": 25376.4797,
+                  "loadMs": 6.9979,
+                  "evaluationMs": 23047.384
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "1da74bdecc14f9cd83636276cbe428e0a7ba06a8110598123487a27ef1bdc596",
+                  "inputCharacters": 6716,
+                  "outputCharacters": 1893,
+                  "elapsedMs": 354906,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 2621,
+                  "outputTokens": 2836,
+                  "totalMs": 354767.2686,
+                  "loadMs": 5.2366,
+                  "evaluationMs": 341726.875
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-24@18:00",
+        "dueAt": "2026-11-24T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-24@22:00",
+        "dueAt": "2026-11-24T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-25@06:00",
+        "dueAt": "2026-11-24T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-25@18:00",
+        "dueAt": "2026-11-25T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-25@22:00",
+        "dueAt": "2026-11-25T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-26@06:00",
+        "dueAt": "2026-11-25T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-26@18:00",
+        "dueAt": "2026-11-26T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-26@22:00",
+        "dueAt": "2026-11-26T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-27@06:00",
+        "dueAt": "2026-11-26T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-27@18:00",
+        "dueAt": "2026-11-27T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-27@22:00",
+        "dueAt": "2026-11-27T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-28@06:00",
+        "dueAt": "2026-11-27T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-28@18:00",
+        "dueAt": "2026-11-28T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-28@22:00",
+        "dueAt": "2026-11-28T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-11-29T12:40:20.702Z",
+        "articles": []
+      },
+      {
+        "day": "2026-11-29@06:00",
+        "dueAt": "2026-11-28T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-29T12:40:20.702Z",
+        "finishedAt": "2026-11-29T12:46:54.413Z",
+        "articles": [
+          {
+            "jobId": "937ed7e2-d568-4045-b892-5ae1fb12daa9",
+            "genre": "science",
+            "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-29T12:40:44.233Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "ollama/gemma4:e4b",
+              "elapsedMs": 366748,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 82,
+                "summaryMs": 50211,
+                "generationMs": 316025,
+                "validationMs": 328
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "16590acec8a8b57ac7058fab6075583a54c81b2df93e599d51caf3db67eb2d2e",
+                  "inputCharacters": 2663,
+                  "outputCharacters": 202,
+                  "elapsedMs": 50200,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 896,
+                  "outputTokens": 102,
+                  "totalMs": 50177.8784,
+                  "loadMs": 33571.8748,
+                  "evaluationMs": 11853.845
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "dfbf4989af8dc4c63450c82b3b958c89918e5c92bd5e137485db3429d29b2553",
+                  "inputCharacters": 5307,
+                  "outputCharacters": 1587,
+                  "elapsedMs": 315961,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 2290,
+                  "outputTokens": 2524,
+                  "totalMs": 315625.6969,
+                  "loadMs": 7.8756,
+                  "evaluationMs": 304657.347
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-29@18:00",
+        "dueAt": "2026-11-29T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-29T13:04:54.701Z",
+        "finishedAt": "2026-11-29T14:04:50.521Z",
+        "articles": [
+          {
+            "jobId": "0eb67c3b-32df-44a4-8dd9-c32c92babf9e",
+            "genre": "economy",
+            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 2,
+            "nextAttemptAt": "2026-11-29T13:08:14.113Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 50,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 2182,
+                "summaryMs": 11,
+                "generationMs": 13,
+                "validationMs": 24
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "5ce9206c85493c69698cf0c8ad0ed4a4b1e14963234d0158c93f55a88ecce9e4",
+                  "inputCharacters": 5200,
+                  "outputCharacters": 0,
+                  "elapsedMs": 8,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "153e51aca5da2879172b28cf59d1473605e38ada25d8be0a235129892b5f5e24",
+                  "inputCharacters": 7922,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-29@22:00",
+        "dueAt": "2026-11-29T13:00:00.000Z",
+        "state": "failed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-29T14:07:20.922Z",
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-11-30@06:00",
+        "dueAt": "2026-11-29T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-30T13:22:51.317Z",
+        "finishedAt": "2026-11-30T13:23:01.191Z",
+        "articles": [
+          {
+            "jobId": "f13d4e6b-130e-467d-b7ec-0687f24cb9ab",
+            "genre": "science",
+            "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-30T13:22:58.659Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 41,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 50,
+                "summaryMs": 5,
+                "generationMs": 27,
+                "validationMs": 6
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "78004b060bcddeb38f52a641439e861a921206039ab243545a317e39a2c611eb",
+                  "inputCharacters": 2642,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "6efd158e61d6728b73cf1012000334e3885818057674a3035663f0c63d25a0d5",
+                  "inputCharacters": 5053,
+                  "outputCharacters": 0,
+                  "elapsedMs": 20,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-30@18:00",
+        "dueAt": "2026-11-30T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-30T13:25:48.467Z",
+        "finishedAt": "2026-11-30T13:25:54.359Z",
+        "articles": [
+          {
+            "jobId": "c3ff9e44-b188-41df-adf9-90b72f7cc4b2",
+            "genre": "science",
+            "title": "Alpenglow Bathes Himalayas in Gold",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-30T13:25:54.048Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 30,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 33,
+                "summaryMs": 5,
+                "generationMs": 11,
+                "validationMs": 12
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "25281768ba045253ff53a2b3271c2f7719530929c2c042b120ee6442b3fbfc83",
+                  "inputCharacters": 6801,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "6949f459a38e56daa33110faf05c3a810f4a52283fb8f1157d4b589a8b97de5d",
+                  "inputCharacters": 4918,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-11-30@22:00",
+        "dueAt": "2026-11-30T13:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-11-30T13:28:32.014Z",
+        "finishedAt": "2026-11-30T13:28:40.919Z",
+        "articles": [
+          {
+            "jobId": "97d38b29-73d6-43da-8d24-7d83dd47b600",
+            "genre": "science",
+            "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-11-30T13:28:39.174Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 31,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1396,
+                "summaryMs": 5,
+                "generationMs": 10,
+                "validationMs": 15
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "1926e611236e039f61b68534b3c39d82b3aaff5c220573a8e445e9ed177c72fe",
+                  "inputCharacters": 8276,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "50fa2af994972310be2ab456a9a5d08f029b07b0813af398aff860ceb355a9f1",
+                  "inputCharacters": 6190,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-01@06:00",
+        "dueAt": "2026-11-30T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-02T09:07:57.556Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-01@18:00",
+        "dueAt": "2026-12-01T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-02T09:07:57.556Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-01@22:00",
+        "dueAt": "2026-12-01T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-02T09:07:57.556Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-02@06:00",
+        "dueAt": "2026-12-01T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-02T09:07:57.556Z",
+        "finishedAt": "2026-12-02T09:08:10.502Z",
+        "articles": [
+          {
+            "jobId": "d461191b-7986-42b6-ab20-11d35ce4ca79",
+            "genre": "economy",
+            "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-02T09:08:07.116Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 145,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1650,
+                "summaryMs": 103,
+                "generationMs": 19,
+                "validationMs": 21
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "2139d5fc347dc51146c6fa674c0ccf1159eb9f4afe9bf406a7bc173ffd4a7f2e",
+                  "inputCharacters": 8493,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "89869c72be0bc700fe90c4ad422b948dbf063b893019b3480364aa9858a7289b",
+                  "inputCharacters": 9345,
+                  "outputCharacters": 0,
+                  "elapsedMs": 4,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-02@18:00",
+        "dueAt": "2026-12-02T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-02T09:11:05.865Z",
+        "finishedAt": "2026-12-02T09:11:13.794Z",
+        "articles": [
+          {
+            "jobId": "f1d0b69b-f5de-43cc-95c6-2ac54e051133",
+            "genre": "science",
+            "title": "NASA Launches Foundation Model to Support Medical Research",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-02T09:11:13.477Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 26,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 68,
+                "summaryMs": 11,
+                "generationMs": 9,
+                "validationMs": 5
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "c0045fa963c4fb547d7aeb17ab42035123ae5d3c78d03efa7cb1384d98f3802c",
+                  "inputCharacters": 6529,
+                  "outputCharacters": 0,
+                  "elapsedMs": 9,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "2fc44d20e1a3475ab2ecb3516d356e5e2d86584685aff03977d7262f1b720705",
+                  "inputCharacters": 5075,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-02@22:00",
+        "dueAt": "2026-12-02T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T06:04:32.358Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-03@06:00",
+        "dueAt": "2026-12-02T21:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T06:04:32.358Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-03@18:00",
+        "dueAt": "2026-12-03T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T06:04:32.358Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-03@22:00",
+        "dueAt": "2026-12-03T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T06:04:32.358Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-04@06:00",
+        "dueAt": "2026-12-03T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-04T06:04:32.358Z",
+        "finishedAt": "2026-12-04T06:04:43.953Z",
+        "articles": [
+          {
+            "jobId": "b87e12e0-6e62-468b-9fbe-3d862744867b",
+            "genre": "economy",
+            "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-04T06:04:41.185Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 46,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1626,
+                "summaryMs": 9,
+                "generationMs": 15,
+                "validationMs": 19
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "aa53f38c56abcd019f23b258909e357301959688495f273bf277ba5c81532912",
+                  "inputCharacters": 5300,
+                  "outputCharacters": 0,
+                  "elapsedMs": 5,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "dd86b8578731dc26739413990c0dfbb3aec0846cb12537980739076eafc1dd7e",
+                  "inputCharacters": 8154,
+                  "outputCharacters": 0,
+                  "elapsedMs": 4,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-04@18:00",
+        "dueAt": "2026-12-04T09:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T19:30:31.356Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-04@22:00",
+        "dueAt": "2026-12-04T13:00:00.000Z",
+        "state": "missed",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-04T19:30:31.356Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-05@06:00",
+        "dueAt": "2026-12-04T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-04T21:04:45.978Z",
+        "finishedAt": "2026-12-04T21:04:59.777Z",
+        "articles": [
+          {
+            "jobId": "ab93fd5c-1e2c-4c9b-b9b3-0d7c4baed36f",
+            "genre": "environment",
+            "title": "Natural gas generation set summer record as renewables gained market share",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-04T21:04:56.027Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 49,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1967,
+                "summaryMs": 10,
+                "generationMs": 10,
+                "validationMs": 28
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "3f113293569841c653b3c6b827d9b839bb1cc62ddabd3a92271ddbdd68ff37c6",
+                  "inputCharacters": 9704,
+                  "outputCharacters": 0,
+                  "elapsedMs": 5,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "2ea78ca49f445dd79dd9a30502ace09bf27d62b253bc994e4295b2daae56e785",
+                  "inputCharacters": 7122,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-05@18:00",
+        "dueAt": "2026-12-05T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-05T11:03:27.972Z",
+        "finishedAt": "2026-12-05T11:03:42.908Z",
+        "articles": [
+          {
+            "jobId": "80f1db28-b211-4cc7-b5f9-e3181ae4db3f",
+            "genre": "economy",
+            "title": "Federal Reserve Board announces approval of application by First Bancorp",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-05T11:03:37.413Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 62,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 1482,
+                "summaryMs": 9,
+                "generationMs": 30,
+                "validationMs": 20
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "b7366880027beae9abf6512dba692b5720be769493998efe92aa5c94b05045d0",
+                  "inputCharacters": 5440,
+                  "outputCharacters": 0,
+                  "elapsedMs": 5,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "15aeb2fa0cc710faa6698abfc06b13c1e8c6933e3eb572b5cfb75497bffc1d5b",
+                  "inputCharacters": 8121,
+                  "outputCharacters": 0,
+                  "elapsedMs": 20,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-05@22:00",
+        "dueAt": "2026-12-05T13:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-05T13:00:00.673Z",
+        "finishedAt": "2026-12-05T13:00:10.586Z",
+        "articles": [
+          {
+            "jobId": "a27c718e-78c9-48d3-b391-45e0fb783273",
+            "genre": "science",
+            "title": "Sols 5091-5096: The Little Camera That Could",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-05T13:00:09.669Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 99,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 127,
+                "summaryMs": 7,
+                "generationMs": 10,
+                "validationMs": 14
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "061b5c34a61297fe63657b8510a3b04ff9190858d5484260fe68fc2958ca316b",
+                  "inputCharacters": 4097,
+                  "outputCharacters": 0,
+                  "elapsedMs": 4,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "8f7a47c9b8bbde48be979a8ba6f7d6ce3912d48c231834c414db34cb607ce117",
+                  "inputCharacters": 4882,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-06@06:00",
+        "dueAt": "2026-12-05T21:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-05T23:01:56.185Z",
+        "finishedAt": "2026-12-05T23:02:05.607Z",
+        "articles": [
+          {
+            "jobId": "31a7834a-746d-44e1-9e70-f8b183b1a3b2",
+            "genre": "science",
+            "title": "Artemis III Crew Inspects Orion",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-05T23:02:02.831Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 43,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 2416,
+                "summaryMs": 10,
+                "generationMs": 14,
+                "validationMs": 18
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "b1087a0dcb8617e1b7cffe0197c897f6f2ea75608dc7521cf6a6e0e0f6da4fa0",
+                  "inputCharacters": 6052,
+                  "outputCharacters": 0,
+                  "elapsedMs": 8,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "45bc4b2c1da7f9b6b79b59051ec110481fcd41035d037727bc3d32a1ecc03286",
+                  "inputCharacters": 6780,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-06@18:00",
+        "dueAt": "2026-12-06T09:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-06T09:05:04.688Z",
+        "finishedAt": "2026-12-06T09:05:15.455Z",
+        "articles": [
+          {
+            "jobId": "ae709b26-104e-40c3-b24e-a7472aa1471d",
+            "genre": "science",
+            "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-06T09:05:13.256Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 25,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 114,
+                "summaryMs": 6,
+                "generationMs": 8,
+                "validationMs": 6
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "ae27a2c23bbb3ef3910565aa3d5b6e6499aae785b093154fb2de56b932d670be",
+                  "inputCharacters": 2858,
+                  "outputCharacters": 0,
+                  "elapsedMs": 3,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "58559fb00873015f5b4e140abf4e088e924ba2a846d056e29c8503aeea35ceb6",
+                  "inputCharacters": 5299,
+                  "outputCharacters": 0,
+                  "elapsedMs": 1,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-06@22:00",
+        "dueAt": "2026-12-06T13:00:00.000Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-06T13:05:04.778Z",
+        "finishedAt": "2026-12-06T13:05:17.136Z",
+        "articles": [
+          {
+            "jobId": "dd95ad31-8e3e-43eb-b624-66a2ae51404d",
+            "genre": "pc",
+            "title": "2026 – A year in recap – Windows Accessibility",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-06T13:05:14.884Z",
+            "model": {
+              "requested": "ollama/gemma4:e4b",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 52,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 161,
+                "summaryMs": 10,
+                "generationMs": 30,
+                "validationMs": 7
+              },
+              "calls": [
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "65e6bfd4fcb18497373fe073dfcfb69a0019b79824ed5c39ae41c19ae42af2da",
+                  "inputCharacters": 7613,
+                  "outputCharacters": 0,
+                  "elapsedMs": 4,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "a3ac462998bca85ab17d6d7052f39ee6af2df4fe5b8e2e5a42b6dbfbb6dd0cee",
+                  "inputCharacters": 4961,
+                  "outputCharacters": 0,
+                  "elapsedMs": 1,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "day": "2026-12-07@06:00",
+        "dueAt": "2026-12-06T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-07@18:00",
+        "dueAt": "2026-12-07T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-07@22:00",
+        "dueAt": "2026-12-07T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-08@06:00",
+        "dueAt": "2026-12-07T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-08@18:00",
+        "dueAt": "2026-12-08T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-08@22:00",
+        "dueAt": "2026-12-08T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-09@06:00",
+        "dueAt": "2026-12-08T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-09@18:00",
+        "dueAt": "2026-12-09T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-09@22:00",
+        "dueAt": "2026-12-09T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-10@06:00",
+        "dueAt": "2026-12-09T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-10@18:00",
+        "dueAt": "2026-12-10T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-10@22:00",
+        "dueAt": "2026-12-10T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-11@06:00",
+        "dueAt": "2026-12-10T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-11@18:00",
+        "dueAt": "2026-12-11T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-11@22:00",
+        "dueAt": "2026-12-11T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-12@06:00",
+        "dueAt": "2026-12-11T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-12@18:00",
+        "dueAt": "2026-12-12T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-12@22:00",
+        "dueAt": "2026-12-12T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-13@06:00",
+        "dueAt": "2026-12-12T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-13@18:00",
+        "dueAt": "2026-12-13T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-13@22:00",
+        "dueAt": "2026-12-13T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      }
+    ]
+  },
+  "research": {
+    "openInquiries": 22,
+    "exhaustedInquiries": 67,
+    "interestScores": [
+      {
+        "genre": "science",
+        "score": 51
+      },
+      {
+        "genre": "economy",
+        "score": 47
+      },
+      {
+        "genre": "world",
+        "score": 37
+      },
+      {
+        "genre": "ai",
+        "score": 34.5
+      },
+      {
+        "genre": "culture",
+        "score": 34
+      },
+      {
+        "genre": "pc",
+        "score": 31
+      },
+      {
+        "genre": "environment",
+        "score": 25
+      }
+    ],
+    "lastSelection": {
+      "sources": [
+        {
+          "id": "jaxa-ja",
+          "score": 51,
+          "candidateLimit": 7
+        },
+        {
+          "id": "nasa-science",
+          "score": 51,
+          "candidateLimit": 7
+        },
+        {
+          "id": "riken-ja",
+          "score": 51,
+          "candidateLimit": 7
+        },
+        {
+          "id": "windows-pc",
+          "score": 31,
+          "candidateLimit": 5
+        }
+      ]
+    }
+  },
+  "archive": {
+    "saved": 89,
+    "selected": 89,
+    "excluded": {}
+  },
+  "system": {
+    "readAt": "2026-12-06T13:05:17.042Z",
+    "supervisorActive": false,
+    "pollSeconds": 60,
+    "maxJobsPerCycle": 3,
+    "provider": "ollama",
+    "model": "gemma4:e4b",
+    "access": "read-only"
+  }
+}

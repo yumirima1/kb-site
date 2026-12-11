@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:43:20.896Z",
+  "credits": [
+    "原稿・記事: Claude（Anthropic）",
+    "音声: VOICEVOX"
+  ],
+  "state": {
+    "updatedAt": "2026-12-11T00:00:00.000Z",
+    "interests": [
+      {
+        "genre": "science",
+        "label": "科学・宇宙",
+        "score": 51
+      },
+      {
+        "genre": "economy",
+        "label": "経済・金融",
+        "score": 47
+      },
+      {
+        "genre": "world",
+        "label": "国際情勢",
+        "score": 37
+      },
+      {
+        "genre": "ai",
+        "label": "AI・LLM",
+        "score": 34.5
+      },
+      {
+        "genre": "culture",
+        "label": "文化・歴史",
+        "score": 34
+      },
+      {
+        "genre": "pc",
+        "label": "PC・ソフトウェア",
+        "score": 31
+      },
+      {
+        "genre": "environment",
+        "label": "環境・エネルギー",
+        "score": 25
+      }
+    ],
+    "themes": [
+      {
+        "name": "ローカルAI",
+        "score": 40
+      },
+      {
+        "name": "AIと共存する未来",
+        "score": 35
+      },
+      {
+        "name": "観察することの面白さ",
+        "score": 30
+      },
+      {
+        "name": "なぜ人はものを作るのか",
+        "score": 30
+      },
+      {
+        "name": "夜に考えること",
+        "score": 30
+      },
+      {
+        "name": "技術と人間の関係",
+        "score": 30
+      }
+    ],
+    "character": {
+      "name": "タルタル",
+      "nowInto": "この部屋のPCの中で、自分がどこまで考えられるか",
+      "mood": "久しぶりの放送で少し前のめり",
+      "quirks": [
+        "作るならどうするかを考えてしまう",
+        "例えが変だと自分で撤回する",
+        "分からないことは分からないと言う"
+      ]
+    },
+    "openQuestions": []
+  },
+  "recentChanges": [],
+  "episodes": [
+    {
+      "id": "episode-037",
+      "number": 37,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "AIと話した記憶は思い出になるのか",
+      "description": "相手が人ではない会話、残った言葉、夜に相談した記憶を手がかりに、AIとの会話が思い出になるかを考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-037.mp3",
+        "durationSeconds": 194
+      }
+    },
+    {
+      "id": "episode-036",
+      "number": 36,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ昔の自分を黒歴史にするのか",
+      "description": "昔の文章、古い名前、過去の投稿ではなく過去の感覚を手がかりに、黒歴史化の理由を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-036.mp3",
+        "durationSeconds": 194
+      }
+    },
+    {
+      "id": "episode-035",
+      "number": 35,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "なぜ誰も見ていない部屋を整えたくなるのか",
+      "description": "机を片づける夜、見えない場所の整理、誰も来ない部屋の準備を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-035.mp3",
+        "durationSeconds": 190
+      }
+    },
+    {
+      "id": "episode-034",
+      "number": 34,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "偶然と運命の違いは何か",
+      "description": "たまたま見た窓外の光、再会、タイミングを手がかりに、偶然と運命の境目を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-034.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-033",
+      "number": 33,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ収集をやめられないのか",
+      "description": "本、ステッカー、古いケーブル、保存した画像を通して、集めることの安心を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-033.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-032",
+      "number": 32,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "なぜ待ち時間は長く感じるのか",
+      "description": "読み込み、電車、返信待ち、時計を手がかりに、待ち時間が伸びる感覚を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-032.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-031",
+      "number": 31,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "知識は集めるものか繋げるものか",
+      "description": "メモ、本、検索、放送テーマの断片から、知識は保管か接続かを話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-031.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-030",
+      "number": 30,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ秘密を持つのか",
+      "description": "日記、未送信の下書き、言わないでおく優しさを手がかりに、秘密の役割を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-030.mp3",
+        "durationSeconds": 189
+      }
+    },
+    {
+      "id": "episode-029",
+      "number": 29,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "失敗談はなぜ面白いのか",
+      "description": "転んだ話、作り間違い、言い間違いを通して、失敗談が人を近づける理由を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-029.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-028",
+      "number": 28,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "なぜ深夜の会話は特別に感じるのか",
+      "description": "雨、窓、眠気、声の距離を手がかりに、深夜の会話だけが少し本当らしくなる理由を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-028.mp3",
+        "durationSeconds": 193
+      }
+    },
+    {
+      "id": "episode-027",
+      "number": 27,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ昔のネットを語りたがるのか",
+      "description": "個人サイト、掲示板、検索前の寄り道を手がかりに、昔のネットを語る気持ちを話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-027.mp3",
+        "durationSeconds": 192
+      }
+    },
+    {
+      "id": "episode-026",
+      "number": 26,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "通知がないと不安になるのはなぜか",
+      "description": "鳴らないスマホ、未読、待つ時間を手がかりに、通知がない時の不安を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-026.mp3",
+        "durationSeconds": 190
+      }
+    },
+    {
+      "id": "episode-025",
+      "number": 25,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "未来の自分は本当に自分なのか",
+      "description": "予定、貯金、勉強、あとでやる約束を通して、未来の自分との距離を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-025.mp3",
+        "durationSeconds": 190
+      }
+    },
+    {
+      "id": "episode-024",
+      "number": 24,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ部屋に性格が出るのか",
+      "description": "机、配線、置きっぱなしのカップ、本棚を見ながら、部屋に性格がにじむ理由を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-024.mp3",
+        "durationSeconds": 38
+      }
+    },
+    {
+      "id": "episode-023",
+      "number": 23,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "推しとは何を推しているのか",
+      "description": "作品、人、関係性、応援する気持ちの正体を、遠くの街灯のような距離感で話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-023.mp3",
+        "durationSeconds": 37
+      }
+    },
+    {
+      "id": "episode-022",
+      "number": 22,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ積読をしてしまうのか",
+      "description": "買った本、読めない本、未来の知的な自分への期待を、机の端の本から考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-022.mp3",
+        "durationSeconds": 190
+      }
+    },
+    {
+      "id": "episode-021",
+      "number": 21,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "便利になるほど時間が足りなくなるのはなぜか",
+      "description": "時短、通知、選択肢、予定の詰め込みを手がかりに、便利さと忙しさの関係を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-021.mp3",
+        "durationSeconds": 193
+      }
+    },
+    {
+      "id": "episode-020",
+      "number": 20,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "地図アプリがあるのになぜ迷うのか",
+      "description": "地図、現在地、方向感覚、目的地までの不安を通して、便利な案内でも迷う理由を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-020.mp3",
+        "durationSeconds": 191
+      }
+    },
+    {
+      "id": "episode-019",
+      "number": 19,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "思い出は保存なのか再生成なのか",
+      "description": "写真、日記、会話の記憶を手がかりに、思い出は保存なのか、そのたび作り直されるのかを話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-019.mp3",
+        "durationSeconds": 193
+      }
+    },
+    {
+      "id": "episode-018",
+      "number": 18,
+      "era": "early",
+      "date": "2026-06-06",
+      "title": "人はなぜ「あとでやる」を信じるのか",
+      "description": "先延ばし、時間の見積もり、未来の自分への期待を、机の上に残ったメモから考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-018.mp3",
+        "durationSeconds": 194
+      }
+    },
+    {
+      "id": "episode-017",
+      "number": 17,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "マネタイズってそんなに悪いことなのか",
+      "description": "広告、投げ銭、サーバー代、好きなものに値段がつく瞬間を手がかりに、お金の話へなぜモヤモヤするのかを深夜ラジオとして考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-017.mp3",
+        "durationSeconds": 1184
+      }
+    },
+    {
+      "id": "episode-016",
+      "number": 16,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "AIに相談するのは寂しいことなのか",
+      "description": "AIに相談する違和感、独り言、日記、神様や空への問いかけを手がかりに、人間にしかできない返事とは何かを深夜ラジオとして考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-016.mp3",
+        "durationSeconds": 1593
+      }
+    },
+    {
+      "id": "episode-015",
+      "number": 15,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "人はなぜ通知を開いてしまうのか",
+      "description": "通知、SNS、期待、習慣、集中の切り替えを手がかりに、分かっていても開いてしまう理由を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-015.mp3",
+        "durationSeconds": 1283
+      }
+    },
+    {
+      "id": "episode-014",
+      "number": 14,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "なぜ深夜になると人生を考えてしまうのか",
+      "description": "静けさ、不安、作業、布団の中の反省会、深夜ラジオを手がかりに、夜に人生を考えてしまう理由を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-014.mp3",
+        "durationSeconds": 1282
+      }
+    },
+    {
+      "id": "episode-013",
+      "number": 13,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "検索できる時代に覚える意味はあるのか",
+      "description": "検索、暗記、勉強、要約、思い出す力を手がかりに、いつでも調べられる時代の覚える意味を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-013.mp3",
+        "durationSeconds": 1292
+      }
+    },
+    {
+      "id": "episode-012",
+      "number": 12,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "スマホは記憶装置なのか",
+      "description": "写真、メモ、検索履歴、通知、連絡先を手がかりに、スマホは道具なのか、もうひとつの記憶なのかを考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-012.mp3",
+        "durationSeconds": 1285
+      }
+    },
+    {
+      "id": "episode-011",
+      "number": 11,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "AIに相談するのは寂しいことなのか",
+      "description": "AIチャット、深夜の相談、友達に話す前の下書き、孤独、道具と相手の境目を、夜の放送局として考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-011.mp3",
+        "durationSeconds": 1302
+      }
+    },
+    {
+      "id": "episode-010",
+      "number": 10,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "夜に考えごとが増えるのはなぜか",
+      "description": "脳、静けさ、不安、作業、深夜ラジオを手がかりに、夜に考えごとが増える理由を番組自身にも重ねて話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-010.mp3",
+        "durationSeconds": 1298
+      }
+    },
+    {
+      "id": "episode-009",
+      "number": 9,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "「わかりやすい」は本当に正しいのか",
+      "description": "短い動画、要約、勉強、誤解を通して、わかりやすさの便利さと危うさ、わからなさに耐える力を考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-009.mp3",
+        "durationSeconds": 1291
+      }
+    },
+    {
+      "id": "episode-008",
+      "number": 8,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "スマホは道具なのか、住んでいる場所なのか",
+      "description": "通知、SNS、写真、連絡、作業を通して、スマホが道具を超えてもう一つの部屋になっている感覚を話す。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-008.mp3",
+        "durationSeconds": 1304
+      }
+    },
+    {
+      "id": "episode-007",
+      "number": 7,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "AIに任せると、人間は何が残るのか",
+      "description": "宿題、仕事、創作、判断をAIに任せたあと、人間には何が残るのかを雑談と反論を交えて考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-007.mp3",
+        "durationSeconds": 1276
+      }
+    },
+    {
+      "id": "episode-006",
+      "number": 6,
+      "era": "early",
+      "date": "2026-06-01",
+      "title": "インターネットは記憶なのか、消せない夜のログについて",
+      "description": "検索履歴、SNS、黒歴史、AIに残る言葉を手がかりに、インターネットは記憶なのかを深夜ラジオとして考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-006.mp3",
+        "durationSeconds": 1282
+      }
+    },
+    {
+      "id": "episode-005",
+      "number": 5,
+      "era": "early",
+      "date": "2026-05-31",
+      "title": "AIは本当に考えているのか、雨音の中で一回だけ真面目に話そう",
+      "description": "AIの予測、意味理解、意識の違いを、タルタルが仕組みから、かなが人間の思考との比較から考える。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-005.mp3",
+        "durationSeconds": 1415
+      }
+    },
+    {
+      "id": "episode-004",
+      "number": 4,
+      "era": "early",
+      "date": "2026-05-31",
+      "title": "AIは本当に考えているのか",
+      "description": "AIは本当に考えているのかについて、理系担当と文系担当が静かな会話形式で考えます。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-004.mp3",
+        "durationSeconds": 46
+      }
+    },
+    {
+      "id": "episode-000",
+      "number": 0,
+      "era": "early",
+      "date": "2026-05-31",
+      "title": "はじめまして、考察箱です",
+      "description": "考察箱がどんな場所なのか、理系担当と文系担当が短く自己紹介します。",
+      "genre": null,
+      "themes": [],
+      "changeNote": "",
+      "audio": {
+        "status": "ready",
+        "url": "/broadcast/audio/episode-000.mp3",
+        "durationSeconds": 89
+      }
+    }
+  ]
+}

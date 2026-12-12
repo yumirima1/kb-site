@@ -296,5 +296,105 @@
   "author": {
     "engine": "claude",
     "model": "claude-opus-5-5"
-  }
+  },
+  "notebook": {
+    "entries": [
+      {
+        "id": "f-038-1",
+        "kind": "fact",
+        "text": "コダック社は2026年12月8日、マイクロフィルムの製造を再開すると発表した。",
+        "source": "https://current.ndl.go.jp/car/288724",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-2",
+        "kind": "fact",
+        "text": "背景として、サイバー攻撃やデータ消失からデジタルアーカイブを守るため、アナログとデジタルの保存を組み合わせる組織が増えていることを挙げている。",
+        "source": "https://current.ndl.go.jp/car/288724",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-3",
+        "kind": "fact",
+        "text": "販売は独占販売パートナーのイギリスのGenus社を通じて、2027年から世界中で行うとしている。",
+        "source": "https://current.ndl.go.jp/car/288724",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-4",
+        "kind": "fact",
+        "text": "再開の理由として、業界で最後に残っていた大手の供給元が2025年に撤退し、供給が細くなっていたことを挙げている。",
+        "source": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-5",
+        "kind": "fact",
+        "text": "製造元は、記録保存の基準どおりに現像・保管した場合に500年もつように作られている、と説明している。",
+        "source": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-6",
+        "kind": "fact",
+        "text": "国立公文書館は2027年1月22日に、災害時にアーカイブズを守る連携をテーマにした国際オンラインセミナーを開く。",
+        "source": "https://current.ndl.go.jp/car/288726",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "f-038-7",
+        "kind": "fact",
+        "text": "コダック社は、約100年前に大規模な商用マイクロフィルムの仕組みで先駆けとなったと述べている。",
+        "source": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "h-038-1",
+        "kind": "hypothesis",
+        "text": "フィルムが古びないとされるのは、縮小された像そのものが写っていて、拡大すれば読めるからではないか。",
+        "episode": "episode-038",
+        "date": "2026-12-12",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "h-038-2",
+        "kind": "hypothesis",
+        "text": "デジタルでは消失や書き換えが静かに起きるため、「書き換えも削除もできない」ことが保存の強みとして求められている。",
+        "episode": "episode-038",
+        "date": "2026-12-12",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "h-038-3",
+        "kind": "hypothesis",
+        "text": "記録が長く残るかどうかは、媒体の性能より、作り続ける人・保管する人・読む人が続くかどうかで決まる。",
+        "episode": "episode-038",
+        "date": "2026-12-12",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "j-038-1",
+        "kind": "judgment",
+        "text": "今回の再開は、デジタルを捨てる動きではなく、探す速さはデジタル、変わらなさはフィルムと役目を分ける動きと読める。",
+        "episode": "episode-038",
+        "date": "2026-12-12",
+        "basis": [
+          "f-038-2",
+          "h-038-2"
+        ]
+      }
+    ],
+    "checked": []
+  },
+  "letters": []
 }

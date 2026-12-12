@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:03:31.215Z",
+  "generatedAt": "2026-12-12T08:03:42.170Z",
   "credits": [
     "原稿・記事: Claude（Anthropic）",
     "音声: VOICEVOX:青山龍星 / VOICEVOX:玄野武宏"
@@ -107,6 +107,39 @@
       ]
     }
   ],
+  "research": {
+    "facts": 7,
+    "hypotheses": {
+      "open": 3,
+      "supported": 0,
+      "refuted": 0,
+      "mixed": 0
+    },
+    "open": [
+      {
+        "id": "h-038-1",
+        "text": "フィルムが古びないとされるのは、縮小された像そのものが写っていて、拡大すれば読めるからではないか。",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "h-038-2",
+        "text": "デジタルでは消失や書き換えが静かに起きるため、「書き換えも削除もできない」ことが保存の強みとして求められている。",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "h-038-3",
+        "text": "記録が長く残るかどうかは、媒体の性能より、作り続ける人・保管する人・読む人が続くかどうかで決まる。",
+        "episode": "episode-038",
+        "date": "2026-12-12"
+      }
+    ],
+    "checked": []
+  },
+  "letters": {
+    "endpoint": null
+  },
   "episodes": [
     {
       "id": "episode-038",

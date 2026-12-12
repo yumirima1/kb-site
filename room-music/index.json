@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "tracks": [
+    {
+      "file": "01.mp3",
+      "title": "窓辺の猫",
+      "seconds": 210
+    },
+    {
+      "file": "02.mp3",
+      "title": "雨の踏切",
+      "seconds": 228
+    },
+    {
+      "file": "03.mp3",
+      "title": "深夜のCRT",
+      "seconds": 194
+    },
+    {
+      "file": "04.mp3",
+      "title": "冬の街灯",
+      "seconds": 222
+    }
+  ]
+}

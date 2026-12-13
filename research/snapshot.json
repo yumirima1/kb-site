@@ -84,9 +84,31 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-06T13:05:17.042Z"
+    "lastSeenAt": "2026-12-13T12:18:06.028Z"
   },
   "notes": [
+    {
+      "id": "e0c310c4-17c6-4d6b-b89e-fbba5b2d7bc8",
+      "jobId": "e0c310c4-17c6-4d6b-b89e-fbba5b2d7bc8",
+      "title": "「Windows PC gaming in 2026: More playing, less waiting」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-13T12:18:06.028Z",
+      "genre": "pc",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
+    {
+      "id": "2a4cb2e4-a496-4f72-890f-e0a4fbb48ae6",
+      "jobId": "2a4cb2e4-a496-4f72-890f-e0a4fbb48ae6",
+      "title": "「An Introduction to AI Secure LLM Safety Leaderboard」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-13T12:08:28.029Z",
+      "genre": "ai",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
     {
       "id": "8efbebe2-d348-4747-bfc3-b59f7b519156",
       "jobId": "8efbebe2-d348-4747-bfc3-b59f7b519156",
@@ -1069,6 +1091,38 @@
   ],
   "news": [
     {
+      "id": "7e8d90a4-4837-40ef-b91b-b318e65c48ff",
+      "title": "Windows PC gaming in 2026: More playing, less waiting",
+      "source": "Windows Experience Blog",
+      "url": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
+      "publishedAt": "2026-12-09T16:00:39.000Z",
+      "fetchedAt": "2026-12-13T12:17:22.506Z",
+      "summary": "From LAN parties in a friend’s basement to handheld sessions on the go, Windows has been home to PC gaming",
+      "content": "From LAN parties in a friend’s basement to handheld sessions on the go, Windows has been home to PC gaming",
+      "truncated": true,
+      "genre": "pc",
+      "summaryJa": [
+        "発信者は、Windows 11を更新して一部の市場でXBOX modeを試し、Advanced Shader Delivery対応ゲームを探すよう案内している。"
+      ],
+      "titleJa": "2026年のWindows PCゲーム:もっと遊べて、待ち時間は少なく"
+    },
+    {
+      "id": "f5c69de7-33e8-4af0-ae65-24647b677c53",
+      "title": "An Introduction to AI Secure LLM Safety Leaderboard",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/leaderboard-decodingtrust",
+      "publishedAt": "2024-01-26T00:00:00.000Z",
+      "fetchedAt": "2026-12-13T12:08:18.811Z",
+      "summary": "In particular, DecodingTrust 1) offers comprehensive trustworthiness perspectives for a holistic trustworthiness evaluation, 2) provides novel red-teaming algorithms tailored for",
+      "content": "In particular, DecodingTrust 1) offers comprehensive trustworthiness perspectives for a holistic trustworthiness evaluation, 2) provides novel red-teaming algorithms tailored for",
+      "truncated": true,
+      "genre": "ai",
+      "summaryJa": [
+        "研究チームは、HFのleaderboardテンプレートを使い、LLMの安全性評価に特化した新しいLLM Safety Leaderboardを公開したと発表した。",
+        "研究チームは、すべての信頼性の観点で一貫して他より優れる単一のLLMは存在しないという知見を報告している。"
+      ]
+    },
+    {
       "id": "a69c0655-2793-49ec-8ba3-f473a8acf696",
       "title": "2026 – A year in recap – Windows Accessibility",
       "source": "Windows Experience Blog",
@@ -1902,6 +1956,24 @@
     }
   ],
   "jobs": [
+    {
+      "id": "dcd7143c-f9ef-4117-8a09-f7ba74ad59ea",
+      "topic": "「Windows PC gaming in 2026: More playing, less waiting」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-13T12:17:01.927Z"
+    },
+    {
+      "id": "0146614a-2382-4910-84c1-5c564402be63",
+      "topic": "「An Introduction to AI Secure LLM Safety Leaderboard」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-13T12:04:57.061Z"
+    },
     {
       "id": "dd95ad31-8e3e-43eb-b624-66a2ae51404d",
       "topic": "「2026 – A year in recap – Windows Accessibility」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
@@ -3147,12 +3219,12 @@
     }
   },
   "archive": {
-    "saved": 89,
-    "selected": 89,
+    "saved": 91,
+    "selected": 91,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-06T13:05:17.042Z",
+    "readAt": "2026-12-13T12:18:06.028Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

@@ -84,9 +84,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-13T12:18:06.028Z"
+    "lastSeenAt": "2026-12-13T22:03:36.882Z"
   },
   "notes": [
+    {
+      "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "jobId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "title": "「In-state refineries supply most of the transportation fuels consumed in Alaska」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-13T22:03:36.882Z",
+      "genre": "environment",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "e0c310c4-17c6-4d6b-b89e-fbba5b2d7bc8",
       "jobId": "e0c310c4-17c6-4d6b-b89e-fbba5b2d7bc8",
@@ -1091,6 +1102,23 @@
   ],
   "news": [
     {
+      "id": "29545b82-69c8-424e-9817-dd3db4ab9370",
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "source": "EIA Today in Energy",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "fetchedAt": "2026-12-13T22:02:22.076Z",
+      "summary": "Video: Video summary of Alaska’s role in the transportation fuels market for the West Coast of the United States.",
+      "content": "Video: Video summary of Alaska’s role in the transportation fuels market for the West Coast of the United States.",
+      "truncated": true,
+      "genre": "environment",
+      "summaryJa": [
+        "資料は、遠隔地の集落を結ぶために航空移動が必要なので、アラスカではジェット燃料の需要が特に強いと述べている。",
+        "資料は、アラスカの輸送用燃料が主に州内の製油所から供給され、パイプラインや鉄道、トラック、船舶で配送されると述べている。"
+      ],
+      "titleJa": "州内の製油所がアラスカで消費される輸送用燃料の大半を供給している"
+    },
+    {
       "id": "7e8d90a4-4837-40ef-b91b-b318e65c48ff",
       "title": "Windows PC gaming in 2026: More playing, less waiting",
       "source": "Windows Experience Blog",
@@ -1957,6 +1985,15 @@
   ],
   "jobs": [
     {
+      "id": "32a62672-bbb3-4cb3-9571-fdd70a523194",
+      "topic": "「In-state refineries supply most of the transportation fuels consumed in Alaska」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-13T22:02:22.196Z"
+    },
+    {
       "id": "dcd7143c-f9ef-4117-8a09-f7ba74ad59ea",
       "topic": "「Windows PC gaming in 2026: More playing, less waiting」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -2805,20 +2842,92 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-13T21:00:00.000Z",
-    "lastRunAt": null,
+    "nextRunAt": "2026-12-14T09:00:00.000Z",
+    "lastRunAt": "2026-12-13T22:02:08.237Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
         "dueAt": "2026-12-13T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-13T22:02:08.237Z",
+        "finishedAt": "2026-12-13T22:03:39.487Z",
+        "articles": [
+          {
+            "jobId": "32a62672-bbb3-4cb3-9571-fdd70a523194",
+            "genre": "environment",
+            "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-13T22:02:22.196Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 72678,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 794,
+                "summaryMs": 0,
+                "generationMs": 71467,
+                "validationMs": 17
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "0cae2d876a7801f40b52bc540f9bfc2e91af0aa8e19b11cb26829e9553c04ea7",
+                  "inputCharacters": 14248,
+                  "outputCharacters": 3406,
+                  "elapsedMs": 63360,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E3",
+                    "SUMMARY_UNKNOWN_NAME:E5",
+                    "SUMMARY_NO_ACCEPTED_FACT:D1",
+                    "SUMMARY_UNKNOWN_NAME:E4",
+                    "SUMMARY_UNKNOWN_NAME:E6",
+                    "SUMMARY_NO_ACCEPTED_FACT:D2"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "de7a8d5de8bd1f2f649eb0f5518b1a2191ed68a81f1d109ce8a13cb6258de33f",
+                  "inputCharacters": 9177,
+                  "outputCharacters": 413,
+                  "elapsedMs": 7091,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-14@18:00",
@@ -3099,7 +3208,7 @@
     ]
   },
   "research": {
-    "openInquiries": 22,
+    "openInquiries": 25,
     "exhaustedInquiries": 67,
     "interestScores": [
       {
@@ -3123,15 +3232,30 @@
         "score": 29
       },
       {
-        "genre": "pc",
+        "genre": "environment",
         "score": 26
       },
       {
-        "genre": "environment",
-        "score": 20
+        "genre": "pc",
+        "score": 26
       }
     ],
     "themes": [
+      {
+        "label": "refineries",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "state",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "supply",
+        "score": 36,
+        "observations": 1
+      },
       {
         "label": "federal",
         "score": 21,
@@ -3176,55 +3300,40 @@
         "label": "developing",
         "score": 6,
         "observations": 1
-      },
-      {
-        "label": "engine",
-        "score": 6,
-        "observations": 1
-      },
-      {
-        "label": "ethiopians",
-        "score": 6,
-        "observations": 1
-      },
-      {
-        "label": "flee",
-        "score": 6,
-        "observations": 1
       }
     ],
     "lastSelection": {
       "sources": [
         {
           "id": "jaxa-ja",
-          "score": 51,
-          "candidateLimit": 7
+          "score": 46,
+          "candidateLimit": 6
         },
         {
           "id": "nasa-science",
-          "score": 51,
-          "candidateLimit": 7
+          "score": 46,
+          "candidateLimit": 6
         },
         {
           "id": "riken-ja",
-          "score": 51,
-          "candidateLimit": 7
+          "score": 46,
+          "candidateLimit": 6
         },
         {
-          "id": "windows-pc",
-          "score": 31,
-          "candidateLimit": 5
+          "id": "eia-environment",
+          "score": 20,
+          "candidateLimit": 4
         }
       ]
     }
   },
   "archive": {
-    "saved": 91,
-    "selected": 91,
+    "saved": 92,
+    "selected": 92,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-13T12:18:06.028Z",
+    "readAt": "2026-12-13T22:03:36.882Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

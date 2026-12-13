@@ -1,0 +1,60 @@
+{
+  "updatedAt": "2026-12-13T22:03:36.882Z",
+  "hypotheses": [
+    {
+      "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54:1",
+      "text": "アラスカの航空燃料は、州内製油所の稼働停止時に域外からの船舶輸送が補う比率が上がる。",
+      "check": "今後のEIAの報告で、アラスカの製油所停止期のワシントン州やカリフォルニア州からの船舶出荷量が増えていれば当たりとみる。",
+      "status": "open",
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "checks": []
+    },
+    {
+      "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54:2",
+      "text": "Olympic Pipelineの停止は、Pacific Northwest内の燃料供給に他の経路より大きな影響を与える。",
+      "check": "同パイプライン停止時の供給や価格への影響を示す資料が出て、バージ輸送より影響が大きければ当たりとみる。",
+      "status": "open",
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "checks": []
+    }
+  ],
+  "radioChecks": [],
+  "relations": [
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "EIA",
+      "relation": "報告書を案内する",
+      "object": "West Coast Transportation Fuels Markets"
+    },
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "Pacific Northwestの製油所",
+      "relation": "燃料を供給する",
+      "object": "西海岸の他の州"
+    },
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "Olympic Pipeline",
+      "relation": "結ぶ",
+      "object": "Ferndale-Anacortes製油所群とPortland"
+    },
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "アラスカの航空移動",
+      "relation": "需要を高める",
+      "object": "ジェット燃料"
+    },
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "船舶輸送",
+      "relation": "補う",
+      "object": "アラスカの州内生産"
+    },
+    {
+      "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
+      "subject": "アラスカの州内製油所",
+      "relation": "燃料を供給する",
+      "object": "アラスカの輸送用燃料市場"
+    }
+  ]
+}

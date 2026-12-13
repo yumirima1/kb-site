@@ -2804,7 +2804,7 @@
       "oncePerDay": true
     },
     "timezone": "Asia/Tokyo",
-    "state": "scheduled",
+    "state": "active",
     "nextRunAt": "2026-12-13T21:00:00.000Z",
     "lastRunAt": null,
     "days": [

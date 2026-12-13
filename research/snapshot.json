@@ -1234,7 +1234,11 @@
       "summary": "What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
       "content": "What used to be considered a hole in the sky is now known to astronomers as a dark molecular cloud.",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "かつて空の穴と考えられていた場所が、天文学者によって暗黒分子雲として知られている。",
+        "蛇の担架座（Ophiuchus）の方向にある、Barnard 68として知られる雲が、最も注目すべき暗黒吸収星雲の一つである。"
+      ]
     },
     {
       "id": "6253e814-8f00-4a8f-af0c-2d0189237b4d",
@@ -1246,7 +1250,10 @@
       "summary": "Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and",
       "content": "Remnants like these are the clouds of gas and dust that remain following the explosion of a massive star and",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "Webbからの高解像度な赤外線観測が、Cas Aの元の星の構造と進化に関する新しい詳細を明らかにした。"
+      ]
     },
     {
       "id": "b065e71f-7da6-415f-841f-11d2cdbace9e",
@@ -1258,7 +1265,10 @@
       "summary": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated",
       "content": "For 65 years, NASA’s Johnson Space Center in Houston has helped shape human spaceflight, from the Gemini missions that demonstrated",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "3つのミッションは、計画以上の研究を達成し、長期ミッションでの人間の価値を示した。"
+      ]
     },
     {
       "id": "4c2eb81c-b94e-47d5-95e8-4ae04ab54863",
@@ -1270,7 +1280,11 @@
       "summary": "The University of California, Los Angeles won the 23rd Annual National College Fed Challenge.",
       "content": "The University of California, Los Angeles won the 23rd Annual National College Fed Challenge.",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "University of California, Los Angelesが第23回年次全国大学Fed Challengeで優勝したことを発表した。",
+        "UCLAが第23回年次全国大学Fed Challengeで優勝し、学部生に米国の経済や金融政策を学ばせるチーム競技であった。"
+      ]
     },
     {
       "id": "cb2bb8e7-5844-4848-8d84-cc84b8cc15cc",
@@ -1282,7 +1296,10 @@
       "summary": "—This is a guest post by Ellie Hart, an archives processing technician in the Music Division.",
       "content": "—This is a guest post by Ellie Hart, an archives processing technician in the Music Division.",
       "truncated": true,
-      "genre": "culture"
+      "genre": "culture",
+      "summaryJa": [
+        "これらの料理本、メモ、切り抜きは、sitcom「I Love Lucy」の成功のおかげで、第二次世界大戦後のアメリカで最も有名なカップルの一組の私生活のあまり知られていない側面を洞察している。"
+      ]
     },
     {
       "id": "6a5f2c50-67e1-49f9-b5bc-fa62edbff3d2",
@@ -1306,7 +1323,10 @@
       "summary": "The Federal Reserve on Thursday announced a revised tentative schedule of Federal Open Market Committee meetings in 2027.",
       "content": "The Federal Reserve on Thursday announced a revised tentative schedule of Federal Open Market Committee meetings in 2027.",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserveは木曜日に2027年のFederal Open Market Committeeの会議の改訂された暫定スケジュールを発表した。"
+      ]
     },
     {
       "id": "0901888c-1300-4460-8086-33900b5f27bb",
@@ -1330,7 +1350,10 @@
       "summary": "Somewhere in the darkness of the Arctic Ocean, 12 people and a dog named Örkki are drifting right now across",
       "content": "Somewhere in the darkness of the Arctic Ocean, 12 people and a dog named Örkki are drifting right now across",
       "truncated": true,
-      "genre": "world"
+      "genre": "world",
+      "summaryJa": [
+        "12人とÖrkkiという犬が、北極海の暗闇で凍った海を漂っている状況を報告している。"
+      ]
     },
     {
       "id": "308a072e-b277-4cb7-90b3-eaa38b03bca5",
@@ -1342,7 +1365,11 @@
       "summary": "U.S. citizens interested in joining the astronaut corps have until 11:59 p.m. EST Thursday, Dec. 3, to submit their completed",
       "content": "U.S. citizens interested in joining the astronaut corps have until 11:59 p.m. EST Thursday, Dec. 3, to submit their completed",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "BigCodeBenchは、LLMに139ライブラリから複数の関数呼び出しを構成するよう挑戦する1,140の関数レベルタスクを含む。",
+        "研究チームは、GPT-4oが他のモデルを大きく上回り、DeepSeekCoder-V2が2番目の層にあると発見した。"
+      ]
     },
     {
       "id": "68bf16e5-53fa-449d-a83c-a957d8768970",
@@ -1354,7 +1381,11 @@
       "summary": "2026年11月2日、欧州における人文・社会科学分野のオープンな学術コミュニケーション発展のための研究基盤OPERASのブログにおいて、欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大され、OREの資金提供の対象となっている11か国に拠点を置く研究機関に所属する250万人以",
       "content": "2026年11月2日、欧州における人文・社会科学分野のオープンな学術コミュニケーション発展のための研究基盤OPERASのブログにおいて、欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大され、OREの資金提供の対象となっている11か国に拠点を置く研究機関に所属する250万人以",
       "truncated": true,
-      "genre": "culture"
+      "genre": "culture",
+      "summaryJa": [
+        "欧州委員会（EC）が設立したオープンアクセス出版プラットフォーム“Open Research Europe”（ORE）の参加資格が拡大し、250万人以上の研究者が出版費用なしに論文を出版できるようになったと発表した。",
+        "プラットフォームは、出版・査読・キュレーション（Publish, Review, Curate：PRC）モデルを採用し、論文は厳格な審査後に組版やDOIが付与される。"
+      ]
     },
     {
       "id": "016ba11a-219f-429d-bb20-d3cc4d64134d",
@@ -1366,7 +1397,11 @@
       "summary": "理化学研究所（理研）環境資源科学研究センター バイオものづくりデザイン研究チームの白井 智量 チームディレクター、小川 友希 研究員、細胞生産研究チーム（研究当時）の近藤 昭彦 チームディレクター（研究当時）の研究チームは酵素の環境変化に強い「安定性」や物質変換の能力である高い「反応性」などの複数機能を、機械学習[1]を用いて同時に最適化する技術を開発しまし",
       "content": "理化学研究所（理研）環境資源科学研究センター バイオものづくりデザイン研究チームの白井 智量 チームディレクター、小川 友希 研究員、細胞生産研究チーム（研究当時）の近藤 昭彦 チームディレクター（研究当時）の研究チームは酵素の環境変化に強い「安定性」や物質変換の能力である高い「反応性」などの複数機能を、機械学習[1]を用いて同時に最適化する技術を開発しまし",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "研究チームは機械学習を用いて、酵素の安定性や反応性など複数機能を同時に最適化する技術を開発した。",
+        "研究チームは機械学習を活用することで、酵素が反応する物質の種類を変えながら、活性と熱安定性の両立を目指した設計が可能であることを示した。"
+      ]
     },
     {
       "id": "ae93d9a3-b18e-4624-b177-fd5d87c339d5",
@@ -1378,7 +1413,11 @@
       "summary": "This high-performance, highly adaptable research platform is designed to accelerate the development and testing of advanced aviation technologies.",
       "content": "This high-performance, highly adaptable research platform is designed to accelerate the development and testing of advanced aviation technologies.",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "この高性能で高い適応性を持つ研究プラットフォームは、先進的な航空技術の開発と試験を加速させるように設計されている。",
+        "この航空機は、内部および外部の場所に最大2,000ポンドの実験ペイロードを収容でき、幅広い研究と飛行試験の機会を可能にする。"
+      ]
     },
     {
       "id": "78758294-c42d-4cd9-9e4d-4c80ab993b05",
@@ -1390,7 +1429,10 @@
       "summary": "We build an evaluation set automatically, mining OpenReview for passages where reviewers explicitly affirm or dispute a paper's originality and",
       "content": "We build an evaluation set automatically, mining OpenReview for passages where reviewers explicitly affirm or dispute a paper's originality and",
       "truncated": true,
-      "genre": "ai"
+      "genre": "ai",
+      "summaryJa": [
+        "Open Ko-LLM Leaderboardのビジョンは、研究者が結果を共有しLLM分野の隠れた才能を発見できるようにすることで、活気ある韓国LLM評価エコシステムを育成することである。"
+      ]
     },
     {
       "id": "a5808825-16bc-4548-b2e3-c0e1fdb5d22d",
@@ -1402,7 +1444,11 @@
       "summary": "Explanation: One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image",
       "content": "Explanation: One of our Solar System's most tantalizing worlds, Enceladus is backlit by the Sun in this Cassini spacecraft image",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "Enceladusが2009年1月1日のCassini spacecraftの画像で、太陽に逆光気味に写っていることが説明された。",
+        "劇的な照明が、土星の直径500キロメートルの衛星の南極から空間に連続して噴出するプルームを明らかにした。"
+      ]
     },
     {
       "id": "4ae1804d-c3cd-4426-a47e-75189eb08aa4",
@@ -1414,7 +1460,11 @@
       "summary": "The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:",
       "content": "The Federal Open Market Committee approved the following statement for release by a 12 – 0 vote:",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "委員会は、Federal Reserveの二重の責務を支持し、連邦基金金利の目標レンジを1/4パーセントポイント引き上げ、3-3/4から4パーセントにすることを決定した。",
+        "今回の政策行動は、委員会が目指す2パーセントの目標へのより早い回帰を支援するだろう。"
+      ]
     },
     {
       "id": "8b47525f-afca-476c-aaff-cf919d4d764a",
@@ -1426,7 +1476,11 @@
       "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "毎日、専門の天文学者による簡単な解説とともに、私たちの魅力的な宇宙の異なる画像または写真が特集される。",
+        "Keighley Rockcliffe、Robert Nemiroff、Jerry Bonnell、Cecilia Chirentiが著者および編集者を務めた。"
+      ]
     },
     {
       "id": "0e1ff4c2-9355-4d41-99f8-a8104fb197db",
@@ -1438,7 +1492,10 @@
       "summary": "This is about people’: UN warns of impact of deadly drone strikes in Sudan",
       "content": "This is about people’: UN warns of impact of deadly drone strikes in Sudan",
       "truncated": true,
-      "genre": "world"
+      "genre": "world",
+      "summaryJa": [
+        "広範囲にわたるドローン攻撃の激化と、それに伴う民間人への直接的な影響が確認された。これは、生活に必要なサービスに影響を及ぼしている。"
+      ]
     },
     {
       "id": "1d616cb4-8dd9-4362-b279-a2aa271d107f",
@@ -1450,7 +1507,11 @@
       "summary": "The bulletin recommends careful component placement, finite element analysis, controlled solder fillet height, thorough inspection, and functional thermal shock testing",
       "content": "The bulletin recommends careful component placement, finite element analysis, controlled solder fillet height, thorough inspection, and functional thermal shock testing",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "環境受入試験において、プリント基板アセンブリ上で厚膜チップ抵抗器の本体に2件のひび割れが観察された。",
+        "プリント基板上のセラミック本体コンポーネントにおける曲げ誘起クラッキングのリスクを軽減するため、コンポーネントの配置、有限要素解析、制御されたはんだフィレットの高さ、徹底的な検査、および機能的熱衝撃試験が推奨されている。"
+      ]
     },
     {
       "id": "4ab34597-7c7a-415b-bca9-c131555ab179",
@@ -1462,7 +1523,11 @@
       "summary": "That same care shapes our latest Windows experiences, building on these foundational improvements with new possibilities that make everyday moments",
       "content": "That same care shapes our latest Windows experiences, building on these foundational improvements with new possibilities that make everyday moments",
       "truncated": true,
-      "genre": "pc"
+      "genre": "pc",
+      "summaryJa": [
+        "Windowsの最新の体験は、基礎的な改善の上に構築され、日常の瞬間をよりシンプルで直感的にする新しい可能性を提供している。",
+        "Windows Updateが改善され、更新のタイミングをより制御し、再起動を減らすよう更新をよりうまく調整し、適用にかかる時間を継続的に短縮する。"
+      ]
     },
     {
       "id": "24d26e41-93ad-48da-8edf-f2f1e5e8c0b1",
@@ -1474,7 +1539,11 @@
       "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "毎日、天文学者が書いた簡単な解説とともに、私たちの魅力的な宇宙の異なる画像または写真が特集される。",
+        "Robert Nemiroff、Jerry Bonnell、Cecilia Chirenti、Keighley Rockcliffeが著者および編集者としてクレジットされている。"
+      ]
     },
     {
       "id": "564c9254-f169-43a2-9ff2-97ef5ae8a491",
@@ -1486,7 +1555,11 @@
       "summary": "The Federal Reserve Board announced Friday that it will extend, until November 4, the comment period on its proposal to",
       "content": "The Federal Reserve Board announced Friday that it will extend, until November 4, the comment period on its proposal to",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserve Boardは、BancFirst CorporationがOklahoma City, OklahomaのSpirit BankCorp, Inc.と合併し、それによりTulsa, OklahomaのSpiritBankを間接的に取得するための申請を火曜日に承認した。",
+        "Boardはまた、BancFirstがSpiritBankと合併し、SpiritBankの所在地に支店を設立・運営することについても承認した。"
+      ]
     },
     {
       "id": "4cc65e77-796f-4142-a31c-3e65f6f12cb2",
@@ -1498,7 +1571,11 @@
       "summary": "The Federal Reserve Board on Friday released the results of the 2025 Survey of Consumer Finances, which provides the public",
       "content": "The Federal Reserve Board on Friday released the results of the 2025 Survey of Consumer Finances, which provides the public",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserve Boardは、2025年Survey of Consumer Financesの結果を公表し、アメリカの世帯経済状況に関する詳細な知見を公衆と政策立案者に提供した。",
+        "本調査は1989年以来3年ごとに実施されており、アメリカの世帯経済状況に関する広範な時系列情報を提供している。"
+      ]
     },
     {
       "id": "d5bfb0a4-9362-4fc0-bed7-09e0d07f6ab0",
@@ -1510,7 +1587,11 @@
       "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "毎日、専門の天文学者によって書かれた簡単な解説とともに、魅惑的な宇宙の異なる画像または写真が紹介される。",
+        "Robert Nemiroff、Jerry Bonnell、Cecilia Chirenti、Keighley Rockcliffeが著者および編集者を務めている。"
+      ]
     },
     {
       "id": "670ba206-0a92-4eab-a598-4f70018ca61a",
@@ -1522,7 +1603,10 @@
       "summary": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on September",
       "content": "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on September",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserve Boardは火曜日に、預金機関に提供される割引率を検討し決定した最近の会議の議事録を公表した。"
+      ]
     },
     {
       "id": "22339b1f-8aa5-475e-b52c-ee5ff3b257e4",
@@ -1534,7 +1618,10 @@
       "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "毎日、魅惑的な宇宙の異なる画像または写真が特集され、専門の天文学者によって短い解説が添えられる。"
+      ]
     },
     {
       "id": "0ffe51e5-3eea-4e20-a97c-32ac04ee9e3f",
@@ -1546,7 +1633,10 @@
       "summary": "The UN Transitional Assistance Mission in Somalia, known as UNTMIS, wraps up its work on Saturday and according to Mr.",
       "content": "The UN Transitional Assistance Mission in Somalia, known as UNTMIS, wraps up its work on Saturday and according to Mr.",
       "truncated": true,
-      "genre": "world"
+      "genre": "world",
+      "summaryJa": [
+        "UNTMISは土曜日に活動を終了し、Zenenga氏によると、大きな課題が残るものの、国が回復に向けて進歩を遂げた後の終結であると述べた。"
+      ]
     },
     {
       "id": "ce68e4b9-1069-441b-8f29-094df6899758",
@@ -1558,7 +1648,10 @@
       "summary": "Intricate structures within the Cat’s Head Nebula are illuminated in this mid-infrared view from NASA’s James Webb Space Telescope released",
       "content": "Intricate structures within the Cat’s Head Nebula are illuminated in this mid-infrared view from NASA’s James Webb Space Telescope released",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "Cat’s Head Nebulaの独特な「猫の頭」の形状は、Carina Nebula内の巨大星からの強烈な紫外線放射と風によって時間をかけて形成された可能性が高い。"
+      ]
     },
     {
       "id": "267153ca-1543-4084-98cf-572622ad6e60",
@@ -1570,7 +1663,11 @@
       "summary": "2026年10月31日から11月29日まで、スイス国立図書館が、改修工事に伴う仮庁舎への移転のために一時閉館します。",
       "content": "2026年10月31日から11月29日まで、スイス国立図書館が、改修工事に伴う仮庁舎への移転のために一時閉館します。",
       "truncated": true,
-      "genre": "culture"
+      "genre": "culture",
+      "summaryJa": [
+        "スイス国立図書館は、改修工事に伴う仮庁舎への移転のため、2026年10月31日から11月29日まで一時閉館する。",
+        "スイス国立図書館の工事は2027年に開始し、2034年に竣工する予定である。"
+      ]
     },
     {
       "id": "ecfcbcc9-6685-4aa6-9ae7-9fa884e24993",
@@ -1582,7 +1679,11 @@
       "summary": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "content": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "APODでは、毎日、専門の天文学者によって書かれた簡単な解説とともに、魅力的な宇宙の異なる画像または写真が紹介される。",
+        "このAPODの著者および編集者には、Jerry Bonnell、Cecilia Chirenti、Robert Nemiroff、Keighley Rockcliffeの名前が挙げられている。"
+      ]
     },
     {
       "id": "db8c0138-8aca-4621-980a-3fd76c290311",
@@ -1594,7 +1695,10 @@
       "summary": "AmAmerica’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events",
       "content": "AmAmerica’s newest aerospace expo and air show – MAX POWER – is fast approaching, and NASA has announced key events",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "MAX POWERでは、NASAと外部の協力者が、空と宇宙の未来を定義する最新の航空機、自律走行車、技術などを複数のパーク体験を通じて展示する予定である。"
+      ]
     },
     {
       "id": "631d70fd-8154-49f6-98c7-21e0477b89a1",
@@ -1606,7 +1710,10 @@
       "summary": "The Federal Reserve Board on Friday announced its approval of the application by Fleur Capital Corporation to acquire Simmesport State",
       "content": "The Federal Reserve Board on Friday announced its approval of the application by Fleur Capital Corporation to acquire Simmesport State",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserve Boardは、Fleur Capital CorporationによるSimmesport State Bankの買収申請の承認を金曜日に発表した。"
+      ]
     },
     {
       "id": "0bf74f48-1209-4b39-9016-bfc1a63f62ac",
@@ -1618,7 +1725,10 @@
       "summary": "The Federal Reserve Board on Thursday announced its approval of the application by The Bank of Nova Scotia, of Toronto,",
       "content": "The Federal Reserve Board on Thursday announced its approval of the application by The Bank of Nova Scotia, of Toronto,",
       "truncated": true,
-      "genre": "economy"
+      "genre": "economy",
+      "summaryJa": [
+        "Federal Reserve Boardは、The Bank of Nova ScotiaがMaple Financial Holdings, Inc.を取得し、それによって間接的にMapleMark Bankを取得して銀行持ち株会社になるという申請を木曜日に承認した。"
+      ]
     },
     {
       "id": "93f40faa-75be-4289-97db-2e84c5c4cd72",
@@ -1630,7 +1740,10 @@
       "summary": "NASA Administrator Jared Isaacman has named Troy Asher director of the agency’s Armstrong Flight Research Center in Edwards, California.",
       "content": "NASA Administrator Jared Isaacman has named Troy Asher director of the agency’s Armstrong Flight Research Center in Edwards, California.",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "NASA Administrator Jared Isaacmanが、カリフォルニア州エドワーズにある同機関のArmstrong Flight Research CenterのディレクターとしてTroy Asher氏を指名した。"
+      ]
     },
     {
       "id": "2de81eb0-c5d6-43b2-a2b5-4d977fccc942",
@@ -1642,7 +1755,11 @@
       "summary": "2026年11月15日、公益財団法人松竹大谷図書館（東京都中央区）が、「中央区まるごとミュージアム2026」において、「江戸のおもちゃ絵 知る！",
       "content": "2026年11月15日、公益財団法人松竹大谷図書館（東京都中央区）が、「中央区まるごとミュージアム2026」において、「江戸のおもちゃ絵 知る！",
       "truncated": true,
-      "genre": "culture"
+      "genre": "culture",
+      "summaryJa": [
+        "公益財団法人松竹大谷図書館は、2026年11月15日に「中央区まるごとミュージアム2026」で「江戸のおもちゃ絵 知る！」の講演会＆ワークショップを開催する。",
+        "同館は、令和7年度中央区文化推進事業助成金を使い、「組上燈籠絵」を現代人が楽しめるようリデザインしたワークショップキットを制作した。"
+      ]
     },
     {
       "id": "d8537c03-83d0-41c7-bfeb-25e96e6d360f",
@@ -1654,7 +1771,11 @@
       "summary": "In one experiment, changing just a few words in a prompt shifts a model’s accuracy in identifying which of two",
       "content": "In one experiment, changing just a few words in a prompt shifts a model’s accuracy in identifying which of two",
       "truncated": true,
-      "genre": "ai"
+      "genre": "ai",
+      "summaryJa": [
+        "プロンプトでわずか数語を変更するだけで、2つのアイデアのどちらがより新規かを特定するモデルの精度が50パーセントポイント以上変動することが実験で示された。",
+        "新規性判断の信頼性を検証するため、研究チームはまず、根底にある科学的貢献の独創性について強い証拠がある例を必要とした。"
+      ]
     },
     {
       "id": "1c217f43-8688-4862-8069-56ac8c952df1",
@@ -1666,7 +1787,10 @@
       "summary": "高輝度光科学研究センター XFEL利用研究推進室の貴田 徳明 主幹研究員（理化学研究所 放射光科学研究センター 客員研究員）、理化学研究所 放射光科学研究センターの澤田 桂 高度研究支援専門職らは、X線自由電子レーザー（XFEL）施設SACLAを用いて、X線レーザー照射による固体からのテラヘルツ波放射の観測に世界で初めて成功しました。",
       "content": "高輝度光科学研究センター XFEL利用研究推進室の貴田 徳明 主幹研究員（理化学研究所 放射光科学研究センター 客員研究員）、理化学研究所 放射光科学研究センターの澤田 桂 高度研究支援専門職らは、X線自由電子レーザー（XFEL）施設SACLAを用いて、X線レーザー照射による固体からのテラヘルツ波放射の観測に世界で初めて成功しました。",
       "truncated": true,
-      "genre": "science"
+      "genre": "science",
+      "summaryJa": [
+        "高輝度光科学研究センターの研究チームは、XFEL施設SACLAを用いて、X線レーザー照射による固体からのテラヘルツ波放射の観測に世界で初めて成功した。"
+      ]
     },
     {
       "id": "ea5689de-2e7c-4a75-a377-a0d0b256125b",
@@ -2584,10 +2708,10 @@
   "interests": [],
   "operation": {
     "operation": {
-      "id": "continuous-20261027",
-      "startsAt": "2026-10-27T11:00:00.000Z",
+      "id": "daily-20261213",
+      "startsAt": "2026-12-13T15:00:00.000Z",
       "endsAt": null,
-      "dailyAt": "20:00",
+      "dailyAt": "00:00",
       "runTimes": [
         "06:00",
         "18:00",
@@ -2604,1862 +2728,17 @@
         "culture",
         "environment"
       ],
-      "continuous": true
+      "continuous": true,
+      "oncePerDay": true
     },
     "timezone": "Asia/Tokyo",
-    "state": "active",
-    "nextRunAt": "2026-12-06T21:00:00.000Z",
-    "lastRunAt": "2026-12-06T13:05:04.778Z",
+    "state": "scheduled",
+    "nextRunAt": "2026-12-13T21:00:00.000Z",
+    "lastRunAt": null,
     "days": [
       {
-        "day": "2026-11-22@06:00",
-        "dueAt": "2026-11-21T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-22T00:59:58.764Z",
-        "finishedAt": "2026-11-22T01:06:58.753Z",
-        "articles": [
-          {
-            "jobId": "e6d78b0d-0974-4ad4-8565-53b6c8509f62",
-            "genre": "economy",
-            "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-22T01:06:56.413Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 83,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1427,
-                "summaryMs": 10,
-                "generationMs": 16,
-                "validationMs": 20
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "7af36a04e50a6955b2b47d5dc8b4ba1bd60266d4f868b63a55e1dc9cc58c063f",
-                  "inputCharacters": 4713,
-                  "outputCharacters": 0,
-                  "elapsedMs": 6,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "086c0e09dba60b1b28c270ae24ef4840b705dcaa71c6c0de452ecef2e4b01a18",
-                  "inputCharacters": 8287,
-                  "outputCharacters": 0,
-                  "elapsedMs": 4,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-22@18:00",
-        "dueAt": "2026-11-22T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-22T09:00:12.671Z",
-        "finishedAt": "2026-11-22T09:07:36.929Z",
-        "articles": [
-          {
-            "jobId": "77fbe316-f249-4d8d-962e-be0304aa2f13",
-            "genre": "culture",
-            "title": "“I Love Lucy” … in the Kitchen",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-22T09:00:30.666Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 424826,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": true,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 64,
-                "summaryMs": 160334,
-                "generationMs": 263453,
-                "validationMs": 210
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "5200019fca7438c24d7841abd48496187ba880f6d8098f114c4b553bcad48f84",
-                  "inputCharacters": 5558,
-                  "outputCharacters": 161,
-                  "elapsedMs": 160298,
-                  "attempts": 2,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 1554,
-                  "outputTokens": 80,
-                  "totalMs": 116228.8086,
-                  "loadMs": 73757.9742,
-                  "evaluationMs": 8525.573
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "7e2b8f690e0c8343e441b0e5e1ffae9d4d15611c75b80ebfcfc0d6a4e2005640",
-                  "inputCharacters": 5154,
-                  "outputCharacters": 1744,
-                  "elapsedMs": 263440,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 2241,
-                  "outputTokens": 2145,
-                  "totalMs": 263422.2268,
-                  "loadMs": 43.3958,
-                  "evaluationMs": 251558.193
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-22@22:00",
-        "dueAt": "2026-11-22T13:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-22T13:04:45.454Z",
-        "finishedAt": "2026-11-22T13:11:17.384Z",
-        "articles": [
-          {
-            "jobId": "51345324-86f4-4ee5-81a7-11eade14d778",
-            "genre": "economy",
-            "title": "Federal Reserve announces College Fed Challenge winners",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-22T13:04:54.276Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 375121,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": true,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 2466,
-                "summaryMs": 74273,
-                "generationMs": 300717,
-                "validationMs": 115
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "1f51ec3b481d23460501b98fabce56faf84d90394050ed075ab7232e846bc99f",
-                  "inputCharacters": 6220,
-                  "outputCharacters": 596,
-                  "elapsedMs": 74251,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 1813,
-                  "outputTokens": 236,
-                  "totalMs": 74237.4181,
-                  "loadMs": 38002.936,
-                  "evaluationMs": 24971.78
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "676eefafc5c65a14453431b246c7c962013b6d91ea09bc7b51790781ccdd6d21",
-                  "inputCharacters": 8838,
-                  "outputCharacters": 2450,
-                  "elapsedMs": 300634,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 3749,
-                  "outputTokens": 2427,
-                  "totalMs": 300610.0897,
-                  "loadMs": 9.6854,
-                  "evaluationMs": 279403.609
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-23@06:00",
-        "dueAt": "2026-11-22T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-22T21:00:25.425Z",
-        "finishedAt": "2026-11-22T21:05:33.302Z",
-        "articles": [
-          {
-            "jobId": "cd85485a-00da-4728-8edc-0f7fba8b83da",
-            "genre": "science",
-            "title": "65 Years of Human Spaceflight at NASA Johnson",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-22T21:00:33.904Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "ollama/gemma4:e4b",
-              "elapsedMs": 297376,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 131,
-                "summaryMs": 66321,
-                "generationMs": 230880,
-                "validationMs": 145
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "b91d47e05734dc4a58bd9d62377da850bf412e624ad0300c81dd14dd1bcebb45",
-                  "inputCharacters": 8052,
-                  "outputCharacters": 206,
-                  "elapsedMs": 55001,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 2022,
-                  "outputTokens": 91,
-                  "totalMs": 54977.9733,
-                  "loadMs": 33669.7456,
-                  "evaluationMs": 9765.725,
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E1"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "cf485ed3fc7bd8ccc318d690219c88b78112214574321e178bc59e407408e30b",
-                  "inputCharacters": 8518,
-                  "outputCharacters": 205,
-                  "elapsedMs": 11291,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 2251,
-                  "outputTokens": 91,
-                  "totalMs": 11277.9139,
-                  "loadMs": 10.7707,
-                  "evaluationMs": 9449.001
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "1d3893437cbe379d1d3ec5ff1f0e7e86233678f225be225cd4bbb0d779ef2324",
-                  "inputCharacters": 5593,
-                  "outputCharacters": 1681,
-                  "elapsedMs": 230871,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 2265,
-                  "outputTokens": 1960,
-                  "totalMs": 230834.662,
-                  "loadMs": 6.2832,
-                  "evaluationMs": 219344.756
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-23@18:00",
-        "dueAt": "2026-11-23T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-24T05:35:48.025Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-23@22:00",
-        "dueAt": "2026-11-23T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-24T05:35:48.025Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-24@06:00",
-        "dueAt": "2026-11-23T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-24T05:35:48.025Z",
-        "finishedAt": "2026-11-24T05:43:52.542Z",
-        "articles": [
-          {
-            "jobId": "91220e36-6b31-4ec3-b286-8380a02b9147",
-            "genre": "science",
-            "title": "NASA’s Webb Shows How Supernova Dust Chronicles Star Evolution",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-24T05:36:16.951Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "ollama/gemma4:e4b",
-              "elapsedMs": 443727,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 7400,
-                "summaryMs": 88309,
-                "generationMs": 355043,
-                "validationMs": 332
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "7d3dd7f65748d7ac2887dec02947be0e5bac027896abf4a6c22256f40f464d4c",
-                  "inputCharacters": 6405,
-                  "outputCharacters": 444,
-                  "elapsedMs": 62741,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 1803,
-                  "outputTokens": 235,
-                  "totalMs": 62626.2163,
-                  "loadMs": 25542.1771,
-                  "evaluationMs": 27685.334,
-                  "validationIssues": [
-                    "SUMMARY_MODALITY_LOST:E1"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "93e5be0a6b02df297c9242f4c6ace124dae1ea12ef6a6d36c8fcc238404016fe",
-                  "inputCharacters": 7108,
-                  "outputCharacters": 358,
-                  "elapsedMs": 25406,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 2161,
-                  "outputTokens": 198,
-                  "totalMs": 25376.4797,
-                  "loadMs": 6.9979,
-                  "evaluationMs": 23047.384
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "1da74bdecc14f9cd83636276cbe428e0a7ba06a8110598123487a27ef1bdc596",
-                  "inputCharacters": 6716,
-                  "outputCharacters": 1893,
-                  "elapsedMs": 354906,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 2621,
-                  "outputTokens": 2836,
-                  "totalMs": 354767.2686,
-                  "loadMs": 5.2366,
-                  "evaluationMs": 341726.875
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-24@18:00",
-        "dueAt": "2026-11-24T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-24@22:00",
-        "dueAt": "2026-11-24T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-25@06:00",
-        "dueAt": "2026-11-24T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-25@18:00",
-        "dueAt": "2026-11-25T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-25@22:00",
-        "dueAt": "2026-11-25T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-26@06:00",
-        "dueAt": "2026-11-25T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-26@18:00",
-        "dueAt": "2026-11-26T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-26@22:00",
-        "dueAt": "2026-11-26T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-27@06:00",
-        "dueAt": "2026-11-26T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-27@18:00",
-        "dueAt": "2026-11-27T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-27@22:00",
-        "dueAt": "2026-11-27T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-28@06:00",
-        "dueAt": "2026-11-27T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-28@18:00",
-        "dueAt": "2026-11-28T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-28@22:00",
-        "dueAt": "2026-11-28T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-11-29T12:40:20.702Z",
-        "articles": []
-      },
-      {
-        "day": "2026-11-29@06:00",
-        "dueAt": "2026-11-28T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-29T12:40:20.702Z",
-        "finishedAt": "2026-11-29T12:46:54.413Z",
-        "articles": [
-          {
-            "jobId": "937ed7e2-d568-4045-b892-5ae1fb12daa9",
-            "genre": "science",
-            "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-29T12:40:44.233Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "ollama/gemma4:e4b",
-              "elapsedMs": 366748,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 82,
-                "summaryMs": 50211,
-                "generationMs": 316025,
-                "validationMs": 328
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "16590acec8a8b57ac7058fab6075583a54c81b2df93e599d51caf3db67eb2d2e",
-                  "inputCharacters": 2663,
-                  "outputCharacters": 202,
-                  "elapsedMs": 50200,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 896,
-                  "outputTokens": 102,
-                  "totalMs": 50177.8784,
-                  "loadMs": 33571.8748,
-                  "evaluationMs": 11853.845
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "dfbf4989af8dc4c63450c82b3b958c89918e5c92bd5e137485db3429d29b2553",
-                  "inputCharacters": 5307,
-                  "outputCharacters": 1587,
-                  "elapsedMs": 315961,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 2290,
-                  "outputTokens": 2524,
-                  "totalMs": 315625.6969,
-                  "loadMs": 7.8756,
-                  "evaluationMs": 304657.347
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-29@18:00",
-        "dueAt": "2026-11-29T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-29T13:04:54.701Z",
-        "finishedAt": "2026-11-29T14:04:50.521Z",
-        "articles": [
-          {
-            "jobId": "0eb67c3b-32df-44a4-8dd9-c32c92babf9e",
-            "genre": "economy",
-            "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 2,
-            "nextAttemptAt": "2026-11-29T13:08:14.113Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 50,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 2182,
-                "summaryMs": 11,
-                "generationMs": 13,
-                "validationMs": 24
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "5ce9206c85493c69698cf0c8ad0ed4a4b1e14963234d0158c93f55a88ecce9e4",
-                  "inputCharacters": 5200,
-                  "outputCharacters": 0,
-                  "elapsedMs": 8,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "153e51aca5da2879172b28cf59d1473605e38ada25d8be0a235129892b5f5e24",
-                  "inputCharacters": 7922,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-29@22:00",
-        "dueAt": "2026-11-29T13:00:00.000Z",
-        "state": "failed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-29T14:07:20.922Z",
-        "finishedAt": null,
-        "articles": []
-      },
-      {
-        "day": "2026-11-30@06:00",
-        "dueAt": "2026-11-29T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-30T13:22:51.317Z",
-        "finishedAt": "2026-11-30T13:23:01.191Z",
-        "articles": [
-          {
-            "jobId": "f13d4e6b-130e-467d-b7ec-0687f24cb9ab",
-            "genre": "science",
-            "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-30T13:22:58.659Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 41,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 50,
-                "summaryMs": 5,
-                "generationMs": 27,
-                "validationMs": 6
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "78004b060bcddeb38f52a641439e861a921206039ab243545a317e39a2c611eb",
-                  "inputCharacters": 2642,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "6efd158e61d6728b73cf1012000334e3885818057674a3035663f0c63d25a0d5",
-                  "inputCharacters": 5053,
-                  "outputCharacters": 0,
-                  "elapsedMs": 20,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-30@18:00",
-        "dueAt": "2026-11-30T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-30T13:25:48.467Z",
-        "finishedAt": "2026-11-30T13:25:54.359Z",
-        "articles": [
-          {
-            "jobId": "c3ff9e44-b188-41df-adf9-90b72f7cc4b2",
-            "genre": "science",
-            "title": "Alpenglow Bathes Himalayas in Gold",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-30T13:25:54.048Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 30,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 33,
-                "summaryMs": 5,
-                "generationMs": 11,
-                "validationMs": 12
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "25281768ba045253ff53a2b3271c2f7719530929c2c042b120ee6442b3fbfc83",
-                  "inputCharacters": 6801,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "6949f459a38e56daa33110faf05c3a810f4a52283fb8f1157d4b589a8b97de5d",
-                  "inputCharacters": 4918,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-11-30@22:00",
-        "dueAt": "2026-11-30T13:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-11-30T13:28:32.014Z",
-        "finishedAt": "2026-11-30T13:28:40.919Z",
-        "articles": [
-          {
-            "jobId": "97d38b29-73d6-43da-8d24-7d83dd47b600",
-            "genre": "science",
-            "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-11-30T13:28:39.174Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 31,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1396,
-                "summaryMs": 5,
-                "generationMs": 10,
-                "validationMs": 15
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "1926e611236e039f61b68534b3c39d82b3aaff5c220573a8e445e9ed177c72fe",
-                  "inputCharacters": 8276,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "50fa2af994972310be2ab456a9a5d08f029b07b0813af398aff860ceb355a9f1",
-                  "inputCharacters": 6190,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-01@06:00",
-        "dueAt": "2026-11-30T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-02T09:07:57.556Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-01@18:00",
-        "dueAt": "2026-12-01T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-02T09:07:57.556Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-01@22:00",
-        "dueAt": "2026-12-01T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-02T09:07:57.556Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-02@06:00",
-        "dueAt": "2026-12-01T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-02T09:07:57.556Z",
-        "finishedAt": "2026-12-02T09:08:10.502Z",
-        "articles": [
-          {
-            "jobId": "d461191b-7986-42b6-ab20-11d35ce4ca79",
-            "genre": "economy",
-            "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-02T09:08:07.116Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 145,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1650,
-                "summaryMs": 103,
-                "generationMs": 19,
-                "validationMs": 21
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "2139d5fc347dc51146c6fa674c0ccf1159eb9f4afe9bf406a7bc173ffd4a7f2e",
-                  "inputCharacters": 8493,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "89869c72be0bc700fe90c4ad422b948dbf063b893019b3480364aa9858a7289b",
-                  "inputCharacters": 9345,
-                  "outputCharacters": 0,
-                  "elapsedMs": 4,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-02@18:00",
-        "dueAt": "2026-12-02T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-02T09:11:05.865Z",
-        "finishedAt": "2026-12-02T09:11:13.794Z",
-        "articles": [
-          {
-            "jobId": "f1d0b69b-f5de-43cc-95c6-2ac54e051133",
-            "genre": "science",
-            "title": "NASA Launches Foundation Model to Support Medical Research",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-02T09:11:13.477Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 26,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 68,
-                "summaryMs": 11,
-                "generationMs": 9,
-                "validationMs": 5
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "c0045fa963c4fb547d7aeb17ab42035123ae5d3c78d03efa7cb1384d98f3802c",
-                  "inputCharacters": 6529,
-                  "outputCharacters": 0,
-                  "elapsedMs": 9,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "2fc44d20e1a3475ab2ecb3516d356e5e2d86584685aff03977d7262f1b720705",
-                  "inputCharacters": 5075,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-02@22:00",
-        "dueAt": "2026-12-02T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T06:04:32.358Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-03@06:00",
-        "dueAt": "2026-12-02T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T06:04:32.358Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-03@18:00",
-        "dueAt": "2026-12-03T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T06:04:32.358Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-03@22:00",
-        "dueAt": "2026-12-03T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T06:04:32.358Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-04@06:00",
-        "dueAt": "2026-12-03T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-04T06:04:32.358Z",
-        "finishedAt": "2026-12-04T06:04:43.953Z",
-        "articles": [
-          {
-            "jobId": "b87e12e0-6e62-468b-9fbe-3d862744867b",
-            "genre": "economy",
-            "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-04T06:04:41.185Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 46,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1626,
-                "summaryMs": 9,
-                "generationMs": 15,
-                "validationMs": 19
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "aa53f38c56abcd019f23b258909e357301959688495f273bf277ba5c81532912",
-                  "inputCharacters": 5300,
-                  "outputCharacters": 0,
-                  "elapsedMs": 5,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "dd86b8578731dc26739413990c0dfbb3aec0846cb12537980739076eafc1dd7e",
-                  "inputCharacters": 8154,
-                  "outputCharacters": 0,
-                  "elapsedMs": 4,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-04@18:00",
-        "dueAt": "2026-12-04T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T19:30:31.356Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-04@22:00",
-        "dueAt": "2026-12-04T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-04T19:30:31.356Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-05@06:00",
-        "dueAt": "2026-12-04T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-04T21:04:45.978Z",
-        "finishedAt": "2026-12-04T21:04:59.777Z",
-        "articles": [
-          {
-            "jobId": "ab93fd5c-1e2c-4c9b-b9b3-0d7c4baed36f",
-            "genre": "environment",
-            "title": "Natural gas generation set summer record as renewables gained market share",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-04T21:04:56.027Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 49,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1967,
-                "summaryMs": 10,
-                "generationMs": 10,
-                "validationMs": 28
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "3f113293569841c653b3c6b827d9b839bb1cc62ddabd3a92271ddbdd68ff37c6",
-                  "inputCharacters": 9704,
-                  "outputCharacters": 0,
-                  "elapsedMs": 5,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "2ea78ca49f445dd79dd9a30502ace09bf27d62b253bc994e4295b2daae56e785",
-                  "inputCharacters": 7122,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-05@18:00",
-        "dueAt": "2026-12-05T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-05T11:03:27.972Z",
-        "finishedAt": "2026-12-05T11:03:42.908Z",
-        "articles": [
-          {
-            "jobId": "80f1db28-b211-4cc7-b5f9-e3181ae4db3f",
-            "genre": "economy",
-            "title": "Federal Reserve Board announces approval of application by First Bancorp",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-05T11:03:37.413Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 62,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 1482,
-                "summaryMs": 9,
-                "generationMs": 30,
-                "validationMs": 20
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "b7366880027beae9abf6512dba692b5720be769493998efe92aa5c94b05045d0",
-                  "inputCharacters": 5440,
-                  "outputCharacters": 0,
-                  "elapsedMs": 5,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "15aeb2fa0cc710faa6698abfc06b13c1e8c6933e3eb572b5cfb75497bffc1d5b",
-                  "inputCharacters": 8121,
-                  "outputCharacters": 0,
-                  "elapsedMs": 20,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-05@22:00",
-        "dueAt": "2026-12-05T13:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-05T13:00:00.673Z",
-        "finishedAt": "2026-12-05T13:00:10.586Z",
-        "articles": [
-          {
-            "jobId": "a27c718e-78c9-48d3-b391-45e0fb783273",
-            "genre": "science",
-            "title": "Sols 5091-5096: The Little Camera That Could",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-05T13:00:09.669Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 99,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 127,
-                "summaryMs": 7,
-                "generationMs": 10,
-                "validationMs": 14
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "061b5c34a61297fe63657b8510a3b04ff9190858d5484260fe68fc2958ca316b",
-                  "inputCharacters": 4097,
-                  "outputCharacters": 0,
-                  "elapsedMs": 4,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "8f7a47c9b8bbde48be979a8ba6f7d6ce3912d48c231834c414db34cb607ce117",
-                  "inputCharacters": 4882,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-06@06:00",
-        "dueAt": "2026-12-05T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-05T23:01:56.185Z",
-        "finishedAt": "2026-12-05T23:02:05.607Z",
-        "articles": [
-          {
-            "jobId": "31a7834a-746d-44e1-9e70-f8b183b1a3b2",
-            "genre": "science",
-            "title": "Artemis III Crew Inspects Orion",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-05T23:02:02.831Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 43,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 2416,
-                "summaryMs": 10,
-                "generationMs": 14,
-                "validationMs": 18
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "b1087a0dcb8617e1b7cffe0197c897f6f2ea75608dc7521cf6a6e0e0f6da4fa0",
-                  "inputCharacters": 6052,
-                  "outputCharacters": 0,
-                  "elapsedMs": 8,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "45bc4b2c1da7f9b6b79b59051ec110481fcd41035d037727bc3d32a1ecc03286",
-                  "inputCharacters": 6780,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-06@18:00",
-        "dueAt": "2026-12-06T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-06T09:05:04.688Z",
-        "finishedAt": "2026-12-06T09:05:15.455Z",
-        "articles": [
-          {
-            "jobId": "ae709b26-104e-40c3-b24e-a7472aa1471d",
-            "genre": "science",
-            "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-06T09:05:13.256Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 25,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 114,
-                "summaryMs": 6,
-                "generationMs": 8,
-                "validationMs": 6
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "ae27a2c23bbb3ef3910565aa3d5b6e6499aae785b093154fb2de56b932d670be",
-                  "inputCharacters": 2858,
-                  "outputCharacters": 0,
-                  "elapsedMs": 3,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "58559fb00873015f5b4e140abf4e088e924ba2a846d056e29c8503aeea35ceb6",
-                  "inputCharacters": 5299,
-                  "outputCharacters": 0,
-                  "elapsedMs": 1,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-06@22:00",
-        "dueAt": "2026-12-06T13:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-06T13:05:04.778Z",
-        "finishedAt": "2026-12-06T13:05:17.136Z",
-        "articles": [
-          {
-            "jobId": "dd95ad31-8e3e-43eb-b624-66a2ae51404d",
-            "genre": "pc",
-            "title": "2026 – A year in recap – Windows Accessibility",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-06T13:05:14.884Z",
-            "model": {
-              "requested": "ollama/gemma4:e4b",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 52,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 161,
-                "summaryMs": 10,
-                "generationMs": 30,
-                "validationMs": 7
-              },
-              "calls": [
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "65e6bfd4fcb18497373fe073dfcfb69a0019b79824ed5c39ae41c19ae42af2da",
-                  "inputCharacters": 7613,
-                  "outputCharacters": 0,
-                  "elapsedMs": 4,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "a3ac462998bca85ab17d6d7052f39ee6af2df4fe5b8e2e5a42b6dbfbb6dd0cee",
-                  "inputCharacters": 4961,
-                  "outputCharacters": 0,
-                  "elapsedMs": 1,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-07@06:00",
-        "dueAt": "2026-12-06T21:00:00.000Z",
+        "day": "2026-12-14@06:00",
+        "dueAt": "2026-12-13T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4470,8 +2749,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-07@18:00",
-        "dueAt": "2026-12-07T09:00:00.000Z",
+        "day": "2026-12-14@18:00",
+        "dueAt": "2026-12-14T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4482,8 +2761,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-07@22:00",
-        "dueAt": "2026-12-07T13:00:00.000Z",
+        "day": "2026-12-14@22:00",
+        "dueAt": "2026-12-14T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4494,8 +2773,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-08@06:00",
-        "dueAt": "2026-12-07T21:00:00.000Z",
+        "day": "2026-12-15@06:00",
+        "dueAt": "2026-12-14T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4506,8 +2785,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-08@18:00",
-        "dueAt": "2026-12-08T09:00:00.000Z",
+        "day": "2026-12-15@18:00",
+        "dueAt": "2026-12-15T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4518,8 +2797,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-08@22:00",
-        "dueAt": "2026-12-08T13:00:00.000Z",
+        "day": "2026-12-15@22:00",
+        "dueAt": "2026-12-15T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4530,8 +2809,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-09@06:00",
-        "dueAt": "2026-12-08T21:00:00.000Z",
+        "day": "2026-12-16@06:00",
+        "dueAt": "2026-12-15T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4542,8 +2821,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-09@18:00",
-        "dueAt": "2026-12-09T09:00:00.000Z",
+        "day": "2026-12-16@18:00",
+        "dueAt": "2026-12-16T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4554,8 +2833,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-09@22:00",
-        "dueAt": "2026-12-09T13:00:00.000Z",
+        "day": "2026-12-16@22:00",
+        "dueAt": "2026-12-16T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4566,8 +2845,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-10@06:00",
-        "dueAt": "2026-12-09T21:00:00.000Z",
+        "day": "2026-12-17@06:00",
+        "dueAt": "2026-12-16T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4578,8 +2857,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-10@18:00",
-        "dueAt": "2026-12-10T09:00:00.000Z",
+        "day": "2026-12-17@18:00",
+        "dueAt": "2026-12-17T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4590,8 +2869,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-10@22:00",
-        "dueAt": "2026-12-10T13:00:00.000Z",
+        "day": "2026-12-17@22:00",
+        "dueAt": "2026-12-17T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4602,8 +2881,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-11@06:00",
-        "dueAt": "2026-12-10T21:00:00.000Z",
+        "day": "2026-12-18@06:00",
+        "dueAt": "2026-12-17T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4614,8 +2893,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-11@18:00",
-        "dueAt": "2026-12-11T09:00:00.000Z",
+        "day": "2026-12-18@18:00",
+        "dueAt": "2026-12-18T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4626,8 +2905,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-11@22:00",
-        "dueAt": "2026-12-11T13:00:00.000Z",
+        "day": "2026-12-18@22:00",
+        "dueAt": "2026-12-18T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4638,8 +2917,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-12@06:00",
-        "dueAt": "2026-12-11T21:00:00.000Z",
+        "day": "2026-12-19@06:00",
+        "dueAt": "2026-12-18T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4650,8 +2929,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-12@18:00",
-        "dueAt": "2026-12-12T09:00:00.000Z",
+        "day": "2026-12-19@18:00",
+        "dueAt": "2026-12-19T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4662,8 +2941,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-12@22:00",
-        "dueAt": "2026-12-12T13:00:00.000Z",
+        "day": "2026-12-19@22:00",
+        "dueAt": "2026-12-19T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4674,8 +2953,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-13@06:00",
-        "dueAt": "2026-12-12T21:00:00.000Z",
+        "day": "2026-12-20@06:00",
+        "dueAt": "2026-12-19T21:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4686,8 +2965,8 @@
         "articles": []
       },
       {
-        "day": "2026-12-13@18:00",
-        "dueAt": "2026-12-13T09:00:00.000Z",
+        "day": "2026-12-20@18:00",
+        "dueAt": "2026-12-20T09:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4698,8 +2977,44 @@
         "articles": []
       },
       {
-        "day": "2026-12-13@22:00",
-        "dueAt": "2026-12-13T13:00:00.000Z",
+        "day": "2026-12-20@22:00",
+        "dueAt": "2026-12-20T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-21@06:00",
+        "dueAt": "2026-12-20T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-21@18:00",
+        "dueAt": "2026-12-21T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-21@22:00",
+        "dueAt": "2026-12-21T13:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4717,31 +3032,93 @@
     "interestScores": [
       {
         "genre": "science",
-        "score": 51
+        "score": 46
       },
       {
         "genre": "economy",
-        "score": 47
+        "score": 42
       },
       {
         "genre": "world",
-        "score": 37
+        "score": 32
       },
       {
         "genre": "ai",
-        "score": 34.5
+        "score": 29.5
       },
       {
         "genre": "culture",
-        "score": 34
+        "score": 29
       },
       {
         "genre": "pc",
-        "score": 31
+        "score": 26
       },
       {
         "genre": "environment",
-        "score": 25
+        "score": 20
+      }
+    ],
+    "themes": [
+      {
+        "label": "federal",
+        "score": 21,
+        "observations": 5
+      },
+      {
+        "label": "reserve",
+        "score": 21,
+        "observations": 5
+      },
+      {
+        "label": "board",
+        "score": 12,
+        "observations": 2
+      },
+      {
+        "label": "federal reserve",
+        "score": 11.5,
+        "observations": 3
+      },
+      {
+        "label": "library",
+        "score": 9,
+        "observations": 2
+      },
+      {
+        "label": "enceladus",
+        "score": 8.5,
+        "observations": 1
+      },
+      {
+        "label": "app",
+        "score": 6,
+        "observations": 1
+      },
+      {
+        "label": "circling",
+        "score": 6,
+        "observations": 1
+      },
+      {
+        "label": "developing",
+        "score": 6,
+        "observations": 1
+      },
+      {
+        "label": "engine",
+        "score": 6,
+        "observations": 1
+      },
+      {
+        "label": "ethiopians",
+        "score": 6,
+        "observations": 1
+      },
+      {
+        "label": "flee",
+        "score": 6,
+        "observations": 1
       }
     ],
     "lastSelection": {
@@ -4779,7 +3156,7 @@
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,
-    "provider": "ollama",
+    "provider": "claude-code",
     "model": "gemma4:e4b",
     "access": "read-only"
   }

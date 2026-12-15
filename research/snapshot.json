@@ -2842,7 +2842,7 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-14T21:00:00.000Z",
+    "nextRunAt": "2026-12-15T21:00:00.000Z",
     "lastRunAt": "2026-12-13T22:02:08.237Z",
     "days": [
       {
@@ -2956,37 +2956,37 @@
       {
         "day": "2026-12-15@06:00",
         "dueAt": "2026-12-14T21:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-15T15:11:36.181Z",
         "articles": []
       },
       {
         "day": "2026-12-15@18:00",
         "dueAt": "2026-12-15T09:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-15T15:11:36.181Z",
         "articles": []
       },
       {
         "day": "2026-12-15@22:00",
         "dueAt": "2026-12-15T13:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-15T15:11:36.181Z",
         "articles": []
       },
       {
@@ -3204,6 +3204,78 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2026-12-22@06:00",
+        "dueAt": "2026-12-21T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-22@18:00",
+        "dueAt": "2026-12-22T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-22@22:00",
+        "dueAt": "2026-12-22T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@06:00",
+        "dueAt": "2026-12-22T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@18:00",
+        "dueAt": "2026-12-23T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@22:00",
+        "dueAt": "2026-12-23T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
@@ -3220,10 +3292,6 @@
         "score": 42
       },
       {
-        "genre": "world",
-        "score": 32
-      },
-      {
         "genre": "ai",
         "score": 29.5
       },
@@ -3232,12 +3300,16 @@
         "score": 29
       },
       {
+        "genre": "world",
+        "score": 27
+      },
+      {
         "genre": "environment",
         "score": 26
       },
       {
         "genre": "pc",
-        "score": 26
+        "score": 21
       }
     ],
     "themes": [
@@ -3267,11 +3339,6 @@
         "observations": 5
       },
       {
-        "label": "board",
-        "score": 12,
-        "observations": 2
-      },
-      {
         "label": "federal reserve",
         "score": 11.5,
         "observations": 3
@@ -3287,17 +3354,22 @@
         "observations": 1
       },
       {
-        "label": "app",
+        "label": "board",
+        "score": 7,
+        "observations": 2
+      },
+      {
+        "label": "silhouette",
         "score": 6,
         "observations": 1
       },
       {
-        "label": "developing",
+        "label": "specters",
         "score": 6,
         "observations": 1
       },
       {
-        "label": "ethiopians",
+        "label": "spookiest",
         "score": 6,
         "observations": 1
       }

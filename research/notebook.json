@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-13T22:03:36.882Z",
+  "updatedAt": "2026-12-16T14:41:22.610Z",
   "hypotheses": [
+    {
+      "id": "bf5e5e86-d14d-4972-b784-f34c7688d31d:1",
+      "text": "契約職員から公務員への移行は、今後も同じ施設で続く。",
+      "check": "NASAや施設の後続の発表で、別の移行者の人数や時期が示されれば当たりとみる。",
+      "status": "open",
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "checks": []
+    },
+    {
+      "id": "bf5e5e86-d14d-4972-b784-f34c7688d31d:2",
+      "text": "移行者の知識の引き継ぎは、試験準備の手順書に反映される。",
+      "check": "手順書や運用報告に、熟練者の知見を明記した記述が出れば当たりとみる。",
+      "status": "open",
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "checks": []
+    },
     {
       "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54:1",
       "text": "アラスカの航空燃料は、州内製油所の稼働停止時に域外からの船舶輸送が補う比率が上がる。",
@@ -20,6 +36,42 @@
   ],
   "radioChecks": [],
   "relations": [
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "Jones",
+      "relation": "が支える",
+      "object": "商用パートナーの試験運用"
+    },
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "Joey Spiers",
+      "relation": "は父である",
+      "object": "Jared Spiers"
+    },
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "Jared Spiers",
+      "relation": "が準備する",
+      "object": "Blue OriginのNew Glenn向け試験台"
+    },
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "NASA",
+      "relation": "が進める",
+      "object": "中核的能力を取り戻す取り組み"
+    },
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "Micah Jones",
+      "relation": "が移った",
+      "object": "公務員の職"
+    },
+    {
+      "noteId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "subject": "Micah Jones",
+      "relation": "として働く",
+      "object": "NASA Stennis Space Center"
+    },
     {
       "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
       "subject": "EIA",

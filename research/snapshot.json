@@ -84,9 +84,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-13T22:03:36.882Z"
+    "lastSeenAt": "2026-12-16T14:41:22.610Z"
   },
   "notes": [
+    {
+      "id": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "jobId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
+      "title": "「Contractor to Civil Servant: NASA Welcomes Micah Jones」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-16T14:41:22.610Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
       "jobId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
@@ -1102,6 +1113,23 @@
   ],
   "news": [
     {
+      "id": "da95e484-d15e-4f6f-9257-8a8102380071",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "publishedAt": "2026-12-16T13:16:11.000Z",
+      "fetchedAt": "2026-12-16T14:40:30.494Z",
+      "summary": "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last",
+      "content": "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "記事は、Micah Jonesが27年の経歴の大半を契約職員として過ごした後、中核的能力を取り戻す取り組みの一環で公務員になったと伝えている。",
+        "記事は、Jonesが数十年の専門的な実地知識を公務員として保持することで、Stennisの重要インフラが熟練者の手に残ると述べている。"
+      ],
+      "titleJa": "契約職員から公務員へ：NASAはMicah Jonesを迎える"
+    },
+    {
       "id": "29545b82-69c8-424e-9817-dd3db4ab9370",
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
       "source": "EIA Today in Energy",
@@ -1985,6 +2013,15 @@
   ],
   "jobs": [
     {
+      "id": "3fa764e5-e018-459c-9647-c41ba02c28b0",
+      "topic": "「Contractor to Civil Servant: NASA Welcomes Micah Jones」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-16T14:40:30.969Z"
+    },
+    {
       "id": "32a62672-bbb3-4cb3-9571-fdd70a523194",
       "topic": "「In-state refineries supply most of the transportation fuels consumed in Alaska」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -2842,8 +2879,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-15T21:00:00.000Z",
-    "lastRunAt": "2026-12-13T22:02:08.237Z",
+    "nextRunAt": "2026-12-16T09:00:00.000Z",
+    "lastRunAt": "2026-12-16T14:40:16.095Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -2992,14 +3029,60 @@
       {
         "day": "2026-12-16@06:00",
         "dueAt": "2026-12-15T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-16T14:40:16.095Z",
+        "finishedAt": "2026-12-16T14:41:22.853Z",
+        "articles": [
+          {
+            "jobId": "3fa764e5-e018-459c-9647-c41ba02c28b0",
+            "genre": "science",
+            "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-16T14:40:30.969Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 47920,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 1422,
+                "summaryMs": 0,
+                "generationMs": 47055,
+                "validationMs": 22
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "de3cccbb900c4cd0feb9397d08ffbb843d4315d75d625adc93536da7b80859bd",
+                  "inputCharacters": 14174,
+                  "outputCharacters": 3222,
+                  "elapsedMs": 47005,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-16@18:00",
@@ -3296,16 +3379,16 @@
         "score": 29.5
       },
       {
-        "genre": "culture",
-        "score": 29
-      },
-      {
         "genre": "world",
         "score": 27
       },
       {
         "genre": "environment",
         "score": 26
+      },
+      {
+        "genre": "culture",
+        "score": 24
       },
       {
         "genre": "pc",
@@ -3344,11 +3427,6 @@
         "observations": 3
       },
       {
-        "label": "library",
-        "score": 9,
-        "observations": 2
-      },
-      {
         "label": "enceladus",
         "score": 8.5,
         "observations": 1
@@ -3364,14 +3442,19 @@
         "observations": 1
       },
       {
-        "label": "specters",
-        "score": 6,
+        "label": "explanation",
+        "score": 5.5,
         "observations": 1
       },
       {
-        "label": "spookiest",
-        "score": 6,
+        "label": "james webb",
+        "score": 4.5,
         "observations": 1
+      },
+      {
+        "label": "library",
+        "score": 4,
+        "observations": 2
       }
     ],
     "lastSelection": {
@@ -3392,20 +3475,20 @@
           "candidateLimit": 6
         },
         {
-          "id": "eia-environment",
-          "score": 20,
-          "candidateLimit": 4
+          "id": "fed-economy",
+          "score": 42,
+          "candidateLimit": 6
         }
       ]
     }
   },
   "archive": {
-    "saved": 92,
-    "selected": 92,
+    "saved": 93,
+    "selected": 93,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-13T22:03:36.882Z",
+    "readAt": "2026-12-16T14:41:22.610Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

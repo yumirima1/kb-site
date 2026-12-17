@@ -168,5 +168,33 @@
       "relation": "燃料を供給する",
       "object": "アラスカの輸送用燃料市場"
     }
-  ]
+  ],
+  "topics": [],
+  "beliefs": [],
+  "chainMeasure": {
+    "topics": 0,
+    "chained": 0,
+    "needsFound": 0,
+    "needsAsked": 0,
+    "surprise": null
+  },
+  "knowledge": [],
+  "reflection": {
+    "lessons": [
+      "証拠の位置づけが全て'支持'のみであるため、反証を意図的に探すことを意識する。",
+      "確証バイアスに陥っている可能性が高いため、あえて反対意見や異なる視点の情報源を複数取り入れる。"
+    ],
+    "stats": {
+      "supported": 0,
+      "refuted": 0,
+      "partial": 0,
+      "revisions": 0,
+      "swings": 0,
+      "surprise": null,
+      "readings": 0,
+      "supports": 0,
+      "weakens": 0,
+      "neutral": 0
+    }
+  }
 }

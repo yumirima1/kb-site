@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-17T03:59:41.404Z",
+  "updatedAt": "2026-12-17T22:19:37.104Z",
   "hypotheses": [
+    {
+      "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58:1",
+      "text": "この暗い領域の二つの集中は、星形成が実際に進む場所を示す。",
+      "check": "領域を扱う観測論文や解説で、星形成の兆候や集中の大きさが報告されているかを確かめる。",
+      "status": "open",
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "checks": []
+    },
+    {
+      "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58:2",
+      "text": "めったに見られないという評価は、似た領域の数が少ないことに基づく。",
+      "check": "他の星形成領域との比較を示す資料で、数や頻度が挙げられているかを確かめる。",
+      "status": "open",
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "checks": []
+    },
+    {
+      "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58:3",
+      "text": "対抗する見方: 本文は珍しいと紹介しているだけで、比較基準も星形成の直接の根拠も示していない。画像の位置関係までが確かな範囲だと見る。",
+      "check": "集中の大きさや距離、星形成の兆候を示す観測データ、他領域との比較資料。",
+      "status": "open",
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "checks": []
+    },
     {
       "id": "17f95f58-4062-4c44-a521-a4c312781bdb:1",
       "text": "簡略化した解釈図は、探査車の実測と照合されても岩石ユニットの区分が大きく変わらない。",
@@ -60,6 +84,36 @@
   ],
   "radioChecks": [],
   "relations": [
+    {
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "subject": "Hubble",
+      "relation": "最初に特定した",
+      "object": "この場面"
+    },
+    {
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "subject": "R. Sahai",
+      "relation": "クレジットされた",
+      "object": "画像"
+    },
+    {
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "subject": "暗く塵の多い場面",
+      "relation": "含む",
+      "object": "ガスと塵の集中2つ"
+    },
+    {
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "subject": "暗く塵の多い場面",
+      "relation": "位置する",
+      "object": "はくちょう座"
+    },
+    {
+      "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "subject": "NASA/ESA Hubble Space Telescope",
+      "relation": "画像を提供した",
+      "object": "暗く塵の多い場面"
+    },
     {
       "noteId": "17f95f58-4062-4c44-a521-a4c312781bdb",
       "subject": "研究論文",
@@ -169,14 +223,56 @@
       "object": "アラスカの輸送用燃料市場"
     }
   ],
-  "topics": [],
+  "topics": [
+    {
+      "id": "01764a2b-18b0-422a-aaf0-7e6c27a93446",
+      "question": "暗い塵の領域を写した画像の紹介は、星形成の実態をどこまで読み手に伝えられるのか。",
+      "status": "verifying",
+      "conclusion": "紹介記事は位置関係と領域の名前までを伝えており、星形成の実態の理解には別の観測資料が要る。",
+      "confidence": 35,
+      "updatedAt": "2026-12-17T22:19:37.003Z",
+      "evidence": [
+        {
+          "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+          "stance": "neutral",
+          "note": "本文は、星形成の場と二つの集中の位置を述べるが、星の誕生の根拠や大きさは示していない。今日だけでは支持も弱めもしない。",
+          "at": "2026-12-17T22:19:37.003Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+          "conclusion": "紹介記事は位置関係と領域の名前までを伝えており、星形成の実態の理解には別の観測資料が要る。",
+          "confidence": 35,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-17T22:19:37.003Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "Hubble Cygnus dark cloud star formation",
+          "why": "集中の大きさや星形成の兆候を、一次の観測報告で確かめるため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "rarely seen star forming region",
+          "why": "珍しいという評価の比較基準を確認するため。",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    }
+  ],
   "beliefs": [],
   "chainMeasure": {
-    "topics": 0,
+    "topics": 1,
     "chained": 0,
     "needsFound": 0,
-    "needsAsked": 0,
-    "surprise": null
+    "needsAsked": 2,
+    "surprise": 50
   },
   "knowledge": [],
   "reflection": {

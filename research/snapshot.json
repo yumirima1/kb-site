@@ -84,9 +84,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-17T03:59:41.404Z"
+    "lastSeenAt": "2026-12-17T22:19:37.104Z"
   },
   "notes": [
+    {
+      "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "jobId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
+      "title": "「Northern Coalsack Nebula」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-17T22:19:37.104Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "17f95f58-4062-4c44-a521-a4c312781bdb",
       "jobId": "17f95f58-4062-4c44-a521-a4c312781bdb",
@@ -1124,6 +1135,23 @@
   ],
   "news": [
     {
+      "id": "79c87a57-ba84-44b0-a2b3-fba534cab485",
+      "title": "Northern Coalsack Nebula",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "publishedAt": "2026-12-17T17:13:58.000Z",
+      "fetchedAt": "2026-12-17T22:16:52.593Z",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star",
+      "content": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "NASAは、NASA/ESA Hubble Space Telescopeの新しい画像が2026年12月15日に公開され、めったに見られない星形成の場を写していると紹介している。",
+        "発信者は、Hubbleの画像で最初に特定されたこの暗く塵の多い場面がはくちょう座にあり、明るい2つの星の上と右にガスと塵の顕著な集中が2つあると述べている。"
+      ],
+      "titleJa": "北のコールサック星雲(Northern Coalsack Nebula)"
+    },
+    {
       "id": "0b897d14-1f49-4179-b5f0-21c4acaca5b9",
       "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
       "source": "NASA News Releases",
@@ -2041,6 +2069,15 @@
   ],
   "jobs": [
     {
+      "id": "5695b499-2f29-4269-9432-c016b10b5cd6",
+      "topic": "「Northern Coalsack Nebula」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-17T22:16:53.008Z"
+    },
+    {
       "id": "45a3f603-a147-477c-8a09-8b45dbb5183d",
       "topic": "「Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -2916,8 +2953,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-17T21:00:00.000Z",
-    "lastRunAt": "2026-12-17T03:58:08.666Z",
+    "nextRunAt": "2026-12-18T21:00:00.000Z",
+    "lastRunAt": "2026-12-17T22:16:31.472Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3230,37 +3267,83 @@
       {
         "day": "2026-12-18@06:00",
         "dueAt": "2026-12-17T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-17T22:16:31.472Z",
+        "finishedAt": "2026-12-17T22:19:37.266Z",
+        "articles": [
+          {
+            "jobId": "5695b499-2f29-4269-9432-c016b10b5cd6",
+            "genre": "science",
+            "title": "Northern Coalsack Nebula",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-17T22:16:53.008Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 163570,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 66,
+                "summaryMs": 0,
+                "generationMs": 161926,
+                "validationMs": 16
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "862cf01a3d33070a9f83c86bd1a0aca60921382996176aaa6c98f3a12f3af1ae",
+                  "inputCharacters": 7703,
+                  "outputCharacters": 4341,
+                  "elapsedMs": 161894,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-18@18:00",
         "dueAt": "2026-12-18T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-17T22:22:00.664Z",
         "articles": []
       },
       {
         "day": "2026-12-18@22:00",
         "dueAt": "2026-12-18T13:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-17T22:22:00.664Z",
         "articles": []
       },
       {
@@ -3518,12 +3601,12 @@
     ]
   },
   "research": {
-    "openInquiries": 28,
+    "openInquiries": 31,
     "exhaustedInquiries": 67,
     "interestScores": [
       {
         "genre": "science",
-        "score": 52
+        "score": 58
       },
       {
         "genre": "economy",
@@ -3551,6 +3634,21 @@
       }
     ],
     "themes": [
+      {
+        "label": "coalsack",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "nebula",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "northern",
+        "score": 36,
+        "observations": 1
+      },
       {
         "label": "perseverance",
         "score": 36,
@@ -3592,58 +3690,43 @@
         "observations": 5
       },
       {
-        "label": "enceladus",
-        "score": 8.5,
-        "observations": 1
-      },
-      {
         "label": "board",
         "score": 7,
         "observations": 2
-      },
-      {
-        "label": "federal reserve",
-        "score": 6.5,
-        "observations": 3
-      },
-      {
-        "label": "silhouette",
-        "score": 6,
-        "observations": 1
       }
     ],
     "lastSelection": {
       "sources": [
         {
           "id": "jaxa-ja",
-          "score": 46,
-          "candidateLimit": 6
+          "score": 52,
+          "candidateLimit": 7
         },
         {
           "id": "nasa-science",
-          "score": 46,
-          "candidateLimit": 6
+          "score": 52,
+          "candidateLimit": 7
         },
         {
           "id": "riken-ja",
-          "score": 46,
-          "candidateLimit": 6
+          "score": 52,
+          "candidateLimit": 7
         },
         {
-          "id": "fed-economy",
-          "score": 37,
-          "candidateLimit": 5
+          "id": "eia-environment",
+          "score": 26,
+          "candidateLimit": 4
         }
       ]
     }
   },
   "archive": {
-    "saved": 94,
-    "selected": 94,
+    "saved": 95,
+    "selected": 95,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-17T03:59:41.404Z",
+    "readAt": "2026-12-17T22:19:37.104Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

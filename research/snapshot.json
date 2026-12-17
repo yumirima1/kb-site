@@ -84,9 +84,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-16T14:41:22.610Z"
+    "lastSeenAt": "2026-12-17T03:59:41.404Z"
   },
   "notes": [
+    {
+      "id": "17f95f58-4062-4c44-a521-a4c312781bdb",
+      "jobId": "17f95f58-4062-4c44-a521-a4c312781bdb",
+      "title": "「Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-17T03:59:41.404Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
       "jobId": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
@@ -1113,6 +1124,23 @@
   ],
   "news": [
     {
+      "id": "0b897d14-1f49-4179-b5f0-21c4acaca5b9",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "source": "NASA News Releases",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "publishedAt": "2026-12-16T23:03:19.000Z",
+      "fetchedAt": "2026-12-17T03:58:26.301Z",
+      "summary": "In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
+      "content": "In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "NASAのMars 2020 Perseverance探査車は、2024年8月にJezero crater縁の走行を始めた。",
+        "研究チームは、Jezero craterとIsidis basinの形成を記録した九つの岩石ユニットを含む簡略化した解釈図を作成した。"
+      ],
+      "titleJa": "Perseverance最新情報：30人の科学者、2枚の地図、1つのクレーター縁"
+    },
+    {
       "id": "da95e484-d15e-4f6f-9257-8a8102380071",
       "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
       "source": "NASA News Releases",
@@ -2013,6 +2041,15 @@
   ],
   "jobs": [
     {
+      "id": "45a3f603-a147-477c-8a09-8b45dbb5183d",
+      "topic": "「Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-17T03:58:27.284Z"
+    },
+    {
       "id": "3fa764e5-e018-459c-9647-c41ba02c28b0",
       "topic": "「Contractor to Civil Servant: NASA Welcomes Micah Jones」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -2879,8 +2916,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-16T21:00:00.000Z",
-    "lastRunAt": "2026-12-16T14:40:16.095Z",
+    "nextRunAt": "2026-12-17T09:00:00.000Z",
+    "lastRunAt": "2026-12-17T03:58:08.666Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3111,14 +3148,60 @@
       {
         "day": "2026-12-17@06:00",
         "dueAt": "2026-12-16T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-17T03:58:08.666Z",
+        "finishedAt": "2026-12-17T03:59:41.516Z",
+        "articles": [
+          {
+            "jobId": "45a3f603-a147-477c-8a09-8b45dbb5183d",
+            "genre": "science",
+            "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-17T03:58:27.284Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 69924,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 62,
+                "summaryMs": 0,
+                "generationMs": 66924,
+                "validationMs": 9
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "62d3b08a493c0e5cf746b33602c4f9eaef3a311117fc7123fc3ce4c1bf73d594",
+                  "inputCharacters": 9219,
+                  "outputCharacters": 4014,
+                  "elapsedMs": 66490,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-17@18:00",
@@ -3399,20 +3482,16 @@
     ]
   },
   "research": {
-    "openInquiries": 25,
+    "openInquiries": 28,
     "exhaustedInquiries": 67,
     "interestScores": [
       {
         "genre": "science",
-        "score": 46
+        "score": 52
       },
       {
         "genre": "economy",
-        "score": 42
-      },
-      {
-        "genre": "ai",
-        "score": 29.5
+        "score": 37
       },
       {
         "genre": "world",
@@ -3421,6 +3500,10 @@
       {
         "genre": "environment",
         "score": 26
+      },
+      {
+        "genre": "ai",
+        "score": 24.5
       },
       {
         "genre": "culture",
@@ -3433,7 +3516,17 @@
     ],
     "themes": [
       {
+        "label": "perseverance",
+        "score": 36,
+        "observations": 1
+      },
+      {
         "label": "refineries",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "scientists",
         "score": 36,
         "observations": 1
       },
@@ -3448,19 +3541,19 @@
         "observations": 1
       },
       {
+        "label": "thirty",
+        "score": 36,
+        "observations": 1
+      },
+      {
         "label": "federal",
-        "score": 21,
+        "score": 16,
         "observations": 5
       },
       {
         "label": "reserve",
-        "score": 21,
+        "score": 16,
         "observations": 5
-      },
-      {
-        "label": "federal reserve",
-        "score": 11.5,
-        "observations": 3
       },
       {
         "label": "enceladus",
@@ -3473,24 +3566,14 @@
         "observations": 2
       },
       {
+        "label": "federal reserve",
+        "score": 6.5,
+        "observations": 3
+      },
+      {
         "label": "silhouette",
         "score": 6,
         "observations": 1
-      },
-      {
-        "label": "explanation",
-        "score": 5.5,
-        "observations": 1
-      },
-      {
-        "label": "james webb",
-        "score": 4.5,
-        "observations": 1
-      },
-      {
-        "label": "library",
-        "score": 4,
-        "observations": 2
       }
     ],
     "lastSelection": {
@@ -3512,19 +3595,19 @@
         },
         {
           "id": "fed-economy",
-          "score": 42,
-          "candidateLimit": 6
+          "score": 37,
+          "candidateLimit": 5
         }
       ]
     }
   },
   "archive": {
-    "saved": 93,
-    "selected": 93,
+    "saved": 94,
+    "selected": 94,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-16T14:41:22.610Z",
+    "readAt": "2026-12-17T03:59:41.404Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

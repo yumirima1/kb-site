@@ -84,9 +84,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-17T22:19:37.104Z"
+    "lastSeenAt": "2026-12-19T01:04:47.842Z"
   },
   "notes": [
+    {
+      "id": "4e349602-665d-4501-bf61-069b9ca4afa0",
+      "jobId": "4e349602-665d-4501-bf61-069b9ca4afa0",
+      "title": "「Space Technology Early Stage Innovations Smallsat Technology Partnerships Released」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-19T01:04:47.842Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "none",
+      "model": "rejected-model-output",
+      "published": true
+    },
     {
       "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
       "jobId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
@@ -1135,6 +1146,18 @@
   ],
   "news": [
     {
+      "id": "d57cddda-4858-40eb-8f14-e05c384c3dee",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "source": "NASA News Releases",
+      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "publishedAt": "2026-12-18T23:22:21.000Z",
+      "fetchedAt": "2026-12-19T01:04:39.154Z",
+      "summary": "Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships",
+      "content": "Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships",
+      "truncated": true,
+      "genre": "science"
+    },
+    {
       "id": "79c87a57-ba84-44b0-a2b3-fba534cab485",
       "title": "Northern Coalsack Nebula",
       "source": "NASA News Releases",
@@ -2069,6 +2092,15 @@
   ],
   "jobs": [
     {
+      "id": "e86991ba-2957-4c36-bdee-7fa1db6ddcde",
+      "topic": "「Space Technology Early Stage Innovations Smallsat Technology Partnerships Released」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-19T01:04:39.459Z"
+    },
+    {
       "id": "5695b499-2f29-4269-9432-c016b10b5cd6",
       "topic": "「Northern Coalsack Nebula」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -2953,8 +2985,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-18T21:00:00.000Z",
-    "lastRunAt": "2026-12-17T22:16:31.472Z",
+    "nextRunAt": "2026-12-19T21:00:00.000Z",
+    "lastRunAt": "2026-12-19T01:02:09.228Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3349,37 +3381,124 @@
       {
         "day": "2026-12-19@06:00",
         "dueAt": "2026-12-18T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-19T01:02:09.228Z",
+        "finishedAt": "2026-12-19T01:04:47.949Z",
+        "articles": [
+          {
+            "jobId": "e86991ba-2957-4c36-bdee-7fa1db6ddcde",
+            "genre": "science",
+            "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-19T01:04:39.459Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "none/rejected-model-output",
+              "elapsedMs": 7846,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "failed",
+              "responseReceived": false,
+              "method": "rules",
+              "timings": {
+                "retrievalMs": 92,
+                "summaryMs": 1874,
+                "generationMs": 5965,
+                "validationMs": 6
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "59667bdf1d8321cba6e71a64ffeb87e99217dbbf593b7f50b607ad5b73ff6acb",
+                  "inputCharacters": 12307,
+                  "outputCharacters": 0,
+                  "elapsedMs": 2978,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
+                  "error": "Error: COMBINED_NEEDS_CLAUDE: CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "cce550bd0f54af2245e6315601f135d606598de860a9eb4565369840cb54ef74",
+                  "inputCharacters": 5063,
+                  "outputCharacters": 0,
+                  "elapsedMs": 1873,
+                  "attempts": 2,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
+                  "transport": "ollama",
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "bc784bc3be2b31f8c98b9594cc0b14b374f68fcb0abb5d1c569885d3e4918cab",
+                  "inputCharacters": 3496,
+                  "outputCharacters": 0,
+                  "elapsedMs": 1632,
+                  "attempts": 2,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
+                  "transport": "ollama",
+                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-19@18:00",
         "dueAt": "2026-12-19T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-19T01:05:53.399Z",
         "articles": []
       },
       {
         "day": "2026-12-19@22:00",
         "dueAt": "2026-12-19T13:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-19T01:05:53.399Z",
         "articles": []
       },
       {
@@ -3597,6 +3716,78 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2026-12-26@06:00",
+        "dueAt": "2026-12-25T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-26@18:00",
+        "dueAt": "2026-12-26T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-26@22:00",
+        "dueAt": "2026-12-26T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@06:00",
+        "dueAt": "2026-12-26T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@18:00",
+        "dueAt": "2026-12-27T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@22:00",
+        "dueAt": "2026-12-27T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
@@ -3699,34 +3890,34 @@
       "sources": [
         {
           "id": "jaxa-ja",
-          "score": 52,
+          "score": 58,
           "candidateLimit": 7
         },
         {
           "id": "nasa-science",
-          "score": 52,
+          "score": 58,
           "candidateLimit": 7
         },
         {
           "id": "riken-ja",
-          "score": 52,
+          "score": 58,
           "candidateLimit": 7
         },
         {
-          "id": "eia-environment",
-          "score": 26,
-          "candidateLimit": 4
+          "id": "fed-economy",
+          "score": 37,
+          "candidateLimit": 5
         }
       ]
     }
   },
   "archive": {
-    "saved": 95,
-    "selected": 95,
+    "saved": 96,
+    "selected": 96,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-17T22:19:37.104Z",
+    "readAt": "2026-12-19T01:04:47.842Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

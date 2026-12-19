@@ -1,13 +1,44 @@
 {
-  "updatedAt": "2026-12-19T21:09:51.814Z",
+  "updatedAt": "2026-12-19T22:54:23.403Z",
   "hypotheses": [
+    {
+      "id": "c6c44a05-1bae-4e22-91aa-6277f1562c02:1",
+      "text": "文部科学省の発表には、応募の条件や時期がJAXAの報告ページより詳しく載っている。",
+      "check": "文部科学省の発表本文で、応募条件や日程の記載が確認できれば当たりとする。",
+      "status": "open",
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "checks": []
+    },
+    {
+      "id": "c6c44a05-1bae-4e22-91aa-6277f1562c02:2",
+      "text": "募集の人物像の言葉は、発表側の選抜の説明にも反映されている。",
+      "check": "文部科学省の発表で好奇心や国際的なチームに通じる記述が選抜の説明にあれば当たりとする。",
+      "status": "open",
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "checks": []
+    },
+    {
+      "id": "c6c44a05-1bae-4e22-91aa-6277f1562c02:3",
+      "text": "対抗する見方: このページは募集の中身ではなく、詳細は発表元に委ねた入口にすぎず、本文の薄さは役割分担の結果だという見方。",
+      "check": "文部科学省の発表本文と、募集要項に当たる資料の内容が必要である。",
+      "status": "open",
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "checks": []
+    },
     {
       "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19:1",
       "text": "ピンホール缶を自作して露光した参加者は、完成画像を見るだけの参加者より季節による太陽高度の違いを長く覚えている。",
       "check": "体験群と鑑賞群の数か月後の理解度を比べた教育研究や実践報告で、差が出れば当たりである。",
       "status": "open",
       "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
-      "checks": []
+      "checks": [
+        {
+          "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+          "result": "undecided",
+          "reason": "今日の資料にピンホール缶や理解の持続に関する記述はない。",
+          "at": "2026-12-19T22:54:22.744Z"
+        }
+      ]
     },
     {
       "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19:2",
@@ -95,7 +126,14 @@
       "check": "今後のEIAの報告で、アラスカの製油所停止期のワシントン州やカリフォルニア州からの船舶出荷量が増えていれば当たりとみる。",
       "status": "open",
       "noteId": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
-      "checks": []
+      "checks": [
+        {
+          "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+          "result": "undecided",
+          "reason": "今日の資料にアラスカの航空燃料や船舶輸送の記述はない。",
+          "at": "2026-12-19T22:54:22.744Z"
+        }
+      ]
     },
     {
       "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54:2",
@@ -106,8 +144,53 @@
       "checks": []
     }
   ],
-  "radioChecks": [],
+  "radioChecks": [
+    {
+      "id": "h-039-1",
+      "text": "フェイトンが小惑星なのにちりを出すのは、水星の軌道より内側まで太陽に近づくたびに表面が強く熱せられ、割れたり崩れたりするからではないか。",
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "result": "undecided",
+      "reason": "今日の資料にフェイトンや小惑星のちりに関する記述はない。",
+      "at": "2026-12-19T22:54:22.744Z"
+    }
+  ],
   "relations": [
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "JAXA",
+      "relation": "打上げる",
+      "object": "イプシロンロケット7号機"
+    },
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "有人宇宙活動",
+      "relation": "向かっている",
+      "object": "アルテミス計画"
+    },
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "星出彰彦",
+      "relation": "求めている",
+      "object": "好奇心と探究心を持つ宇宙飛行士"
+    },
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "JAXA",
+      "relation": "行う",
+      "object": "候補者の募集・選抜"
+    },
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "JAXA",
+      "relation": "報告した",
+      "object": "星出彰彦のコメント"
+    },
+    {
+      "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "subject": "文部科学省",
+      "relation": "発表した",
+      "object": "日本人宇宙飛行士候補者の新規募集"
+    },
     {
       "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
       "subject": "ソーラーグラフ",
@@ -285,6 +368,65 @@
   ],
   "topics": [
     {
+      "id": "d716bd7a-f5d0-4cf8-85ec-7b1e91e42f0e",
+      "question": "画像について、法律や制度はどうなっているか？",
+      "status": "verifying",
+      "conclusion": "",
+      "confidence": 50,
+      "updatedAt": "2026-12-19T22:54:24.362Z",
+      "evidence": [],
+      "revisions": [],
+      "needs": [
+        {
+          "query": "画像 法律 制度 どう",
+          "why": "知識の空白地帯: 「画像」の法律・制度",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
+      "id": "88b0c066-7a75-4f1b-baa5-82b2cbf4d7d6",
+      "question": "宇宙飛行士募集の告知ページは、応募判断に要る情報をどこまで伝えるのか。",
+      "status": "verifying",
+      "conclusion": "今日の資料だけでは、このページは募集の実施と求める人物像を伝える入口だと言える。応募判断に要る条件は発表元で確かめる必要がある。",
+      "confidence": 30,
+      "updatedAt": "2026-12-19T22:54:22.678Z",
+      "evidence": [
+        {
+          "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+          "stance": "neutral",
+          "note": "本文は募集実施と人物像のコメントが中心で、条件や時期を示す記述が見当たらないため、応募判断への寄与は判断できない。",
+          "at": "2026-12-19T22:54:22.678Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+          "conclusion": "今日の資料だけでは、このページは募集の実施と求める人物像を伝える入口だと言える。応募判断に要る条件は発表元で確かめる必要がある。",
+          "confidence": 30,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-19T22:54:22.678Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "文部科学省 宇宙飛行士候補者 募集",
+          "why": "応募条件や日程が発表元でどう示されているかを確かめるため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "宇宙飛行士候補者 選抜 人物像",
+          "why": "コメントの人物像が選抜の説明と対応するかを見るため。",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
       "id": "dc4fd017-8997-4e80-a6cf-36302750a44a",
       "question": "長期露光の太陽画像は、鑑賞より体験として使った方が、季節による太陽高度の理解を長く残せるのか。",
       "status": "verifying",
@@ -369,10 +511,10 @@
   ],
   "beliefs": [],
   "chainMeasure": {
-    "topics": 2,
+    "topics": 4,
     "chained": 0,
     "needsFound": 0,
-    "needsAsked": 4,
+    "needsAsked": 7,
     "surprise": 50
   },
   "knowledge": [],

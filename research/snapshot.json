@@ -84,9 +84,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-19T21:09:51.814Z"
+    "lastSeenAt": "2026-12-19T22:54:23.403Z"
   },
   "notes": [
+    {
+      "id": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "jobId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
+      "title": "「[報告] 日本人宇宙飛行士候補者の新規募集に関する発表」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-19T22:54:23.403Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "宇宙飛行士募集の発表ページは何を語っていないのか"
+    },
     {
       "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
       "jobId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
@@ -96,7 +108,8 @@
       "status": "generated",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "一年を一枚に畳むということ"
     },
     {
       "id": "4e349602-665d-4501-bf61-069b9ca4afa0",
@@ -118,7 +131,8 @@
       "status": "generated",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "暗がりに住むものを探す"
     },
     {
       "id": "17f95f58-4062-4c44-a521-a4c312781bdb",
@@ -129,7 +143,8 @@
       "status": "generated",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "二枚の地図という考え方"
     },
     {
       "id": "bf5e5e86-d14d-4972-b784-f34c7688d31d",
@@ -140,7 +155,8 @@
       "status": "needs_review",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "熟練者が残るということ"
     },
     {
       "id": "4c5eae71-74ce-4c3c-9a97-5eb2ae598d54",
@@ -151,7 +167,8 @@
       "status": "generated",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "凍える土地の燃料の道筋を想う"
     },
     {
       "id": "e0c310c4-17c6-4d6b-b89e-fbba5b2d7bc8",
@@ -162,7 +179,8 @@
       "status": "needs_review",
       "provider": "claude-code",
       "model": "sonnet",
-      "published": true
+      "published": true,
+      "article": "待ち時間を記録するという楽しみ方"
     },
     {
       "id": "2a4cb2e4-a496-4f72-890f-e0a4fbb48ae6",
@@ -1157,6 +1175,22 @@
   ],
   "news": [
     {
+      "id": "1cfc559b-0f34-481f-b2b5-df27b9d036b3",
+      "title": "[報告] 日本人宇宙飛行士候補者の新規募集に関する発表",
+      "source": "JAXA プレスリリース",
+      "url": "https://www.jaxa.jp/press/2026/11/20261127-1_j.html",
+      "publishedAt": "2026-11-27T01:45:00.000Z",
+      "fetchedAt": "2026-12-19T22:50:20.869Z",
+      "summary": "日本人宇宙飛行士候補者の新規募集に関する発表",
+      "content": "日本人宇宙飛行士候補者の新規募集に関する発表",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "文部科学省は、2026年11月27日に日本人宇宙飛行士候補者の新規募集に関する発表を行った。",
+        "発信者は、新たな日本人宇宙飛行士候補者の募集と選抜を行うことになったと述べている。"
+      ]
+    },
+    {
       "id": "df91a672-6030-43e1-b56a-6fcf32505b37",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "source": "NASA News Releases",
@@ -2119,6 +2153,15 @@
   ],
   "jobs": [
     {
+      "id": "f98feb55-ebf5-421c-9e78-992c1ecd081d",
+      "topic": "「[報告] 日本人宇宙飛行士候補者の新規募集に関する発表」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-19T22:50:24.096Z"
+    },
+    {
       "id": "b697e4df-9015-4e17-81f6-64e0e7c4024e",
       "topic": "「APOD: 2026 December 19 – Pinhole Panorama Solargraph」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -3022,7 +3065,7 @@
     "timezone": "Asia/Tokyo",
     "state": "active",
     "nextRunAt": "2026-12-20T21:00:00.000Z",
-    "lastRunAt": "2026-12-19T21:07:58.286Z",
+    "lastRunAt": "2026-12-19T22:50:08.166Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3643,6 +3686,91 @@
         "articles": []
       },
       {
+        "day": "2026-12-20@req-07:49:27",
+        "dueAt": "2026-12-19T22:49:27.976Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-19T22:50:08.166Z",
+        "finishedAt": "2026-12-19T22:54:23.554Z",
+        "articles": [
+          {
+            "jobId": "f98feb55-ebf5-421c-9e78-992c1ecd081d",
+            "genre": "science",
+            "title": "[報告] 日本人宇宙飛行士候補者の新規募集に関する発表",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-19T22:50:24.096Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 229558,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 3585,
+                "summaryMs": 0,
+                "generationMs": 226011,
+                "validationMs": 115
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "db8bccf8716701d36c9fdab6b6cdd444a447e6c2c0094d142afa8569ada59526",
+                  "inputCharacters": 15396,
+                  "outputCharacters": 7347,
+                  "elapsedMs": 215284,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 120506,
+                  "outputTokens": 32730,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E10",
+                    "SUMMARY_UNKNOWN_NAME:E8",
+                    "SUMMARY_UNKNOWN_NAME:E6"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "3ba35bdeb5842bc397bd3fe50200dc10b353e9ac790fab9fa88d4b8b89f48e09",
+                  "inputCharacters": 4431,
+                  "outputCharacters": 507,
+                  "elapsedMs": 10571,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 5369,
+                  "outputTokens": 1424,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
         "day": "2026-12-21@06:00",
         "dueAt": "2026-12-20T21:00:00.000Z",
         "state": "pending",
@@ -3897,8 +4025,8 @@
     ]
   },
   "research": {
-    "openInquiries": 31,
-    "exhaustedInquiries": 70,
+    "openInquiries": 28,
+    "exhaustedInquiries": 73,
     "interestScores": [
       {
         "genre": "science",
@@ -3995,18 +4123,18 @@
       "sources": [
         {
           "id": "jaxa-ja",
-          "score": 58,
-          "candidateLimit": 7
+          "score": 64,
+          "candidateLimit": 8
         },
         {
           "id": "nasa-science",
-          "score": 58,
-          "candidateLimit": 7
+          "score": 64,
+          "candidateLimit": 8
         },
         {
           "id": "riken-ja",
-          "score": 58,
-          "candidateLimit": 7
+          "score": 64,
+          "candidateLimit": 8
         },
         {
           "id": "fed-economy",
@@ -4017,12 +4145,12 @@
     }
   },
   "archive": {
-    "saved": 97,
-    "selected": 97,
+    "saved": 98,
+    "selected": 98,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-19T21:09:51.814Z",
+    "readAt": "2026-12-19T22:54:23.403Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

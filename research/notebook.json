@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-19T01:04:47.842Z",
+  "updatedAt": "2026-12-19T21:09:51.814Z",
   "hypotheses": [
+    {
+      "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19:1",
+      "text": "ピンホール缶を自作して露光した参加者は、完成画像を見るだけの参加者より季節による太陽高度の違いを長く覚えている。",
+      "check": "体験群と鑑賞群の数か月後の理解度を比べた教育研究や実践報告で、差が出れば当たりである。",
+      "status": "open",
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "checks": []
+    },
+    {
+      "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19:2",
+      "text": "354日の露光でも、軌跡には天候などによる濃淡のむらが残る。",
+      "check": "撮影者の解説や別の長期ソーラーグラフ事例で、軌跡の欠けや濃淡の記述が見つかれば当たりである。",
+      "status": "open",
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "checks": []
+    },
+    {
+      "id": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19:3",
+      "text": "対抗する見方: この画像は鑑賞物であると同時に、条件に左右される一つの観測例にすぎない。撮影条件と処理の記録が公開されて初めて、科学的な読み取りに使える。",
+      "check": "撮影者の詳しい記録、軌跡の欠けや濃淡の説明、体験型と鑑賞型で理解の残り方を比べた報告。",
+      "status": "open",
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "checks": []
+    },
     {
       "id": "c1d3838b-031a-4e97-99bd-e2c38e458f58:1",
       "text": "この暗い領域の二つの集中は、星形成が実際に進む場所を示す。",
@@ -84,6 +108,42 @@
   ],
   "radioChecks": [],
   "relations": [
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "ソーラーグラフ",
+      "relation": "捉える",
+      "object": "太陽の弧の年間のずれ"
+    },
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "地平線に近い軌跡",
+      "relation": "対応する",
+      "object": "北の冬の始まりの至"
+    },
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "天頂に近い軌跡",
+      "relation": "対応する",
+      "object": "北半球の夏至"
+    },
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "連続露光",
+      "relation": "圧縮する",
+      "object": "354日分の太陽の道筋"
+    },
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "各区画のピンホール",
+      "relation": "像を投影する",
+      "object": "印画紙"
+    },
+    {
+      "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+      "subject": "金属缶",
+      "relation": "区切られる",
+      "object": "四つの区画"
+    },
     {
       "noteId": "c1d3838b-031a-4e97-99bd-e2c38e458f58",
       "subject": "Hubble",
@@ -225,6 +285,47 @@
   ],
   "topics": [
     {
+      "id": "dc4fd017-8997-4e80-a6cf-36302750a44a",
+      "question": "長期露光の太陽画像は、鑑賞より体験として使った方が、季節による太陽高度の理解を長く残せるのか。",
+      "status": "verifying",
+      "conclusion": "今日の資料だけでは、この画像が太陽の年間の動きを一枚で見せる素材だと言える。体験型が鑑賞型より理解を長く残すかは、暫定的に未確認である。",
+      "confidence": 35,
+      "updatedAt": "2026-12-19T21:09:49.952Z",
+      "evidence": [
+        {
+          "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+          "stance": "neutral",
+          "note": "本文は354日間の連続露光と、軌跡の高低が夏至と冬至に対応することを述べている。一方、学習効果についての記述はないので、支持も否定もできない。",
+          "at": "2026-12-19T21:09:49.952Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "fec0a8e1-b75d-4abd-80b5-237ac5eeee19",
+          "conclusion": "今日の資料だけでは、この画像が太陽の年間の動きを一枚で見せる素材だと言える。体験型が鑑賞型より理解を長く残すかは、暫定的に未確認である。",
+          "confidence": 35,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-19T21:09:49.952Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "hands-on astronomy seasons retention",
+          "why": "体験型学習で季節理解が長く残るかを示す比較研究が必要である。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "solargraph exposure gaps weather",
+          "why": "長期露光で軌跡に欠けや濃淡が出る条件を、反証の面から確かめるため。",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
       "id": "01764a2b-18b0-422a-aaf0-7e6c27a93446",
       "question": "暗い塵の領域を写した画像の紹介は、星形成の実態をどこまで読み手に伝えられるのか。",
       "status": "verifying",
@@ -268,10 +369,10 @@
   ],
   "beliefs": [],
   "chainMeasure": {
-    "topics": 1,
+    "topics": 2,
     "chained": 0,
     "needsFound": 0,
-    "needsAsked": 2,
+    "needsAsked": 4,
     "surprise": 50
   },
   "knowledge": [],

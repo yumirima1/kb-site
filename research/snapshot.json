@@ -84,9 +84,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-19T22:54:23.403Z"
+    "lastSeenAt": "2026-12-20T03:46:56.587Z"
   },
   "notes": [
+    {
+      "id": "958fe85e-c40a-40b8-bc0f-cff482112dbd",
+      "jobId": "958fe85e-c40a-40b8-bc0f-cff482112dbd",
+      "title": "「[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-20T03:46:56.587Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "認証が国内で済むと、本当に早くなるのか——NCAMP日本支部"
+    },
     {
       "id": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
       "jobId": "c6c44a05-1bae-4e22-91aa-6277f1562c02",
@@ -1175,6 +1187,22 @@
   ],
   "news": [
     {
+      "id": "5f810a68-3b4e-4192-96c6-676e859776a5",
+      "title": "[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立",
+      "source": "JAXA プレスリリース",
+      "url": "https://www.jaxa.jp/press/2026/12/20261201-2_j.html",
+      "publishedAt": "2026-12-01T06:00:00.000Z",
+      "fetchedAt": "2026-12-20T03:44:15.189Z",
+      "summary": "宇宙航空研究開発機構（JAXA）、米国ウィチタ州立大学国立航空研究所（NIAR）※1傘下のNCAMP※2、及び国土交通省航空局は、「NCAMP日本支部」を設立することで合意し、3者間での協力枠組みに関する覚書を締結しました。",
+      "content": "宇宙航空研究開発機構（JAXA）、米国ウィチタ州立大学国立航空研究所（NIAR）※1傘下のNCAMP※2、及び国土交通省航空局は、「NCAMP日本支部」を設立することで合意し、3者間での協力枠組みに関する覚書を締結しました。",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "JAXAと国土交通省航空局などの3者は、NCAMP日本支部の設立で合意し、協力枠組みの覚書を締結した。",
+        "NCAMP日本支部の設立により、認証プロセスを日本国内で実施でき、時間やコストの負担軽減と認証取得の効率化につながる。"
+      ]
+    },
+    {
       "id": "1cfc559b-0f34-481f-b2b5-df27b9d036b3",
       "title": "[報告] 日本人宇宙飛行士候補者の新規募集に関する発表",
       "source": "JAXA プレスリリース",
@@ -2153,6 +2181,15 @@
   ],
   "jobs": [
     {
+      "id": "0bdb7cea-397b-4a33-8ff4-170eff212f9d",
+      "topic": "「[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-20T03:44:15.330Z"
+    },
+    {
       "id": "f98feb55-ebf5-421c-9e78-992c1ecd081d",
       "topic": "「[報告] 日本人宇宙飛行士候補者の新規募集に関する発表」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -3065,7 +3102,7 @@
     "timezone": "Asia/Tokyo",
     "state": "active",
     "nextRunAt": "2026-12-20T21:00:00.000Z",
-    "lastRunAt": "2026-12-19T22:50:08.166Z",
+    "lastRunAt": "2026-12-20T03:44:06.129Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3771,6 +3808,89 @@
         ]
       },
       {
+        "day": "2026-12-20@req-12:43:07",
+        "dueAt": "2026-12-20T03:43:07.097Z",
+        "state": "succeeded",
+        "sourceFailures": 0,
+        "success": 1,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": "2026-12-20T03:44:06.129Z",
+        "finishedAt": "2026-12-20T03:46:56.634Z",
+        "articles": [
+          {
+            "jobId": "0bdb7cea-397b-4a33-8ff4-170eff212f9d",
+            "genre": "science",
+            "title": "[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-20T03:44:15.330Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 161059,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 39,
+                "summaryMs": 0,
+                "generationMs": 159964,
+                "validationMs": 9
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "a6bbb52792efc17ee22200e4f532cc57a140769b1af7899404ddfac91a3dd0d5",
+                  "inputCharacters": 15415,
+                  "outputCharacters": 7805,
+                  "elapsedMs": 154352,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 74594,
+                  "outputTokens": 24167,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E4"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "421e92eb8745631787fd60525b395e2e67054c88eaccbe5bad8f12e474acea2b",
+                  "inputCharacters": 4068,
+                  "outputCharacters": 196,
+                  "elapsedMs": 5565,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 4815,
+                  "outputTokens": 585,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
         "day": "2026-12-21@06:00",
         "dueAt": "2026-12-20T21:00:00.000Z",
         "state": "pending",
@@ -4145,12 +4265,12 @@
     }
   },
   "archive": {
-    "saved": 98,
-    "selected": 98,
+    "saved": 99,
+    "selected": 99,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-19T22:54:23.403Z",
+    "readAt": "2026-12-20T03:46:56.587Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

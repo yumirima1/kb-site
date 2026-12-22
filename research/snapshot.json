@@ -84,9 +84,33 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-20T03:46:56.587Z"
+    "lastSeenAt": "2026-12-22T06:07:16.936Z"
   },
   "notes": [
+    {
+      "id": "3719560f-9f62-4440-a0d5-c49a3f63077c",
+      "jobId": "3719560f-9f62-4440-a0d5-c49a3f63077c",
+      "title": "「[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-22T06:07:16.936Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "公開データの裏で盗まれたのは、公開ではないものだった"
+    },
+    {
+      "id": "ca609f78-4e18-409c-814d-ff95c4996240",
+      "jobId": "ca609f78-4e18-409c-814d-ff95c4996240",
+      "title": "「小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-21T13:29:32.384Z",
+      "genre": "science",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "月のマントル岩を見つけた。そこから何歩進めるか"
+    },
     {
       "id": "958fe85e-c40a-40b8-bc0f-cff482112dbd",
       "jobId": "958fe85e-c40a-40b8-bc0f-cff482112dbd",
@@ -1187,6 +1211,37 @@
   ],
   "news": [
     {
+      "id": "3c64465e-2b6f-477c-acdc-d4c8d6a7df2d",
+      "title": "[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
+      "source": "JAXA プレスリリース",
+      "url": "https://www.jaxa.jp/press/2026/11/20261124-2_j.html",
+      "publishedAt": "2026-11-24T05:00:00.000Z",
+      "fetchedAt": "2026-12-22T06:05:06.986Z",
+      "summary": "地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
+      "content": "地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "JAXAは、2026年11月18日に、降水・気象データ等を提供する公開系情報システムへの不正アクセスと一部情報漏洩を確認した。"
+      ]
+    },
+    {
+      "id": "eaf314e1-9b07-4a94-8ac7-75f99cbe9ff7",
+      "title": "小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載",
+      "source": "JAXA プレスリリース",
+      "url": "https://www.jaxa.jp/press/2026/12/20261221-1_j.html",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "fetchedAt": "2026-12-21T13:24:56.131Z",
+      "summary": "小型月着陸実証機（SLIM）の科学観測成果をまとめた論文が、米国の科学誌「Science」と「Science Advances」にそれぞれ2026年12月18日（日本時間午前4時）に掲載されましたのでお知らせします。",
+      "content": "小型月着陸実証機（SLIM）の科学観測成果をまとめた論文が、米国の科学誌「Science」と「Science Advances」にそれぞれ2026年12月18日（日本時間午前4時）に掲載されましたのでお知らせします。",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "研究チームは、SLIMの科学観測成果の論文が2026年12月18日（日本時間午前4時）にScienceとScience Advancesに掲載されたと発表した。",
+        "研究チームは、SLIM搭載のマルチバンド分光カメラ(MBC)の観測で、月のマントルから掘削・放出された岩石を世界で初めて発見した。"
+      ]
+    },
+    {
       "id": "5f810a68-3b4e-4192-96c6-676e859776a5",
       "title": "[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立",
       "source": "JAXA プレスリリース",
@@ -2181,6 +2236,24 @@
   ],
   "jobs": [
     {
+      "id": "2a90cfce-0270-49c8-b3e2-c2801a962d34",
+      "topic": "「[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-22T06:05:07.559Z"
+    },
+    {
+      "id": "48b8fc6f-4405-49a3-9814-8a91ca16ad12",
+      "topic": "「小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-21T13:24:56.688Z"
+    },
+    {
       "id": "0bdb7cea-397b-4a33-8ff4-170eff212f9d",
       "topic": "「[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立」について、自分の見方を変えるのはどんな情報か。",
       "status": "needs_review",
@@ -3101,8 +3174,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-21T09:00:00.000Z",
-    "lastRunAt": "2026-12-21T04:56:23.384Z",
+    "nextRunAt": "2026-12-22T21:00:00.000Z",
+    "lastRunAt": "2026-12-22T06:04:46.831Z",
     "days": [
       {
         "day": "2026-12-14@06:00",
@@ -3905,61 +3978,226 @@
       {
         "day": "2026-12-21@18:00",
         "dueAt": "2026-12-21T09:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-21T13:24:40.967Z",
+        "finishedAt": "2026-12-21T13:29:33.460Z",
+        "articles": [
+          {
+            "jobId": "48b8fc6f-4405-49a3-9814-8a91ca16ad12",
+            "genre": "science",
+            "title": "小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-21T13:24:56.688Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 273459,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 1612,
+                "summaryMs": 0,
+                "generationMs": 271943,
+                "validationMs": 21
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "21fa86a5e4731ba9468de15dfc94ed0c8bb71da4f4ebbde0fc623dae759fe77b",
+                  "inputCharacters": 19835,
+                  "outputCharacters": 7649,
+                  "elapsedMs": 195868,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 160607,
+                  "outputTokens": 31491,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "22ea2141260d500456e65d6c9802ff8cadb148fb43a1e45c73f8aad3f0bb0bde",
+                  "inputCharacters": 670,
+                  "outputCharacters": 293,
+                  "elapsedMs": 66299,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 190,
+                  "outputTokens": 156,
+                  "totalMs": 66282.8189,
+                  "loadMs": 42152.3365,
+                  "evaluationMs": 20416.026,
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E6"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "5115565b0951f8e3ec708e9f490f3c8e450b734bfd91e17a22f713d05b165927",
+                  "inputCharacters": 7701,
+                  "outputCharacters": 468,
+                  "elapsedMs": 8929,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 6872,
+                  "outputTokens": 985,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-21@22:00",
         "dueAt": "2026-12-21T13:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-21T13:46:41.606Z",
         "articles": []
       },
       {
         "day": "2026-12-22@06:00",
         "dueAt": "2026-12-21T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-22T06:04:46.831Z",
+        "finishedAt": "2026-12-22T06:07:22.173Z",
+        "articles": [
+          {
+            "jobId": "2a90cfce-0270-49c8-b3e2-c2801a962d34",
+            "genre": "science",
+            "title": "[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-22T06:05:07.559Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 115866,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 2663,
+                "summaryMs": 0,
+                "generationMs": 113861,
+                "validationMs": 52
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "c7a0268e55457cc3fa2068c88b13bdb7516405c4a7a8aaba2d1b80a7114d5787",
+                  "inputCharacters": 23703,
+                  "outputCharacters": 7602,
+                  "elapsedMs": 103166,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 27842,
+                  "outputTokens": 13642,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E10"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "646251bf07d0b6b058be2a5a7acd1dd3ae789e5b9674c5963397aa835c2aa641",
+                  "inputCharacters": 9781,
+                  "outputCharacters": 490,
+                  "elapsedMs": 10258,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 10294,
+                  "outputTokens": 1397,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-22@18:00",
         "dueAt": "2026-12-22T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-22T06:46:42.959Z",
         "articles": []
       },
       {
         "day": "2026-12-22@22:00",
         "dueAt": "2026-12-22T13:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-22T06:46:42.959Z",
         "articles": []
       },
       {
@@ -4177,16 +4415,52 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2026-12-29@06:00",
+        "dueAt": "2026-12-28T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-29@18:00",
+        "dueAt": "2026-12-29T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-29@22:00",
+        "dueAt": "2026-12-29T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 25,
+    "openInquiries": 28,
     "exhaustedInquiries": 76,
     "interestScores": [
       {
         "genre": "science",
-        "score": 64
+        "score": 70
       },
       {
         "genre": "economy",
@@ -4210,7 +4484,7 @@
       },
       {
         "genre": "pc",
-        "score": 21
+        "score": 16
       }
     ],
     "themes": [
@@ -4260,18 +4534,18 @@
         "observations": 1
       },
       {
-        "label": "refineries",
-        "score": 31,
+        "label": "データ",
+        "score": 36,
         "observations": 1
       },
       {
-        "label": "state",
-        "score": 31,
+        "label": "地球",
+        "score": 36,
         "observations": 1
       },
       {
-        "label": "supply",
-        "score": 31,
+        "label": "観測",
+        "score": 36,
         "observations": 1
       }
     ],
@@ -4301,12 +4575,12 @@
     }
   },
   "archive": {
-    "saved": 99,
-    "selected": 99,
+    "saved": 101,
+    "selected": 101,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-20T03:46:56.587Z",
+    "readAt": "2026-12-22T06:07:16.936Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

@@ -13,15 +13,15 @@
       "id": "jaxa-ja",
       "name": "JAXA プレスリリース",
       "enabled": true,
-      "genre": "science",
-      "topic": "科学 宇宙 航空 JAXA",
+      "genre": "space",
+      "topic": "宇宙 航空 JAXA",
       "intervalMinutes": 1440
     },
     {
       "id": "ndl-ja",
       "name": "国立国会図書館 カレントアウェアネス-R",
       "enabled": true,
-      "genre": "culture",
+      "genre": "letters",
       "topic": "文化 歴史 図書館 資料保存 アーカイブ",
       "intervalMinutes": 1440
     },
@@ -37,7 +37,7 @@
       "id": "windows-pc",
       "name": "Windows Experience Blog",
       "enabled": true,
-      "genre": "pc",
+      "genre": "ai",
       "topic": "PC ハードウェア ソフトウェア",
       "intervalMinutes": 1440
     },
@@ -61,15 +61,15 @@
       "id": "nasa-science",
       "name": "NASA News Releases",
       "enabled": true,
-      "genre": "science",
-      "topic": "科学 宇宙 研究",
+      "genre": "space",
+      "topic": "宇宙 天文 NASA",
       "intervalMinutes": 1440
     },
     {
       "id": "loc-culture",
       "name": "Library of Congress: Timeless",
       "enabled": true,
-      "genre": "culture",
+      "genre": "history",
       "topic": "文化 芸術 歴史",
       "intervalMinutes": 1440
     },
@@ -80,13 +80,256 @@
       "genre": "environment",
       "topic": "環境 エネルギー 資源",
       "intervalMinutes": 1440
+    },
+    {
+      "id": "quanta-science",
+      "name": "Quanta Magazine",
+      "enabled": true,
+      "genre": "science",
+      "topic": "数学 物理 生物 計算機科学",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "itmedia-ai",
+      "name": "ITmedia AI+",
+      "enabled": true,
+      "genre": "ai",
+      "topic": "AI 生成AI 国内 企業",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "nies-tenbou",
+      "name": "国立環境研究所 環境展望台 国内ニュース",
+      "enabled": true,
+      "genre": "environment",
+      "topic": "環境 気候 自然 国内",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "sciencedaily-life",
+      "name": "ScienceDaily 植物・動物",
+      "enabled": true,
+      "genre": "environment",
+      "topic": "生き物 動物 植物 生態",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "sciencedaily-mind",
+      "name": "ScienceDaily 心と脳",
+      "enabled": true,
+      "genre": "mind",
+      "topic": "心理 脳 行動 健康",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "who-news",
+      "name": "WHO ニュース",
+      "enabled": false,
+      "genre": "mind",
+      "topic": "医療 公衆衛生 世界",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "carwatch",
+      "name": "Car Watch",
+      "enabled": true,
+      "genre": "vehicles",
+      "topic": "車 バイク 交通 国内",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "electrek",
+      "name": "Electrek",
+      "enabled": true,
+      "genre": "vehicles",
+      "topic": "電気自動車 電動バイク 鉄道 エネルギー",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "boj-whatsnew",
+      "name": "日本銀行 新着情報",
+      "enabled": true,
+      "genre": "economy",
+      "topic": "経済 金融 物価 日本",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "nhk-world",
+      "name": "NHK 国際",
+      "enabled": true,
+      "genre": "world",
+      "topic": "国際情勢 外交 日本から見た世界",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "nhk-society",
+      "name": "NHK 社会",
+      "enabled": true,
+      "genre": "society",
+      "topic": "社会 事件 法律 教育 国内",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "conversation-global",
+      "name": "The Conversation",
+      "enabled": true,
+      "genre": "society",
+      "topic": "社会 教育 法律 研究者の解説",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "smithsonian-history",
+      "name": "Smithsonian Magazine 歴史",
+      "enabled": true,
+      "genre": "history",
+      "topic": "歴史 考古学 人物",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "aeon",
+      "name": "Aeon",
+      "enabled": true,
+      "genre": "philosophy",
+      "topic": "哲学 宗教 心 社会 エッセイ",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "dailynous",
+      "name": "Daily Nous",
+      "enabled": true,
+      "genre": "philosophy",
+      "topic": "哲学 学界 倫理",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "lithub",
+      "name": "Literary Hub",
+      "enabled": true,
+      "genre": "letters",
+      "topic": "文学 本 言葉 作家",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "smithsonian-arts",
+      "name": "Smithsonian Magazine 芸術・文化",
+      "enabled": true,
+      "genre": "arts",
+      "topic": "芸術 音楽 映画 文化",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "hyperallergic",
+      "name": "Hyperallergic",
+      "enabled": false,
+      "genre": "arts",
+      "topic": "美術 展示 批評",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "4gamer",
+      "name": "4Gamer.net",
+      "enabled": true,
+      "genre": "games",
+      "topic": "ゲーム 業界 国内",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "gamedeveloper",
+      "name": "Game Developer",
+      "enabled": true,
+      "genre": "games",
+      "topic": "ゲーム開発 業界 働き方",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "animeanime",
+      "name": "アニメ！アニメ！",
+      "enabled": true,
+      "genre": "games",
+      "topic": "アニメ 声優 業界",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "atlasobscura",
+      "name": "Atlas Obscura",
+      "enabled": true,
+      "genre": "living",
+      "topic": "食 暮らし 民俗 土地の文化",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "maff-press",
+      "name": "農林水産省 報道発表",
+      "enabled": true,
+      "genre": "living",
+      "topic": "食 農業 暮らし 日本",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "archdaily",
+      "name": "ArchDaily",
+      "enabled": true,
+      "genre": "city",
+      "topic": "建築 都市 デザイン",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "nextcity",
+      "name": "Next City",
+      "enabled": false,
+      "genre": "city",
+      "topic": "都市 まちづくり 交通 住宅",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "medicalxpress",
+      "name": "Medical Xpress",
+      "enabled": true,
+      "genre": "mind",
+      "topic": "医療 脳 心理 健康",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "artnews",
+      "name": "ARTnews",
+      "enabled": true,
+      "genre": "arts",
+      "topic": "美術 展示 市場",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "natalie-music",
+      "name": "音楽ナタリー",
+      "enabled": true,
+      "genre": "arts",
+      "topic": "音楽 映画 国内",
+      "intervalMinutes": 1440
+    },
+    {
+      "id": "dezeen",
+      "name": "Dezeen",
+      "enabled": true,
+      "genre": "city",
+      "topic": "建築 都市 デザイン",
+      "intervalMinutes": 1440
     }
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-22T06:07:16.936Z"
+    "lastSeenAt": "2026-12-23T06:51:24.990Z"
   },
   "notes": [
+    {
+      "id": "d16d83e9-e9b0-495f-a351-3607a04acbe3",
+      "jobId": "d16d83e9-e9b0-495f-a351-3607a04acbe3",
+      "title": "「[プレスリリース・記者会見等] JAXAと株式会社デジオン、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-23T06:51:24.990Z",
+      "genre": "science",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "3719560f-9f62-4440-a0d5-c49a3f63077c",
       "jobId": "3719560f-9f62-4440-a0d5-c49a3f63077c",
@@ -1211,6 +1454,22 @@
   ],
   "news": [
     {
+      "id": "c20a26dc-ebaa-472c-9adc-1c0620005a77",
+      "title": "[プレスリリース・記者会見等] JAXAと株式会社デジオン、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始",
+      "source": "JAXA プレスリリース",
+      "url": "https://www.jaxa.jp/press/2026/12/20261203-1_j.html",
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "fetchedAt": "2026-12-23T06:48:16.273Z",
+      "summary": "宇宙航空研究開発機構（理事長：山川宏、以下「JAXA」）と株式会社デジオン（本社：福岡県福岡市、代表取締役社長：佐野功、以下「デジオン」）は、新たな宇宙関連事業の創出を目指すJAXA宇宙イノベーションパートナーシップ（以下「J-SPARC」）※1の枠組みのもと、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始しました。",
+      "content": "宇宙航空研究開発機構（理事長：山川宏、以下「JAXA」）と株式会社デジオン（本社：福岡県福岡市、代表取締役社長：佐野功、以下「デジオン」）は、新たな宇宙関連事業の創出を目指すJAXA宇宙イノベーションパートナーシップ（以下「J-SPARC」）※1の枠組みのもと、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始しました。",
+      "truncated": true,
+      "genre": "science",
+      "summaryJa": [
+        "JAXAとデジオンは、J-SPARCの枠組みで「SAR衛星データ×生成AIによる認知支援サービス事業」の共創活動を開始した。",
+        "JAXAは、デジオンの生成AI技術と自らの衛星データ活用の知見を組み合わせ、誰もがSAR衛星データを直感的に理解できる環境を目指す。"
+      ]
+    },
+    {
       "id": "3c64465e-2b6f-477c-acdc-d4c8d6a7df2d",
       "title": "[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
       "source": "JAXA プレスリリース",
@@ -2236,6 +2495,15 @@
   ],
   "jobs": [
     {
+      "id": "726cedef-bc49-42ac-ba0b-eac735f7e927",
+      "topic": "「[プレスリリース・記者会見等] JAXAと株式会社デジオン、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-23T06:48:16.563Z"
+    },
+    {
       "id": "2a90cfce-0270-49c8-b3e2-c2801a962d34",
       "topic": "「[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -3149,1060 +3417,86 @@
   "interests": [],
   "operation": {
     "operation": {
-      "id": "daily-20261213",
-      "startsAt": "2026-12-13T15:00:00.000Z",
+      "id": "daily-20261223b",
+      "startsAt": "2026-12-22T15:00:00.000Z",
       "endsAt": null,
       "dailyAt": "00:00",
       "runTimes": [
         "06:00",
+        "09:00",
+        "12:00",
+        "15:00",
         "18:00",
+        "20:00",
         "22:00"
       ],
       "intervalDays": 1,
       "maxArticles": 1,
       "genres": [
+        "space",
+        "science",
         "ai",
-        "pc",
+        "environment",
+        "mind",
+        "vehicles",
         "economy",
         "world",
-        "science",
-        "culture",
-        "environment"
+        "society",
+        "history",
+        "philosophy",
+        "letters",
+        "arts",
+        "games",
+        "living",
+        "city"
       ],
       "continuous": true,
       "oncePerDay": true
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-22T21:00:00.000Z",
-    "lastRunAt": "2026-12-22T06:04:46.831Z",
+    "nextRunAt": "2026-12-23T06:00:00.000Z",
+    "lastRunAt": null,
     "days": [
-      {
-        "day": "2026-12-14@06:00",
-        "dueAt": "2026-12-13T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-13T22:02:08.237Z",
-        "finishedAt": "2026-12-13T22:03:39.487Z",
-        "articles": [
-          {
-            "jobId": "32a62672-bbb3-4cb3-9571-fdd70a523194",
-            "genre": "environment",
-            "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-            "status": "succeeded",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-13T22:02:22.196Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 72678,
-              "error": null,
-              "status": "succeeded",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 794,
-                "summaryMs": 0,
-                "generationMs": 71467,
-                "validationMs": 17
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "0cae2d876a7801f40b52bc540f9bfc2e91af0aa8e19b11cb26829e9553c04ea7",
-                  "inputCharacters": 14248,
-                  "outputCharacters": 3406,
-                  "elapsedMs": 63360,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "transport": "claude-code",
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E3",
-                    "SUMMARY_UNKNOWN_NAME:E5",
-                    "SUMMARY_NO_ACCEPTED_FACT:D1",
-                    "SUMMARY_UNKNOWN_NAME:E4",
-                    "SUMMARY_UNKNOWN_NAME:E6",
-                    "SUMMARY_NO_ACCEPTED_FACT:D2"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "de7a8d5de8bd1f2f649eb0f5518b1a2191ed68a81f1d109ce8a13cb6258de33f",
-                  "inputCharacters": 9177,
-                  "outputCharacters": 413,
-                  "elapsedMs": 7091,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-14@18:00",
-        "dueAt": "2026-12-14T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-13T22:06:42.347Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-14@22:00",
-        "dueAt": "2026-12-14T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-13T22:06:42.347Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-15@06:00",
-        "dueAt": "2026-12-14T21:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-15T15:11:36.181Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-15@18:00",
-        "dueAt": "2026-12-15T09:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-15T15:11:36.181Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-15@22:00",
-        "dueAt": "2026-12-15T13:00:00.000Z",
-        "state": "missed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-15T15:11:36.181Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-16@06:00",
-        "dueAt": "2026-12-15T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-16T14:40:16.095Z",
-        "finishedAt": "2026-12-16T14:41:22.853Z",
-        "articles": [
-          {
-            "jobId": "3fa764e5-e018-459c-9647-c41ba02c28b0",
-            "genre": "science",
-            "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-16T14:40:30.969Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 47920,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 1422,
-                "summaryMs": 0,
-                "generationMs": 47055,
-                "validationMs": 22
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "de3cccbb900c4cd0feb9397d08ffbb843d4315d75d625adc93536da7b80859bd",
-                  "inputCharacters": 14174,
-                  "outputCharacters": 3222,
-                  "elapsedMs": 47005,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-16@18:00",
-        "dueAt": "2026-12-16T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-16T14:44:21.850Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-16@22:00",
-        "dueAt": "2026-12-16T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-16T14:44:21.850Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-17@06:00",
-        "dueAt": "2026-12-16T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-17T03:58:08.666Z",
-        "finishedAt": "2026-12-17T03:59:41.516Z",
-        "articles": [
-          {
-            "jobId": "45a3f603-a147-477c-8a09-8b45dbb5183d",
-            "genre": "science",
-            "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-            "status": "succeeded",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-17T03:58:27.284Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 69924,
-              "error": null,
-              "status": "succeeded",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 62,
-                "summaryMs": 0,
-                "generationMs": 66924,
-                "validationMs": 9
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "62d3b08a493c0e5cf746b33602c4f9eaef3a311117fc7123fc3ce4c1bf73d594",
-                  "inputCharacters": 9219,
-                  "outputCharacters": 4014,
-                  "elapsedMs": 66490,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-17@18:00",
-        "dueAt": "2026-12-17T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-17T04:02:42.649Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-17@22:00",
-        "dueAt": "2026-12-17T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-17T04:02:42.649Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-18@06:00",
-        "dueAt": "2026-12-17T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-17T22:16:31.472Z",
-        "finishedAt": "2026-12-17T22:19:37.266Z",
-        "articles": [
-          {
-            "jobId": "5695b499-2f29-4269-9432-c016b10b5cd6",
-            "genre": "science",
-            "title": "Northern Coalsack Nebula",
-            "status": "succeeded",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-17T22:16:53.008Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 163570,
-              "error": null,
-              "status": "succeeded",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 66,
-                "summaryMs": 0,
-                "generationMs": 161926,
-                "validationMs": 16
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "862cf01a3d33070a9f83c86bd1a0aca60921382996176aaa6c98f3a12f3af1ae",
-                  "inputCharacters": 7703,
-                  "outputCharacters": 4341,
-                  "elapsedMs": 161894,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-18@18:00",
-        "dueAt": "2026-12-18T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-17T22:22:00.664Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-18@22:00",
-        "dueAt": "2026-12-18T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-17T22:22:00.664Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-19@06:00",
-        "dueAt": "2026-12-18T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-19T01:02:09.228Z",
-        "finishedAt": "2026-12-19T01:04:47.949Z",
-        "articles": [
-          {
-            "jobId": "e86991ba-2957-4c36-bdee-7fa1db6ddcde",
-            "genre": "science",
-            "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-19T01:04:39.459Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "none/rejected-model-output",
-              "elapsedMs": 7846,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "failed",
-              "responseReceived": false,
-              "method": "rules",
-              "timings": {
-                "retrievalMs": 92,
-                "summaryMs": 1874,
-                "generationMs": 5965,
-                "validationMs": 6
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "59667bdf1d8321cba6e71a64ffeb87e99217dbbf593b7f50b607ad5b73ff6acb",
-                  "inputCharacters": 12307,
-                  "outputCharacters": 0,
-                  "elapsedMs": 2978,
-                  "attempts": 1,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
-                  "error": "Error: COMBINED_NEEDS_CLAUDE: CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)"
-                },
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "cce550bd0f54af2245e6315601f135d606598de860a9eb4565369840cb54ef74",
-                  "inputCharacters": 5063,
-                  "outputCharacters": 0,
-                  "elapsedMs": 1873,
-                  "attempts": 2,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
-                  "transport": "ollama",
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                },
-                {
-                  "phase": "analysis",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "bc784bc3be2b31f8c98b9594cc0b14b374f68fcb0abb5d1c569885d3e4918cab",
-                  "inputCharacters": 3496,
-                  "outputCharacters": 0,
-                  "elapsedMs": 1632,
-                  "attempts": 2,
-                  "status": "failed",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "fallbackReason": "CLAUDE_CODE_FAILED: success You've hit your weekly limit · resets 8pm (Asia/Tokyo)",
-                  "transport": "ollama",
-                  "error": "Error: connect ECONNREFUSED 127.0.0.1:11434"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-19@18:00",
-        "dueAt": "2026-12-19T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-19T01:05:53.399Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-19@22:00",
-        "dueAt": "2026-12-19T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-19T01:05:53.399Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-20@06:00",
-        "dueAt": "2026-12-19T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-19T21:07:58.286Z",
-        "finishedAt": "2026-12-19T21:09:58.206Z",
-        "articles": [
-          {
-            "jobId": "b697e4df-9015-4e17-81f6-64e0e7c4024e",
-            "genre": "science",
-            "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-            "status": "succeeded",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-19T21:08:14.541Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 91604,
-              "error": null,
-              "status": "succeeded",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 72,
-                "summaryMs": 0,
-                "generationMs": 90377,
-                "validationMs": 10
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "b17e981f001b6997d0f83a03bbd6e7dc0b3212160695f6ebf80f70ac8f9a7eac",
-                  "inputCharacters": 8506,
-                  "outputCharacters": 4724,
-                  "elapsedMs": 83415,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "transport": "claude-code",
-                  "validationIssues": [
-                    "SUMMARY_UNSUPPORTED_FACT:D1",
-                    "SUMMARY_DATE_PRECISION_INVENTED:E3",
-                    "SUMMARY_NO_ACCEPTED_FACT:D1"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "3d2a4cdcdebe5c4bd0ffc9a5b895179e801eb9bd670187241c5d990a26b53ebc",
-                  "inputCharacters": 3002,
-                  "outputCharacters": 189,
-                  "elapsedMs": 5588,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-20@18:00",
-        "dueAt": "2026-12-20T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-19T21:13:10.650Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-20@22:00",
-        "dueAt": "2026-12-20T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-19T21:13:10.650Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-20@req-07:49:27",
-        "dueAt": "2026-12-19T22:49:27.976Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-19T22:50:08.166Z",
-        "finishedAt": "2026-12-19T22:54:23.554Z",
-        "articles": [
-          {
-            "jobId": "f98feb55-ebf5-421c-9e78-992c1ecd081d",
-            "genre": "science",
-            "title": "[報告] 日本人宇宙飛行士候補者の新規募集に関する発表",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-19T22:50:24.096Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 229558,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 3585,
-                "summaryMs": 0,
-                "generationMs": 226011,
-                "validationMs": 115
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "db8bccf8716701d36c9fdab6b6cdd444a447e6c2c0094d142afa8569ada59526",
-                  "inputCharacters": 15396,
-                  "outputCharacters": 7347,
-                  "elapsedMs": 215284,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 120506,
-                  "outputTokens": 32730,
-                  "transport": "claude-code",
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E10",
-                    "SUMMARY_UNKNOWN_NAME:E8",
-                    "SUMMARY_UNKNOWN_NAME:E6"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "3ba35bdeb5842bc397bd3fe50200dc10b353e9ac790fab9fa88d4b8b89f48e09",
-                  "inputCharacters": 4431,
-                  "outputCharacters": 507,
-                  "elapsedMs": 10571,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 5369,
-                  "outputTokens": 1424,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-20@req-12:43:07",
-        "dueAt": "2026-12-20T03:43:07.097Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-20T03:44:06.129Z",
-        "finishedAt": "2026-12-20T03:46:56.634Z",
-        "articles": [
-          {
-            "jobId": "0bdb7cea-397b-4a33-8ff4-170eff212f9d",
-            "genre": "science",
-            "title": "[プレスリリース・記者会見等] 航空機用複合材料の認証プロセスを日本国内で実施可能とする「NCAMP日本支部」を設立",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-20T03:44:15.330Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 161059,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 39,
-                "summaryMs": 0,
-                "generationMs": 159964,
-                "validationMs": 9
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "a6bbb52792efc17ee22200e4f532cc57a140769b1af7899404ddfac91a3dd0d5",
-                  "inputCharacters": 15415,
-                  "outputCharacters": 7805,
-                  "elapsedMs": 154352,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 74594,
-                  "outputTokens": 24167,
-                  "transport": "claude-code",
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E4"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "421e92eb8745631787fd60525b395e2e67054c88eaccbe5bad8f12e474acea2b",
-                  "inputCharacters": 4068,
-                  "outputCharacters": 196,
-                  "elapsedMs": 5565,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 4815,
-                  "outputTokens": 585,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-21@06:00",
-        "dueAt": "2026-12-20T21:00:00.000Z",
-        "state": "failed",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-21T04:56:23.384Z",
-        "finishedAt": "2026-12-21T04:56:23.384Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-21@18:00",
-        "dueAt": "2026-12-21T09:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-21T13:24:40.967Z",
-        "finishedAt": "2026-12-21T13:29:33.460Z",
-        "articles": [
-          {
-            "jobId": "48b8fc6f-4405-49a3-9814-8a91ca16ad12",
-            "genre": "science",
-            "title": "小型月着陸実証機（SLIM）の科学観測成果の科学誌「Science」および「Science Advances」論文掲載",
-            "status": "needs_review",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-21T13:24:56.688Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 273459,
-              "error": "MODEL_FAILED_OR_LIMITED",
-              "status": "partial",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 1612,
-                "summaryMs": 0,
-                "generationMs": 271943,
-                "validationMs": 21
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "21fa86a5e4731ba9468de15dfc94ed0c8bb71da4f4ebbde0fc623dae759fe77b",
-                  "inputCharacters": 19835,
-                  "outputCharacters": 7649,
-                  "elapsedMs": 195868,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 160607,
-                  "outputTokens": 31491,
-                  "transport": "claude-code"
-                },
-                {
-                  "phase": "summary",
-                  "model": "gemma4:e4b",
-                  "promptVersion": 35,
-                  "promptHash": "22ea2141260d500456e65d6c9802ff8cadb148fb43a1e45c73f8aad3f0bb0bde",
-                  "inputCharacters": 670,
-                  "outputCharacters": 293,
-                  "elapsedMs": 66299,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.1,
-                    "num_ctx": 4096,
-                    "num_predict": 1400
-                  },
-                  "thinking": false,
-                  "transport": "ollama-translation",
-                  "promptTokens": 190,
-                  "outputTokens": 156,
-                  "totalMs": 66282.8189,
-                  "loadMs": 42152.3365,
-                  "evaluationMs": 20416.026,
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E6"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "5115565b0951f8e3ec708e9f490f3c8e450b734bfd91e17a22f713d05b165927",
-                  "inputCharacters": 7701,
-                  "outputCharacters": 468,
-                  "elapsedMs": 8929,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 6872,
-                  "outputTokens": 985,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-21@22:00",
-        "dueAt": "2026-12-21T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-21T13:46:41.606Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-22@06:00",
-        "dueAt": "2026-12-21T21:00:00.000Z",
-        "state": "succeeded",
-        "sourceFailures": 0,
-        "success": 1,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": "2026-12-22T06:04:46.831Z",
-        "finishedAt": "2026-12-22T06:07:22.173Z",
-        "articles": [
-          {
-            "jobId": "2a90cfce-0270-49c8-b3e2-c2801a962d34",
-            "genre": "science",
-            "title": "[プレスリリース・記者会見等] 地球観測データ公開系情報システムへの不正アクセスによる情報漏洩",
-            "status": "succeeded",
-            "queue": "done",
-            "error": null,
-            "attempts": 1,
-            "nextAttemptAt": "2026-12-22T06:05:07.559Z",
-            "model": {
-              "requested": "claude-code/sonnet",
-              "used": "claude-code/sonnet",
-              "elapsedMs": 115866,
-              "error": null,
-              "status": "succeeded",
-              "responseReceived": true,
-              "method": "model",
-              "timings": {
-                "retrievalMs": 2663,
-                "summaryMs": 0,
-                "generationMs": 113861,
-                "validationMs": 52
-              },
-              "calls": [
-                {
-                  "phase": "analysis",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "c7a0268e55457cc3fa2068c88b13bdb7516405c4a7a8aaba2d1b80a7114d5787",
-                  "inputCharacters": 23703,
-                  "outputCharacters": 7602,
-                  "elapsedMs": 103166,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 4000
-                  },
-                  "thinking": true,
-                  "promptTokens": 27842,
-                  "outputTokens": 13642,
-                  "transport": "claude-code",
-                  "validationIssues": [
-                    "SUMMARY_UNKNOWN_NAME:E10"
-                  ]
-                },
-                {
-                  "phase": "summary",
-                  "model": "sonnet",
-                  "promptVersion": 35,
-                  "promptHash": "646251bf07d0b6b058be2a5a7acd1dd3ae789e5b9674c5963397aa835c2aa641",
-                  "inputCharacters": 9781,
-                  "outputCharacters": 490,
-                  "elapsedMs": 10258,
-                  "attempts": 1,
-                  "status": "succeeded",
-                  "options": {
-                    "temperature": 0.3,
-                    "num_ctx": 10240,
-                    "num_predict": 1100
-                  },
-                  "thinking": false,
-                  "promptTokens": 10294,
-                  "outputTokens": 1397,
-                  "transport": "claude-code"
-                }
-              ]
-            }
-          }
-        ]
-      },
-      {
-        "day": "2026-12-22@18:00",
-        "dueAt": "2026-12-22T09:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-22T06:46:42.959Z",
-        "articles": []
-      },
-      {
-        "day": "2026-12-22@22:00",
-        "dueAt": "2026-12-22T13:00:00.000Z",
-        "state": "superseded",
-        "sourceFailures": 0,
-        "success": 0,
-        "failed": 0,
-        "pending": 0,
-        "startedAt": null,
-        "finishedAt": "2026-12-22T06:46:42.959Z",
-        "articles": []
-      },
       {
         "day": "2026-12-23@06:00",
         "dueAt": "2026-12-22T21:00:00.000Z",
+        "state": "superseded",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-23T07:09:24.748Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@09:00",
+        "dueAt": "2026-12-23T00:00:00.000Z",
+        "state": "superseded",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-23T07:09:24.748Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@12:00",
+        "dueAt": "2026-12-23T03:00:00.000Z",
+        "state": "superseded",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": "2026-12-23T07:09:24.748Z",
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@15:00",
+        "dueAt": "2026-12-23T06:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4215,6 +3509,18 @@
       {
         "day": "2026-12-23@18:00",
         "dueAt": "2026-12-23T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-23@20:00",
+        "dueAt": "2026-12-23T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4249,8 +3555,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-24@09:00",
+        "dueAt": "2026-12-24T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-24@12:00",
+        "dueAt": "2026-12-24T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-24@15:00",
+        "dueAt": "2026-12-24T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-24@18:00",
         "dueAt": "2026-12-24T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-24@20:00",
+        "dueAt": "2026-12-24T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4285,8 +3639,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-25@09:00",
+        "dueAt": "2026-12-25T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-25@12:00",
+        "dueAt": "2026-12-25T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-25@15:00",
+        "dueAt": "2026-12-25T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-25@18:00",
         "dueAt": "2026-12-25T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-25@20:00",
+        "dueAt": "2026-12-25T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4321,8 +3723,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-26@09:00",
+        "dueAt": "2026-12-26T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-26@12:00",
+        "dueAt": "2026-12-26T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-26@15:00",
+        "dueAt": "2026-12-26T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-26@18:00",
         "dueAt": "2026-12-26T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-26@20:00",
+        "dueAt": "2026-12-26T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4357,8 +3807,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-27@09:00",
+        "dueAt": "2026-12-27T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@12:00",
+        "dueAt": "2026-12-27T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@15:00",
+        "dueAt": "2026-12-27T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-27@18:00",
         "dueAt": "2026-12-27T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-27@20:00",
+        "dueAt": "2026-12-27T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4393,8 +3891,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-28@09:00",
+        "dueAt": "2026-12-28T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-28@12:00",
+        "dueAt": "2026-12-28T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-28@15:00",
+        "dueAt": "2026-12-28T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-28@18:00",
         "dueAt": "2026-12-28T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-28@20:00",
+        "dueAt": "2026-12-28T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4429,8 +3975,56 @@
         "articles": []
       },
       {
+        "day": "2026-12-29@09:00",
+        "dueAt": "2026-12-29T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-29@12:00",
+        "dueAt": "2026-12-29T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-29@15:00",
+        "dueAt": "2026-12-29T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
         "day": "2026-12-29@18:00",
         "dueAt": "2026-12-29T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-29@20:00",
+        "dueAt": "2026-12-29T11:00:00.000Z",
         "state": "pending",
         "sourceFailures": 0,
         "success": 0,
@@ -4451,36 +4045,164 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2026-12-30@06:00",
+        "dueAt": "2026-12-29T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@09:00",
+        "dueAt": "2026-12-30T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@12:00",
+        "dueAt": "2026-12-30T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@15:00",
+        "dueAt": "2026-12-30T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@18:00",
+        "dueAt": "2026-12-30T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@20:00",
+        "dueAt": "2026-12-30T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2026-12-30@22:00",
+        "dueAt": "2026-12-30T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 28,
+    "openInquiries": 31,
     "exhaustedInquiries": 76,
     "interestScores": [
       {
         "genre": "science",
-        "score": 70
+        "score": 76
+      },
+      {
+        "genre": "arts",
+        "score": 50
+      },
+      {
+        "genre": "city",
+        "score": 50
+      },
+      {
+        "genre": "games",
+        "score": 50
+      },
+      {
+        "genre": "history",
+        "score": 50
+      },
+      {
+        "genre": "letters",
+        "score": 50
+      },
+      {
+        "genre": "living",
+        "score": 50
+      },
+      {
+        "genre": "mind",
+        "score": 50
+      },
+      {
+        "genre": "philosophy",
+        "score": 50
+      },
+      {
+        "genre": "society",
+        "score": 50
+      },
+      {
+        "genre": "space",
+        "score": 50
+      },
+      {
+        "genre": "vehicles",
+        "score": 50
       },
       {
         "genre": "economy",
         "score": 37
       },
       {
-        "genre": "world",
-        "score": 27
-      },
-      {
         "genre": "ai",
         "score": 24.5
       },
       {
-        "genre": "culture",
-        "score": 24
+        "genre": "world",
+        "score": 22
       },
       {
         "genre": "environment",
         "score": 21
+      },
+      {
+        "genre": "culture",
+        "score": 19
       },
       {
         "genre": "pc",
@@ -4490,6 +4212,11 @@
     "themes": [
       {
         "label": "coalsack",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "jaxa",
         "score": 36,
         "observations": 1
       },
@@ -4542,29 +4269,24 @@
         "label": "地球",
         "score": 36,
         "observations": 1
-      },
-      {
-        "label": "観測",
-        "score": 36,
-        "observations": 1
       }
     ],
     "lastSelection": {
       "sources": [
         {
           "id": "jaxa-ja",
-          "score": 64,
-          "candidateLimit": 8
+          "score": 70,
+          "candidateLimit": 9
         },
         {
           "id": "nasa-science",
-          "score": 64,
-          "candidateLimit": 8
+          "score": 70,
+          "candidateLimit": 9
         },
         {
           "id": "riken-ja",
-          "score": 64,
-          "candidateLimit": 8
+          "score": 70,
+          "candidateLimit": 9
         },
         {
           "id": "fed-economy",
@@ -4575,12 +4297,12 @@
     }
   },
   "archive": {
-    "saved": 101,
-    "selected": 101,
+    "saved": 102,
+    "selected": 102,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-22T06:07:16.936Z",
+    "readAt": "2026-12-23T06:51:24.990Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-23T06:51:24.990Z"
+    "lastSeenAt": "2026-12-23T09:03:38.250Z"
   },
   "notes": [
+    {
+      "id": "708aff6a-cd80-4a60-a0ce-49284619454b",
+      "jobId": "708aff6a-cd80-4a60-a0ce-49284619454b",
+      "title": "「Mapping our dynamic minds」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-23T09:03:38.250Z",
+      "genre": "philosophy",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "心の地図は、描いた人の心も書き換えるのか"
+    },
     {
       "id": "d16d83e9-e9b0-495f-a351-3607a04acbe3",
       "jobId": "d16d83e9-e9b0-495f-a351-3607a04acbe3",
@@ -1454,6 +1466,22 @@
   ],
   "news": [
     {
+      "id": "1ab073bb-6c4f-4858-b62e-3440b442189a",
+      "title": "Mapping our dynamic minds",
+      "source": "Aeon",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "fetchedAt": "2026-12-23T09:00:30.438Z",
+      "summary": "More than half a millennium ago, Leonardo da Vinci coined the word turbolenza while observing the patterns of water in",
+      "content": "More than half a millennium ago, Leonardo da Vinci coined the word turbolenza while observing the patterns of water in",
+      "truncated": true,
+      "genre": "philosophy",
+      "summaryJa": [
+        "記事は、Guillermo del Toroが25年以上、Shelleyの小説の映画化を夢の企画として追い求めたと述べている。"
+      ],
+      "titleJa": "私たちのダイナミックな心のマッピング"
+    },
+    {
       "id": "c20a26dc-ebaa-472c-9adc-1c0620005a77",
       "title": "[プレスリリース・記者会見等] JAXAと株式会社デジオン、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始",
       "source": "JAXA プレスリリース",
@@ -2495,6 +2523,15 @@
   ],
   "jobs": [
     {
+      "id": "0c81664a-d6ba-4e17-8185-5dbebd9e2c6c",
+      "topic": "「Mapping our dynamic minds」について、自分の見方を変えるのはどんな情報か。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-23T09:00:31.827Z"
+    },
+    {
       "id": "726cedef-bc49-42ac-ba0b-eac735f7e927",
       "topic": "「[プレスリリース・記者会見等] JAXAと株式会社デジオン、「SAR衛星データ×生成AIによる認知支援サービス事業」に関する共創活動を開始」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -3455,8 +3492,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-23T06:00:00.000Z",
-    "lastRunAt": null,
+    "nextRunAt": "2026-12-23T11:00:00.000Z",
+    "lastRunAt": "2026-12-23T09:00:03.460Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -3497,26 +3534,122 @@
       {
         "day": "2026-12-23@15:00",
         "dueAt": "2026-12-23T06:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-23T09:00:03.460Z",
         "articles": []
       },
       {
         "day": "2026-12-23@18:00",
         "dueAt": "2026-12-23T09:00:00.000Z",
-        "state": "pending",
-        "sourceFailures": 0,
-        "success": 0,
+        "state": "partial_success",
+        "sourceFailures": 2,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-23T09:00:03.460Z",
+        "finishedAt": "2026-12-23T09:03:39.513Z",
+        "articles": [
+          {
+            "jobId": "0c81664a-d6ba-4e17-8185-5dbebd9e2c6c",
+            "genre": "philosophy",
+            "title": "Mapping our dynamic minds",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-23T09:00:31.827Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 181786,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 3127,
+                "summaryMs": 0,
+                "generationMs": 181078,
+                "validationMs": 53
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "4741fee5726474eaa398dc5ae880b1149cff905741e7946bde132151dd90b7c0",
+                  "inputCharacters": 16751,
+                  "outputCharacters": 4672,
+                  "elapsedMs": 96892,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 62764,
+                  "outputTokens": 12635,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "49dab695102ac17e640155a57c0ef845b372ea1bef17d3af97b231c783f884fd",
+                  "inputCharacters": 1166,
+                  "outputCharacters": 705,
+                  "elapsedMs": 72013,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 323,
+                  "outputTokens": 303,
+                  "totalMs": 72005.348,
+                  "loadMs": 39306.2505,
+                  "evaluationMs": 29996.03,
+                  "validationIssues": [
+                    "SUMMARY_UNSUPPORTED_FACT:D1",
+                    "SUMMARY_MODALITY_LOST:E7",
+                    "SUMMARY_NO_ACCEPTED_FACT:D1"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "805bb3e1a8c6cb3e81c17a9fe4c018995a00b2b1e224088afe7244d082cc5906",
+                  "inputCharacters": 6829,
+                  "outputCharacters": 521,
+                  "elapsedMs": 10896,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 5018,
+                  "outputTokens": 1161,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-23@20:00",
@@ -4274,35 +4407,35 @@
     "lastSelection": {
       "sources": [
         {
-          "id": "jaxa-ja",
-          "score": 70,
+          "id": "quanta-science",
+          "score": 76,
           "candidateLimit": 9
         },
         {
-          "id": "nasa-science",
-          "score": 70,
-          "candidateLimit": 9
+          "id": "4gamer",
+          "score": 50,
+          "candidateLimit": 7
         },
         {
-          "id": "riken-ja",
-          "score": 70,
-          "candidateLimit": 9
+          "id": "aeon",
+          "score": 50,
+          "candidateLimit": 7
         },
         {
-          "id": "fed-economy",
-          "score": 37,
-          "candidateLimit": 5
+          "id": "archdaily",
+          "score": 50,
+          "candidateLimit": 7
         }
       ]
     }
   },
   "archive": {
-    "saved": 102,
-    "selected": 102,
+    "saved": 103,
+    "selected": 103,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-23T06:51:24.990Z",
+    "readAt": "2026-12-23T09:03:38.250Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

@@ -1,7 +1,7 @@
 :HL["/kb-site/_next/static/css/c0e532a3e54be380.css","style"]
-:HL["/kb-site/_next/static/css/ceff3168445fd6fb.css","style"]
+:HL["/kb-site/_next/static/css/66123cf6d1a58879.css","style"]
 :HL["/kb-site/fonts/geist/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/kb-site/fonts/geist/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"observer-room","h":96,"c":"$Q2"}]]
-0:{"b":"jDRV6scZ7yjpIlmJns6sX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"cTRvB2tw2lpUOX1FcsQ3q","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

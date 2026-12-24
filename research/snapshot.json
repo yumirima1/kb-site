@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-23T09:03:38.250Z"
+    "lastSeenAt": "2026-12-24T12:53:26.463Z"
   },
   "notes": [
+    {
+      "id": "0478afa0-8b0e-4f7e-b7c8-7ab6151fd86a",
+      "jobId": "0478afa0-8b0e-4f7e-b7c8-7ab6151fd86a",
+      "title": "「How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-24T12:53:26.463Z",
+      "genre": "arts",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "天井が落ちた日、芸術祭の予算は建物に向かった"
+    },
     {
       "id": "708aff6a-cd80-4a60-a0ce-49284619454b",
       "jobId": "708aff6a-cd80-4a60-a0ce-49284619454b",
@@ -1466,6 +1478,23 @@
   ],
   "news": [
     {
+      "id": "a9e19fe9-ac3d-4fb3-9317-8087f7b8ee4f",
+      "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+      "source": "ARTnews",
+      "url": "https://www.artnews.com/art-news/news/counterpublic-international-institute-of-st-louis-renovation-1234811464/",
+      "publishedAt": "2026-12-24T10:30:00.000Z",
+      "fetchedAt": "2026-12-24T12:48:58.264Z",
+      "summary": "In January 2025, the newly inaugurated Trump administration—having campaigned on a promise to overhaul and in short curtail immigration to",
+      "content": "In January 2025, the newly inaugurated Trump administration—having campaigned on a promise to overhaul and in short curtail immigration to",
+      "truncated": true,
+      "genre": "arts",
+      "summaryJa": [
+        "トランプ政権は2025年1月、難民受け入れの主要活動を停止する大統領令を出し、移民や難民を支援する団体への連邦資金に支障が出た。",
+        "この団体は、連邦資金が出る保証がないまま、昨年、地元の職員の60パーセントを一時帰休にせざるを得なかった。"
+      ],
+      "titleJa": "トランプ政権下で連邦資金を失った難民・移民支援の非営利団体が、3年ごとにどのように変革したか"
+    },
+    {
       "id": "1ab073bb-6c4f-4858-b62e-3440b442189a",
       "title": "Mapping our dynamic minds",
       "source": "Aeon",
@@ -2523,6 +2552,15 @@
   ],
   "jobs": [
     {
+      "id": "e353b173-5f18-449c-9b1d-56c74880825d",
+      "topic": "「How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-24T12:48:58.688Z"
+    },
+    {
       "id": "0c81664a-d6ba-4e17-8185-5dbebd9e2c6c",
       "topic": "「Mapping our dynamic minds」について、自分の見方を変えるのはどんな情報か。",
       "status": "needs_review",
@@ -3492,8 +3530,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-23T21:00:00.000Z",
-    "lastRunAt": "2026-12-23T09:00:03.460Z",
+    "nextRunAt": "2026-12-24T13:00:00.000Z",
+    "lastRunAt": "2026-12-24T12:48:29.273Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -3678,74 +3716,168 @@
       {
         "day": "2026-12-24@06:00",
         "dueAt": "2026-12-23T21:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-24T12:48:29.273Z",
         "articles": []
       },
       {
         "day": "2026-12-24@09:00",
         "dueAt": "2026-12-24T00:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-24T12:48:29.273Z",
         "articles": []
       },
       {
         "day": "2026-12-24@12:00",
         "dueAt": "2026-12-24T03:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-24T12:48:29.273Z",
         "articles": []
       },
       {
         "day": "2026-12-24@15:00",
         "dueAt": "2026-12-24T06:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-24T12:48:29.273Z",
         "articles": []
       },
       {
         "day": "2026-12-24@18:00",
         "dueAt": "2026-12-24T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-24T12:48:29.273Z",
         "articles": []
       },
       {
         "day": "2026-12-24@20:00",
         "dueAt": "2026-12-24T11:00:00.000Z",
-        "state": "pending",
-        "sourceFailures": 0,
-        "success": 0,
+        "state": "partial_success",
+        "sourceFailures": 2,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-24T12:48:29.273Z",
+        "finishedAt": "2026-12-24T12:53:27.192Z",
+        "articles": [
+          {
+            "jobId": "e353b173-5f18-449c-9b1d-56c74880825d",
+            "genre": "arts",
+            "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-24T12:48:58.688Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 267362,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 39,
+                "summaryMs": 0,
+                "generationMs": 266138,
+                "validationMs": 34
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "6f41d4133cd2cc38b4f5770cd358c9dc87b933911a7834ea862c411e2d96483b",
+                  "inputCharacters": 18658,
+                  "outputCharacters": 5536,
+                  "elapsedMs": 185909,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 106425,
+                  "outputTokens": 26159,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "bb505e1b78ede6c05455d37f7612ca59d40e2f11af6eb52f5d6aecc73cbe3c25",
+                  "inputCharacters": 1460,
+                  "outputCharacters": 615,
+                  "elapsedMs": 71841,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 359,
+                  "outputTokens": 348,
+                  "totalMs": 71824.6175,
+                  "loadMs": 34339.292,
+                  "evaluationMs": 34630.147,
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E2"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "981117076e6b6c6787559aecd3a571e41c2822dfd0b8bd707c8f1e6b7d06fe89",
+                  "inputCharacters": 8736,
+                  "outputCharacters": 203,
+                  "elapsedMs": 6420,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 4853,
+                  "outputTokens": 465,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-24@22:00",
@@ -4350,8 +4482,8 @@
     ]
   },
   "research": {
-    "openInquiries": 31,
-    "exhaustedInquiries": 76,
+    "openInquiries": 28,
+    "exhaustedInquiries": 79,
     "interestScores": [
       {
         "genre": "science",
@@ -4403,11 +4535,7 @@
       },
       {
         "genre": "economy",
-        "score": 37
-      },
-      {
-        "genre": "ai",
-        "score": 24.5
+        "score": 32
       },
       {
         "genre": "world",
@@ -4416,6 +4544,10 @@
       {
         "genre": "environment",
         "score": 21
+      },
+      {
+        "genre": "ai",
+        "score": 19.5
       },
       {
         "genre": "culture",
@@ -4453,27 +4585,12 @@
         "observations": 1
       },
       {
-        "label": "perseverance",
-        "score": 36,
-        "observations": 1
-      },
-      {
         "label": "pinhole",
         "score": 36,
         "observations": 1
       },
       {
-        "label": "scientists",
-        "score": 36,
-        "observations": 1
-      },
-      {
         "label": "solargraph",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "thirty",
         "score": 36,
         "observations": 1
       },
@@ -4485,6 +4602,21 @@
       {
         "label": "地球",
         "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "株式会社",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "観測",
+        "score": 36,
+        "observations": 1
+      },
+      {
+        "label": "perseverance",
+        "score": 31,
         "observations": 1
       }
     ],
@@ -4501,12 +4633,12 @@
           "candidateLimit": 7
         },
         {
-          "id": "aeon",
+          "id": "archdaily",
           "score": 50,
           "candidateLimit": 7
         },
         {
-          "id": "archdaily",
+          "id": "artnews",
           "score": 50,
           "candidateLimit": 7
         }
@@ -4514,12 +4646,12 @@
     }
   },
   "archive": {
-    "saved": 103,
-    "selected": 103,
+    "saved": 104,
+    "selected": 104,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-23T09:03:38.250Z",
+    "readAt": "2026-12-24T12:53:26.463Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

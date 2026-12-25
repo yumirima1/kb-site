@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-24T12:53:26.463Z"
+    "lastSeenAt": "2026-12-25T12:35:08.382Z"
   },
   "notes": [
+    {
+      "id": "735a10b5-249c-4200-a6ab-f37a2285257b",
+      "jobId": "735a10b5-249c-4200-a6ab-f37a2285257b",
+      "title": "「ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-25T12:35:08.382Z",
+      "genre": "games",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "試遊で「納得できた負け」は何の証拠か"
+    },
     {
       "id": "0478afa0-8b0e-4f7e-b7c8-7ab6151fd86a",
       "jobId": "0478afa0-8b0e-4f7e-b7c8-7ab6151fd86a",
@@ -1478,6 +1490,21 @@
   ],
   "news": [
     {
+      "id": "c49ccead-8f95-4a51-89b8-f128213cea88",
+      "title": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
+      "source": "4Gamer.net",
+      "url": "https://www.4gamer.net/games/041/G104119/20261222011/",
+      "publishedAt": "2026-12-25T10:39:55.000Z",
+      "fetchedAt": "2026-12-25T12:33:17.020Z",
+      "summary": "集英社ゲームズは今年もブースを構え，2027年に発売予定の「封神演義 逆命承天」（Switch2 / PS5 / PC）の世界最速試遊のほか，東京ゲームショウ2026にも出展されていた対戦型サバイバルゲーム「呪術廻戦 RUMBLE: SURVIVATON」（Switch2 / PS5 / XBOX Series X|S / PC）の試遊，そして「ゴールデンカ",
+      "content": "集英社ゲームズは今年もブースを構え，2027年に発売予定の「封神演義 逆命承天」（Switch2 / PS5 / PC）の世界最速試遊のほか，東京ゲームショウ2026にも出展されていた対戦型サバイバルゲーム「呪術廻戦 RUMBLE: SURVIVATON」（Switch2 / PS5 / XBOX Series X|S / PC）の試遊，そして「ゴールデンカ",
+      "truncated": true,
+      "genre": "games",
+      "summaryJa": [
+        "記事は、本作が見下ろし型のローグライトアクションで、敵を倒して得る報酬で宝貝を強化していくと紹介している。"
+      ]
+    },
+    {
       "id": "a9e19fe9-ac3d-4fb3-9317-8087f7b8ee4f",
       "title": "How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump",
       "source": "ARTnews",
@@ -2552,6 +2579,15 @@
   ],
   "jobs": [
     {
+      "id": "9cc032fc-688f-4352-b094-22c42b318190",
+      "topic": "「ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-25T12:33:17.360Z"
+    },
+    {
       "id": "e353b173-5f18-449c-9b1d-56c74880825d",
       "topic": "「How a Triennial Transformed a Nonprofit for Refugees and Immigrants That Lost Its Federal Funding Under Trump」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -3530,8 +3566,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-24T21:00:00.000Z",
-    "lastRunAt": "2026-12-24T12:48:29.273Z",
+    "nextRunAt": "2026-12-25T13:00:00.000Z",
+    "lastRunAt": "2026-12-25T12:32:56.317Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -3894,74 +3930,122 @@
       {
         "day": "2026-12-25@06:00",
         "dueAt": "2026-12-24T21:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-25T12:30:48.250Z",
         "articles": []
       },
       {
         "day": "2026-12-25@09:00",
         "dueAt": "2026-12-25T00:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-25T12:30:48.250Z",
         "articles": []
       },
       {
         "day": "2026-12-25@12:00",
         "dueAt": "2026-12-25T03:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-25T12:30:48.250Z",
         "articles": []
       },
       {
         "day": "2026-12-25@15:00",
         "dueAt": "2026-12-25T06:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-25T12:30:48.250Z",
         "articles": []
       },
       {
         "day": "2026-12-25@18:00",
         "dueAt": "2026-12-25T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-25T12:30:48.250Z",
         "articles": []
       },
       {
         "day": "2026-12-25@20:00",
         "dueAt": "2026-12-25T11:00:00.000Z",
-        "state": "pending",
-        "sourceFailures": 0,
-        "success": 0,
+        "state": "partial_success",
+        "sourceFailures": 2,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-25T12:32:56.317Z",
+        "finishedAt": "2026-12-25T12:35:08.604Z",
+        "articles": [
+          {
+            "jobId": "9cc032fc-688f-4352-b094-22c42b318190",
+            "genre": "games",
+            "title": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-25T12:33:17.360Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 110385,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 111,
+                "summaryMs": 0,
+                "generationMs": 109331,
+                "validationMs": 8
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "78bd660b788a4454801226dc137ca95387b6d759fbb64c4665a17a7ccf329a31",
+                  "inputCharacters": 19604,
+                  "outputCharacters": 5433,
+                  "elapsedMs": 109258,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 96405,
+                  "outputTokens": 15888,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-25@22:00",
@@ -4567,11 +4651,15 @@
   },
   "research": {
     "openInquiries": 28,
-    "exhaustedInquiries": 79,
+    "exhaustedInquiries": 82,
     "interestScores": [
       {
         "genre": "science",
         "score": 76
+      },
+      {
+        "genre": "games",
+        "score": 56
       },
       {
         "genre": "arts",
@@ -4579,10 +4667,6 @@
       },
       {
         "genre": "city",
-        "score": 50
-      },
-      {
-        "genre": "games",
         "score": 50
       },
       {
@@ -4644,22 +4728,7 @@
     ],
     "themes": [
       {
-        "label": "coalsack",
-        "score": 36,
-        "observations": 1
-      },
-      {
         "label": "jaxa",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "nebula",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "northern",
         "score": 36,
         "observations": 1
       },
@@ -4699,6 +4768,21 @@
         "observations": 1
       },
       {
+        "label": "coalsack",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "nebula",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "northern",
+        "score": 31,
+        "observations": 1
+      },
+      {
         "label": "perseverance",
         "score": 31,
         "observations": 1
@@ -4722,7 +4806,7 @@
           "candidateLimit": 7
         },
         {
-          "id": "artnews",
+          "id": "atlasobscura",
           "score": 50,
           "candidateLimit": 7
         }
@@ -4730,12 +4814,12 @@
     }
   },
   "archive": {
-    "saved": 104,
-    "selected": 104,
+    "saved": 105,
+    "selected": 105,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-24T12:53:26.463Z",
+    "readAt": "2026-12-25T12:35:08.382Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

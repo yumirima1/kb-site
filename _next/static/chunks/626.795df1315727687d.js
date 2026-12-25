@@ -1,4 +1,4 @@
-"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[7],{6388:(e,t,a)=>{a.r(t),a.d(t,{DioramaRoom:()=>ey});var r=a(4568),i=a(7620),n=a(6339),s=a(9994),o=a(3610),l=a(7942),c=a(299),h=a(7968),u=a(1417),p=a(4849),d=a(1572),m=a(289);let f=`
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[626],{4007:(e,t,a)=>{a.r(t),a.d(t,{DioramaRoom:()=>ey});var r=a(4568),i=a(7620),n=a(6339),s=a(9994),o=a(3610),l=a(7942),c=a(299),h=a(7968),u=a(1417),p=a(4849),d=a(1572),m=a(289);let f=`
   out vec2 vUv;
   void main() { vUv = vec2(uv.x, 1.0 - uv.y); gl_Position = vec4(position.xy, 0.0, 1.0); }`,w=`
   uniform vec4 box, rail; uniform float window, curtain; uniform vec3 eye, corner, across, down;

@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-25T12:35:08.382Z"
+    "lastSeenAt": "2026-12-26T03:12:36.921Z"
   },
   "notes": [
+    {
+      "id": "57c5105f-33ae-4548-95fa-a20794903ea0",
+      "jobId": "57c5105f-33ae-4548-95fa-a20794903ea0",
+      "title": "「年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-26T03:12:36.921Z",
+      "genre": "games",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "無料350作品の年末は本当に得か"
+    },
     {
       "id": "735a10b5-249c-4200-a6ab-f37a2285257b",
       "jobId": "735a10b5-249c-4200-a6ab-f37a2285257b",
@@ -1490,6 +1502,22 @@
   ],
   "news": [
     {
+      "id": "6b7e5380-e470-4beb-ac02-dcbc0df8f5ac",
+      "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
+      "source": "アニメ！アニメ！",
+      "url": "https://animeanime.jp/article/2026/12/26/105981.html",
+      "publishedAt": "2026-12-26T01:30:03.000Z",
+      "fetchedAt": "2026-12-26T03:11:10.727Z",
+      "summary": "ABEMAにて、人気アニメ350作品以上を無料で届ける特別企画「年末年始 アニメ無料大放出祭」が開催。『薬屋のひとりごと』などの話題作から懐かしの名作まで無料一挙放送するほか、大晦日からは『金田一少年の事件簿』全148話の年越し無料一挙放送も実施する。",
+      "content": "ABEMAにて、人気アニメ350作品以上を無料で届ける特別企画「年末年始 アニメ無料大放出祭」が開催。『薬屋のひとりごと』などの話題作から懐かしの名作まで無料一挙放送するほか、大晦日からは『金田一少年の事件簿』全148話の年越し無料一挙放送も実施する。",
+      "truncated": true,
+      "genre": "games",
+      "summaryJa": [
+        "ABEMAが、人気アニメ350作品以上を無料で届ける企画「年末年始 アニメ無料大放出祭」を開催し、大晦日から『金田一少年の事件簿』全148話も一挙放送する。",
+        "ABEMAが、『薬屋のひとりごと』『呪術廻戦』などの長編シリーズを、第1期から最新シリーズ、劇場版、OVA、スピンオフまで順次無料一挙放送する。"
+      ]
+    },
+    {
       "id": "c49ccead-8f95-4a51-89b8-f128213cea88",
       "title": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
       "source": "4Gamer.net",
@@ -2579,6 +2607,15 @@
   ],
   "jobs": [
     {
+      "id": "c74807a3-588c-4866-b2fd-095fb34a5caf",
+      "topic": "「年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-26T03:11:11.131Z"
+    },
+    {
       "id": "9cc032fc-688f-4352-b094-22c42b318190",
       "topic": "「ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた」について、自分の見方を変えるのはどんな情報か。",
       "status": "succeeded",
@@ -3566,8 +3603,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-25T21:00:00.000Z",
-    "lastRunAt": "2026-12-25T12:32:56.317Z",
+    "nextRunAt": "2026-12-26T06:00:00.000Z",
+    "lastRunAt": "2026-12-26T03:10:50.616Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4062,38 +4099,110 @@
       {
         "day": "2026-12-26@06:00",
         "dueAt": "2026-12-25T21:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-26T03:10:50.616Z",
         "articles": []
       },
       {
         "day": "2026-12-26@09:00",
         "dueAt": "2026-12-26T00:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-26T03:10:50.616Z",
         "articles": []
       },
       {
         "day": "2026-12-26@12:00",
         "dueAt": "2026-12-26T03:00:00.000Z",
-        "state": "pending",
-        "sourceFailures": 0,
-        "success": 0,
+        "state": "partial_success",
+        "sourceFailures": 2,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-26T03:10:50.616Z",
+        "finishedAt": "2026-12-26T03:12:37.113Z",
+        "articles": [
+          {
+            "jobId": "c74807a3-588c-4866-b2fd-095fb34a5caf",
+            "genre": "games",
+            "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-26T03:11:11.131Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 84682,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 442,
+                "summaryMs": 0,
+                "generationMs": 83947,
+                "validationMs": 32
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "2b68d6f5682f4df309e1a5b823f8314ba91a311251c959b4910a5928cf509566",
+                  "inputCharacters": 18142,
+                  "outputCharacters": 5137,
+                  "elapsedMs": 76485,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 47501,
+                  "outputTokens": 9728,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "COMPARISON_UNGROUNDED",
+                    "COMPARISON_MISSING"
+                  ]
+                },
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "ef1bb612b1261c5823dc8d887ead604ba2fb60100741af64bcb30afa12074f3a",
+                  "inputCharacters": 1713,
+                  "outputCharacters": 291,
+                  "elapsedMs": 6927,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1600
+                  },
+                  "thinking": false,
+                  "promptTokens": 2969,
+                  "outputTokens": 668,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-26@15:00",
@@ -4646,11 +4755,95 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2027-01-02@06:00",
+        "dueAt": "2027-01-01T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@09:00",
+        "dueAt": "2027-01-02T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@12:00",
+        "dueAt": "2027-01-02T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@15:00",
+        "dueAt": "2027-01-02T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@18:00",
+        "dueAt": "2027-01-02T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@20:00",
+        "dueAt": "2027-01-02T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-02@22:00",
+        "dueAt": "2027-01-02T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 28,
+    "openInquiries": 31,
     "exhaustedInquiries": 82,
     "interestScores": [
       {
@@ -4659,7 +4852,7 @@
       },
       {
         "genre": "games",
-        "score": 56
+        "score": 62
       },
       {
         "genre": "arts",
@@ -4796,8 +4989,8 @@
           "candidateLimit": 9
         },
         {
-          "id": "4gamer",
-          "score": 50,
+          "id": "animeanime",
+          "score": 56,
           "candidateLimit": 7
         },
         {
@@ -4814,12 +5007,12 @@
     }
   },
   "archive": {
-    "saved": 105,
-    "selected": 105,
+    "saved": 106,
+    "selected": 106,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-25T12:35:08.382Z",
+    "readAt": "2026-12-26T03:12:36.921Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

@@ -266,7 +266,7 @@
       "intervalMinutes": 1440
     },
     {
-      "id": "archdaily",
+      "id": "archdaily-global",
       "name": "ArchDaily",
       "enabled": true,
       "genre": "city",

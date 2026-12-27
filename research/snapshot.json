@@ -3603,8 +3603,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-27T03:00:00.000Z",
-    "lastRunAt": "2026-12-27T00:02:20.504Z",
+    "nextRunAt": "2026-12-27T06:00:00.000Z",
+    "lastRunAt": "2026-12-27T03:00:54.448Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4279,12 +4279,12 @@
       {
         "day": "2026-12-27@12:00",
         "dueAt": "2026-12-27T03:00:00.000Z",
-        "state": "pending",
+        "state": "failed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
+        "startedAt": "2026-12-27T03:00:54.448Z",
         "finishedAt": null,
         "articles": []
       },
@@ -5083,9 +5083,9 @@
           "candidateLimit": 7
         },
         {
-          "id": "atlasobscura",
-          "score": 50,
-          "candidateLimit": 7
+          "id": "boj-whatsnew",
+          "score": 32,
+          "candidateLimit": 5
         }
       ]
     }

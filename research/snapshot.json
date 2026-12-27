@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-26T03:12:36.921Z"
+    "lastSeenAt": "2026-12-27T09:03:33.887Z"
   },
   "notes": [
+    {
+      "id": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "jobId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "title": "「Floating Forms House / MUAZ RAHMAN ARCHITECTS」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-27T09:03:33.887Z",
+      "genre": "city",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "浮いて見える家は、涼しいのか"
+    },
     {
       "id": "57c5105f-33ae-4548-95fa-a20794903ea0",
       "jobId": "57c5105f-33ae-4548-95fa-a20794903ea0",
@@ -1502,6 +1514,21 @@
   ],
   "news": [
     {
+      "id": "348b8ddf-3ee3-490c-aab5-3bfcc936b869",
+      "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+      "source": "ArchDaily",
+      "url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+      "publishedAt": "2026-12-26T17:00:00.000Z",
+      "fetchedAt": "2026-12-27T09:01:21.037Z",
+      "summary": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character.",
+      "content": "Appearing to hover above the landscape, floating forms and overlapping planes give this residence its distinctive architectural character.",
+      "truncated": true,
+      "genre": "city",
+      "summaryJa": [
+        "設計者側の説明は、風景の上に浮かんで見える浮遊する形と重なり合う面が、この住宅に独特の建築的性格を与えていると述べている。"
+      ]
+    },
+    {
       "id": "6b7e5380-e470-4beb-ac02-dcbc0df8f5ac",
       "title": "年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】",
       "source": "アニメ！アニメ！",
@@ -2607,6 +2634,15 @@
   ],
   "jobs": [
     {
+      "id": "20266faa-be02-442f-b2c2-e9eb48b1c311",
+      "topic": "「Floating Forms House / MUAZ RAHMAN ARCHITECTS」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-27T09:01:21.402Z"
+    },
+    {
       "id": "c74807a3-588c-4866-b2fd-095fb34a5caf",
       "topic": "「年末年始はアニメ350作品以上を無料で見ちゃおう！「薬屋のひとりごと」「呪術廻戦」「リゼロ」…年越しは「金田一」全話も☆【ABEMA】」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -3603,8 +3639,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-27T09:00:00.000Z",
-    "lastRunAt": "2026-12-27T06:00:03.206Z",
+    "nextRunAt": "2026-12-27T11:00:00.000Z",
+    "lastRunAt": "2026-12-27T09:01:01.955Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4303,14 +4339,85 @@
       {
         "day": "2026-12-27@18:00",
         "dueAt": "2026-12-27T09:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-27T09:01:01.955Z",
+        "finishedAt": "2026-12-27T09:03:34.619Z",
+        "articles": [
+          {
+            "jobId": "20266faa-be02-442f-b2c2-e9eb48b1c311",
+            "genre": "city",
+            "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-27T09:01:21.402Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 131944,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 102,
+                "summaryMs": 0,
+                "generationMs": 130648,
+                "validationMs": 12
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "aa4edf542c5f6582ab12bfb4d64a903288eeab45755dde8d5fce9d1a1162cebb",
+                  "inputCharacters": 12983,
+                  "outputCharacters": 4661,
+                  "elapsedMs": 59948,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 15468,
+                  "outputTokens": 7286,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "590a71835d74fb9550e0058bf9ec40f9a3ad6e763e4d3a6d9e783c8059e0d055",
+                  "inputCharacters": 549,
+                  "outputCharacters": 353,
+                  "elapsedMs": 69497,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 215,
+                  "outputTokens": 156,
+                  "totalMs": 69480.8815,
+                  "loadMs": 41780.3664,
+                  "evaluationMs": 24100.822
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-27@20:00",
@@ -5078,7 +5185,7 @@
           "candidateLimit": 8
         },
         {
-          "id": "archdaily",
+          "id": "archdaily-global",
           "score": 50,
           "candidateLimit": 7
         },
@@ -5091,12 +5198,12 @@
     }
   },
   "archive": {
-    "saved": 106,
-    "selected": 106,
+    "saved": 107,
+    "selected": 107,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-26T03:12:36.921Z",
+    "readAt": "2026-12-27T09:03:33.887Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

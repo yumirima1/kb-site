@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-26T03:12:36.921Z",
+  "updatedAt": "2026-12-27T09:03:33.887Z",
   "hypotheses": [
+    {
+      "id": "5492a789-e3e0-4d47-be60-076bda527fdb:1",
+      "text": "この家の吊られた壁は、見た目の演出より西日対策を主目的に形が決まった可能性がある。",
+      "check": "設計者の講演や詳細な図面で、壁の出幅が日影の検討から決まったと書かれていれば当たり。",
+      "status": "open",
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "checks": []
+    },
+    {
+      "id": "5492a789-e3e0-4d47-be60-076bda527fdb:2",
+      "text": "張り出した壁の効果は、午後の室内の暑さの体感に表れる。",
+      "check": "住まい手の声や室内温度の記録で、午後の暑さが同規模の住宅より小さいと示されれば当たり。",
+      "status": "open",
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "checks": []
+    },
+    {
+      "id": "5492a789-e3e0-4d47-be60-076bda527fdb:3",
+      "text": "対抗する見方: 説明文は完成した形への意味づけであり、日よけの効果は図面と実測を見るまで判断できないという見方。形が先で理屈が後という順序も十分ありうる。",
+      "check": "壁の断面図、西側の窓の位置、午後の室内温度の記録、住まい手の声。",
+      "status": "open",
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "checks": []
+    },
     {
       "id": "57c5105f-33ae-4548-95fa-a20794903ea0:1",
       "text": "ABEMAの無料企画は、放送枠の時間帯が限られるため視聴者の見たい作品との一致率が人気作ほど高い。",
@@ -396,6 +420,36 @@
     }
   ],
   "relations": [
+    {
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "subject": "浮遊する形と重なる面",
+      "relation": "与える",
+      "object": "住宅の建築的性格"
+    },
+    {
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "subject": "浮遊する張り出し部",
+      "relation": "覆う",
+      "object": "日陰のベランダ"
+    },
+    {
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "subject": "吊られた壁",
+      "relation": "遮る",
+      "object": "室内への西日"
+    },
+    {
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "subject": "Floating Forms House",
+      "relation": "位置する",
+      "object": "Kochiの半エーカーの敷地"
+    },
+    {
+      "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+      "subject": "MUAZ RAHMAN ARCHITECTS",
+      "relation": "設計した",
+      "object": "Floating Forms House"
+    },
     {
       "noteId": "57c5105f-33ae-4548-95fa-a20794903ea0",
       "subject": "Apple TV",
@@ -831,6 +885,94 @@
   ],
   "topics": [
     {
+      "id": "90be21e7-4deb-4ffc-aaef-fe6db2c2af51",
+      "question": "一地点の現地観測で見つけた岩石から、月全体の組成と巨大衝突の型をどこまで推定できるのか。",
+      "status": "suspended",
+      "conclusion": "マントル由来と見られる岩石を現地で観測した点は強い。月は主にテイア由来という推定は、仮定つきで現時点では弱い。",
+      "confidence": 40,
+      "updatedAt": "2026-12-27T09:03:33.074Z",
+      "evidence": [
+        {
+          "noteId": "ca609f78-4e18-409c-814d-ff95c4996240",
+          "stance": "neutral",
+          "note": "発表はマントル由来の岩石の観測を世界初と述べる一方、組成差の推定は「いくつかの仮定を置いた上で」と書いている。観測の強さと推定の仮定が、同じ資料に並んでいる。",
+          "at": "2026-12-21T13:29:31.798Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "ca609f78-4e18-409c-814d-ff95c4996240",
+          "conclusion": "マントル由来と見られる岩石を現地で観測した点は強い。月は主にテイア由来という推定は、仮定つきで現時点では弱い。",
+          "confidence": 40,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-21T13:29:31.798Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "月 マントル 岩石 別地点 観測",
+          "why": "別の地点で同種の岩石が見つかり、代表性が確かめられるかを見るため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "月岩石 分化モデル 矛盾点",
+          "why": "自己批判: 結論に都合の悪い資料を探す",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "SLIM 観測データ 既存モデルとの乖離",
+          "why": "自己批判: 結論に都合の悪い資料を探す",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
+      "id": "24fb39ec-0eae-48ae-a208-9a97653e7cc2",
+      "question": "建築の「浮いて見える形」は、どの程度まで機能上の必要から生まれ、どの程度が見た目の演出なのか。",
+      "status": "verifying",
+      "conclusion": "今日の資料だけでは、設計者が壁に二つの役割を持たせたと主張している、までが言える。実際の効果と形の決まった順序は未確定である。",
+      "confidence": 30,
+      "updatedAt": "2026-12-27T09:03:33.074Z",
+      "evidence": [
+        {
+          "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+          "stance": "neutral",
+          "note": "説明文は、吊られた壁が構成の主役であり西日も遮ると述べる。ただ、形と日よけのどちらが先かは書かれていない。",
+          "at": "2026-12-27T09:03:33.074Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "5492a789-e3e0-4d47-be60-076bda527fdb",
+          "conclusion": "今日の資料だけでは、設計者が壁に二つの役割を持たせたと主張している、までが言える。実際の効果と形の決まった順序は未確定である。",
+          "confidence": 30,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-27T09:03:33.074Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "Floating Forms House 断面図",
+          "why": "壁の出幅と窓の位置の関係から、日よけとして働く条件を確かめるため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "Kochi 住宅 西日 室内温度",
+          "why": "体感や測定の資料があれば、日よけの効果を裏づけられるため。",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
       "id": "1b3360d8-5857-430a-9c43-a4299544b44f",
       "question": "日本国内での認証実施は、材料サプライヤーの認証取得の時間と費用を実際に減らすのか。",
       "status": "suspended",
@@ -1228,61 +1370,14 @@
           "noteId": null
         }
       ]
-    },
-    {
-      "id": "90be21e7-4deb-4ffc-aaef-fe6db2c2af51",
-      "question": "一地点の現地観測で見つけた岩石から、月全体の組成と巨大衝突の型をどこまで推定できるのか。",
-      "status": "verifying",
-      "conclusion": "マントル由来と見られる岩石を現地で観測した点は強い。月は主にテイア由来という推定は、仮定つきで現時点では弱い。",
-      "confidence": 40,
-      "updatedAt": "2026-12-21T13:29:31.798Z",
-      "evidence": [
-        {
-          "noteId": "ca609f78-4e18-409c-814d-ff95c4996240",
-          "stance": "neutral",
-          "note": "発表はマントル由来の岩石の観測を世界初と述べる一方、組成差の推定は「いくつかの仮定を置いた上で」と書いている。観測の強さと推定の仮定が、同じ資料に並んでいる。",
-          "at": "2026-12-21T13:29:31.798Z",
-          "surprise": 50
-        }
-      ],
-      "revisions": [
-        {
-          "noteId": "ca609f78-4e18-409c-814d-ff95c4996240",
-          "conclusion": "マントル由来と見られる岩石を現地で観測した点は強い。月は主にテイア由来という推定は、仮定つきで現時点では弱い。",
-          "confidence": 40,
-          "previous": null,
-          "reason": "",
-          "at": "2026-12-21T13:29:31.798Z"
-        }
-      ],
-      "needs": [
-        {
-          "query": "月 マントル 岩石 別地点 観測",
-          "why": "別の地点で同種の岩石が見つかり、代表性が確かめられるかを見るため。",
-          "status": "open",
-          "noteId": null
-        },
-        {
-          "query": "月岩石 分化モデル 矛盾点",
-          "why": "自己批判: 結論に都合の悪い資料を探す",
-          "status": "open",
-          "noteId": null
-        },
-        {
-          "query": "SLIM 観測データ 既存モデルとの乖離",
-          "why": "自己批判: 結論に都合の悪い資料を探す",
-          "status": "open",
-          "noteId": null
-        }
-      ]
     }
   ],
   "beliefs": [],
   "chainMeasure": {
-    "topics": 11,
+    "topics": 12,
     "chained": 0,
     "needsFound": 0,
-    "needsAsked": 24,
+    "needsAsked": 26,
     "surprise": 50
   },
   "knowledge": [],

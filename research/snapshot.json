@@ -3603,8 +3603,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-27T00:00:00.000Z",
-    "lastRunAt": "2026-12-26T23:53:13.400Z",
+    "nextRunAt": "2026-12-27T03:00:00.000Z",
+    "lastRunAt": "2026-12-27T00:02:20.504Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4267,12 +4267,12 @@
       {
         "day": "2026-12-27@09:00",
         "dueAt": "2026-12-27T00:00:00.000Z",
-        "state": "pending",
+        "state": "failed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
+        "startedAt": "2026-12-27T00:02:20.504Z",
         "finishedAt": null,
         "articles": []
       },

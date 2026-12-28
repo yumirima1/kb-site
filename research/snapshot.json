@@ -316,9 +316,20 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-27T09:03:33.887Z"
+    "lastSeenAt": "2026-12-28T23:13:47.591Z"
   },
   "notes": [
+    {
+      "id": "ddf6ddc7-678f-4085-87fd-21a20dfdde91",
+      "jobId": "ddf6ddc7-678f-4085-87fd-21a20dfdde91",
+      "title": "「Struggling Students Without Diagnoses」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-28T23:13:47.591Z",
+      "genre": "philosophy",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true
+    },
     {
       "id": "5492a789-e3e0-4d47-be60-076bda527fdb",
       "jobId": "5492a789-e3e0-4d47-be60-076bda527fdb",
@@ -1514,6 +1525,22 @@
   ],
   "news": [
     {
+      "id": "51d99196-f4f8-4027-aff9-b094384e7664",
+      "title": "Struggling Students Without Diagnoses",
+      "source": "Daily Nous",
+      "url": "https://dailynous.com/2026/12/28/struggling-students-without-diagnoses/",
+      "publishedAt": "2026-12-28T15:24:51.000Z",
+      "fetchedAt": "2026-12-28T23:09:36.164Z",
+      "summary": "“What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students.”",
+      "content": "“What has been shocking to me is that I have seen surprisingly little sympathy among faculty members for these students.”",
+      "truncated": true,
+      "genre": "philosophy",
+      "summaryJa": [
+        "資料は、精神的問題があっても正式な診断がない学生には、診断書も公式な配慮もないと述べている。",
+        "引用された発言は、多くの学生が精神的問題を抱えても正式な診断を求めず、裏づける医療記録がないと述べている。"
+      ]
+    },
+    {
       "id": "348b8ddf-3ee3-490c-aab5-3bfcc936b869",
       "title": "Floating Forms House / MUAZ RAHMAN ARCHITECTS",
       "source": "ArchDaily",
@@ -2634,6 +2661,15 @@
   ],
   "jobs": [
     {
+      "id": "67afc9ab-cce9-4c11-9daf-60a38992e9a4",
+      "topic": "「Struggling Students Without Diagnoses」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "needs_review",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-28T23:09:36.994Z"
+    },
+    {
       "id": "20266faa-be02-442f-b2c2-e9eb48b1c311",
       "topic": "「Floating Forms House / MUAZ RAHMAN ARCHITECTS」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -3639,8 +3675,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-27T21:00:00.000Z",
-    "lastRunAt": "2026-12-27T09:01:01.955Z",
+    "nextRunAt": "2026-12-29T00:00:00.000Z",
+    "lastRunAt": "2026-12-28T23:09:07.397Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4446,98 +4482,211 @@
       {
         "day": "2026-12-28@06:00",
         "dueAt": "2026-12-27T21:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@09:00",
         "dueAt": "2026-12-28T00:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@12:00",
         "dueAt": "2026-12-28T03:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@15:00",
         "dueAt": "2026-12-28T06:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@18:00",
         "dueAt": "2026-12-28T09:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@20:00",
         "dueAt": "2026-12-28T11:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-28@22:00",
         "dueAt": "2026-12-28T13:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-28T23:09:07.397Z",
         "articles": []
       },
       {
         "day": "2026-12-29@06:00",
         "dueAt": "2026-12-28T21:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-28T23:09:07.397Z",
+        "finishedAt": "2026-12-28T23:13:47.681Z",
+        "articles": [
+          {
+            "jobId": "67afc9ab-cce9-4c11-9daf-60a38992e9a4",
+            "genre": "philosophy",
+            "title": "Struggling Students Without Diagnoses",
+            "status": "needs_review",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-28T23:09:36.994Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 245516,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 4023,
+                "summaryMs": 16228,
+                "generationMs": 16250,
+                "validationMs": 101
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "d7fe0f0e1e18d81e99064a80e2593e77e5506810b38aa13dcd349bf2ed94f6a6",
+                  "inputCharacters": 25137,
+                  "outputCharacters": 0,
+                  "elapsedMs": 210736,
+                  "attempts": 1,
+                  "status": "failed",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "fallbackReason": "CLAUDE_CODE_FAILED: error_max_structured_output_retries ",
+                  "error": "Error: COMBINED_NEEDS_CLAUDE: CLAUDE_CODE_FAILED: error_max_structured_output_retries "
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "69d6d599f292e13e6133b6406e135f679e877bf1355d50fd104476fd8dd2f915",
+                  "inputCharacters": 10076,
+                  "outputCharacters": 589,
+                  "elapsedMs": 5726,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 5517,
+                  "outputTokens": 495,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_UNKNOWN_NAME:E10",
+                    "SUMMARY_MODALITY_LOST:E3",
+                    "SUMMARY_UNCERTAINTY_LOST:E9",
+                    "SUMMARY_NO_ACCEPTED_FACT:D3"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "9c02e40e649bf5f18e8b00df0b71d9ee703f5d7bd4a8bbbca2874913745a885e",
+                  "inputCharacters": 11229,
+                  "outputCharacters": 586,
+                  "elapsedMs": 10343,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 6396,
+                  "outputTokens": 1364,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "c475d6d3453db675cdeefe57e1b3d5586e177572fc63e6bb27fcb01e9b643aa6",
+                  "inputCharacters": 6200,
+                  "outputCharacters": 1076,
+                  "elapsedMs": 16233,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 6144,
+                  "outputTokens": 1854,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-29@09:00",
@@ -5030,12 +5179,180 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2027-01-04@06:00",
+        "dueAt": "2027-01-03T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@09:00",
+        "dueAt": "2027-01-04T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@12:00",
+        "dueAt": "2027-01-04T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@15:00",
+        "dueAt": "2027-01-04T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@18:00",
+        "dueAt": "2027-01-04T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@20:00",
+        "dueAt": "2027-01-04T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-04@22:00",
+        "dueAt": "2027-01-04T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@06:00",
+        "dueAt": "2027-01-04T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@09:00",
+        "dueAt": "2027-01-05T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@12:00",
+        "dueAt": "2027-01-05T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@15:00",
+        "dueAt": "2027-01-05T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@18:00",
+        "dueAt": "2027-01-05T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@20:00",
+        "dueAt": "2027-01-05T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-05@22:00",
+        "dueAt": "2027-01-05T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 31,
-    "exhaustedInquiries": 82,
+    "openInquiries": 28,
+    "exhaustedInquiries": 85,
     "interestScores": [
       {
         "genre": "science",
@@ -5094,10 +5411,6 @@
         "score": 22
       },
       {
-        "genre": "environment",
-        "score": 21
-      },
-      {
         "genre": "ai",
         "score": 19.5
       },
@@ -5106,8 +5419,12 @@
         "score": 19
       },
       {
-        "genre": "pc",
+        "genre": "environment",
         "score": 16
+      },
+      {
+        "genre": "pc",
+        "score": 11
       }
     ],
     "themes": [
@@ -5167,7 +5484,7 @@
         "observations": 1
       },
       {
-        "label": "refineries",
+        "label": "scientists",
         "score": 31,
         "observations": 1
       }
@@ -5185,12 +5502,12 @@
           "candidateLimit": 8
         },
         {
-          "id": "archdaily-global",
+          "id": "atlasobscura",
           "score": 50,
           "candidateLimit": 7
         },
         {
-          "id": "atlasobscura",
+          "id": "dailynous",
           "score": 50,
           "candidateLimit": 7
         }
@@ -5198,12 +5515,12 @@
     }
   },
   "archive": {
-    "saved": 107,
-    "selected": 107,
+    "saved": 108,
+    "selected": 108,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-27T09:03:33.887Z",
+    "readAt": "2026-12-28T23:13:47.591Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

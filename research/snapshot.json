@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-28T23:13:47.591Z"
+    "lastSeenAt": "2026-12-29T00:02:14.335Z"
   },
   "notes": [
+    {
+      "id": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90",
+      "jobId": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90",
+      "title": "「F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」」について、自分の見方を変えるのはどんな情報か。",
+      "createdAt": "2026-12-29T00:02:14.335Z",
+      "genre": "vehicles",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "「10位でもF1に乗れる」という物差しは、誰が持っているのか"
+    },
     {
       "id": "ddf6ddc7-678f-4085-87fd-21a20dfdde91",
       "jobId": "ddf6ddc7-678f-4085-87fd-21a20dfdde91",
@@ -1525,6 +1537,22 @@
   ],
   "news": [
     {
+      "id": "f22725b3-e65e-43b5-b2da-5e744007cd78",
+      "title": "F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」",
+      "source": "Car Watch",
+      "url": "https://car.watch.impress.co.jp/docs/news/2168530.html",
+      "publishedAt": "2026-12-28T04:05:09.000Z",
+      "fetchedAt": "2026-12-29T00:00:23.359Z",
+      "summary": "イベント終了後には、2026年シーズン限りでauトムスを離れ、2027年からF2に参戦することが正式に発表された坪井翔選手が、報道関係者らの囲み取材に応じ、F2参戦の理由やその思いについて説明した。",
+      "content": "イベント終了後には、2026年シーズン限りでauトムスを離れ、2027年からF2に参戦することが正式に発表された坪井翔選手が、報道関係者らの囲み取材に応じ、F2参戦の理由やその思いについて説明した。",
+      "truncated": true,
+      "genre": "vehicles",
+      "summaryJa": [
+        "坪井翔選手は、F1に挑戦できる機会がある以上、それを自ら断る理由はないと考えたことが最大の決め手だったと述べた。",
+        "坪井選手は、F2はチャンピオンを取ればF1に乗れるという世界ではないと思うと述べた。"
+      ]
+    },
+    {
       "id": "51d99196-f4f8-4027-aff9-b094384e7664",
       "title": "Struggling Students Without Diagnoses",
       "source": "Daily Nous",
@@ -2661,6 +2689,15 @@
   ],
   "jobs": [
     {
+      "id": "a8f20147-f83e-46d8-a403-dde315c3ecf5",
+      "topic": "「F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」」について、自分の見方を変えるのはどんな情報か。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-29T00:00:23.668Z"
+    },
+    {
       "id": "67afc9ab-cce9-4c11-9daf-60a38992e9a4",
       "topic": "「Struggling Students Without Diagnoses」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "needs_review",
@@ -3675,8 +3712,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-29T00:00:00.000Z",
-    "lastRunAt": "2026-12-28T23:09:07.397Z",
+    "nextRunAt": "2026-12-29T03:00:00.000Z",
+    "lastRunAt": "2026-12-29T00:00:05.674Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4691,14 +4728,108 @@
       {
         "day": "2026-12-29@09:00",
         "dueAt": "2026-12-29T00:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-29T00:00:05.674Z",
+        "finishedAt": "2026-12-29T00:02:14.884Z",
+        "articles": [
+          {
+            "jobId": "a8f20147-f83e-46d8-a403-dde315c3ecf5",
+            "genre": "vehicles",
+            "title": "F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-29T00:00:23.668Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 108552,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 1728,
+                "summaryMs": 0,
+                "generationMs": 107330,
+                "validationMs": 95
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "ce7d6dfc440c763b67559cc0c201107b789d36f63ead4a6269c5376918abf8ce",
+                  "inputCharacters": 31447,
+                  "outputCharacters": 6328,
+                  "elapsedMs": 87219,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 34906,
+                  "outputTokens": 10996,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "SUMMARY_NEGATION_LOST:E6"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "d6a0d6b0b78ca7d610fc10e0f06cd350a8ba6357a09b34661360bdee75f0fee5",
+                  "inputCharacters": 16906,
+                  "outputCharacters": 560,
+                  "elapsedMs": 9634,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 16977,
+                  "outputTokens": 1304,
+                  "transport": "claude-code",
+                  "validationIssues": [
+                    "COMPARISON_UNGROUNDED"
+                  ]
+                },
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "440cb52537b61a14a6e4307ecfd7ab73baa857e9a8d1f305307ceaa6c79db9c4",
+                  "inputCharacters": 3269,
+                  "outputCharacters": 537,
+                  "elapsedMs": 10396,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1600
+                  },
+                  "thinking": false,
+                  "promptTokens": 4656,
+                  "outputTokens": 1200,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-29@12:00",
@@ -5352,7 +5483,7 @@
   },
   "research": {
     "openInquiries": 28,
-    "exhaustedInquiries": 85,
+    "exhaustedInquiries": 88,
     "interestScores": [
       {
         "genre": "science",
@@ -5361,6 +5492,10 @@
       {
         "genre": "games",
         "score": 62
+      },
+      {
+        "genre": "vehicles",
+        "score": 56
       },
       {
         "genre": "arts",
@@ -5396,10 +5531,6 @@
       },
       {
         "genre": "space",
-        "score": 50
-      },
-      {
-        "genre": "vehicles",
         "score": 50
       },
       {
@@ -5507,7 +5638,7 @@
           "candidateLimit": 7
         },
         {
-          "id": "dailynous",
+          "id": "carwatch",
           "score": 50,
           "candidateLimit": 7
         }
@@ -5515,12 +5646,12 @@
     }
   },
   "archive": {
-    "saved": 108,
-    "selected": 108,
+    "saved": 109,
+    "selected": 109,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-28T23:13:47.591Z",
+    "readAt": "2026-12-29T00:02:14.335Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

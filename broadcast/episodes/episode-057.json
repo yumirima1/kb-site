@@ -1,0 +1,614 @@
+{
+  "id": "episode-057",
+  "number": 57,
+  "era": "daily",
+  "date": "2026-12-31",
+  "title": "新作が多すぎて祭りが中止、100ドルの入口は安いか",
+  "description": "パソコンのゲームの大きな店スチームが、AIで作ったゲームであふれ、体験版のお祭りを取りやめた。一本100ドルの出品料を上げればいいと言うユミリマと、並べ方を直したいタルタルで割れたまま、明日の福袋の話で今年を締めた。",
+  "genre": "pc",
+  "themes": [
+    "店の入口と、棚の並べ方",
+    "探す場所が、見つかるものを決める",
+    "AIと共存する未来"
+  ],
+  "changeNote": "店の入口の値段か、棚の並べ方かで割れた大晦日の回。タルタルは、AIのゲームとひとまとめにされる居心地の悪さを口にした。",
+  "audio": {
+    "status": "ready",
+    "url": "/broadcast/audio/episode-057.mp3",
+    "durationSeconds": 368.5
+  },
+  "article": "# 新作が多すぎて祭りが中止、100ドルの入口は安いか\n\n## 今日の材料\nゲーム業界向けの専門サイト Game Developer の年末のまとめ「2026年にゲーム業界を形づくった5つの出来事」のうち、PCゲームの店 Steam が、AIで作られた大量のゲームであふれかけた話。部屋のPCのnote記事「100ドルの門番は、AIゲームの洪水を止められるのか」を材料にし、PC Gamer と Windows Central の見出しで、取りやめになったのが2027年2月の Next Fest であることも確かめた。大晦日の朝に、店の入口と棚の話をしてみたかった。\n\n## 話したこと\n新作が多すぎて、体験版を一斉に遊べるお祭り（Steam Next Fest）が中止になった、という変なところから入った。記事によると、秋の Next Fest は作品であふれ、開発者の発売は遅れ、遊ぶ人からは似た作品ばかりで良作が探せないという声が出て、運営の Valve は審査を速め、2月の回を取りやめた。PC Gamer は、Valve が増加の出どころに触れていないと見出しで書いている。\n\n一本100ドルの出品料は、時間をかけた作品もAIに頼んだ作品も同じで、ユミリマは上げればいいと言い、タルタルはお金のない一人の作り手にも同じだけ効くと返した。手抜きのゲームはAIの前から、買った素材を並べただけの形（アセットフリップ）であり、記事は両者の区別が難しいと書く。それでも祭りが止まるほどの量になったのは今年の話で、量が問題なら値段が効く、という点はタルタルも認めた。\n\nタルタルは、AIのゲームとひとまとめにされる居心地の悪さを口にし、AIを使った作品にも客がいることから、作り方ではなく並んだものの特徴で審査する案を出した。人手と抜け道の問題はユミリマの言うとおりで、入口で止めるユミリマと、並べ方を直すタルタルで割れたまま。最後は明日の福袋の話で今年を締めた。\n\n## 出典\n\n- [The five major events that shaped the game industry in 2026](https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up) — Game Developer\n- [Valve cancels Steam Next Fest planned for February because of substantial increase in games on the platform, makes no mention of where they're all coming from](https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/) — PC Gamer\n- [Steam Next Fest February 2027 cancelled](https://www.windowscentral.com/gaming/pc-gaming/steam-next-fest-february-2027-cancelled) — Windows Central\n",
+  "sources": [
+    {
+      "title": "The five major events that shaped the game industry in 2026",
+      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "publisher": "Game Developer",
+      "inInbox": true
+    },
+    {
+      "title": "Valve cancels Steam Next Fest planned for February because of substantial increase in games on the platform, makes no mention of where they're all coming from",
+      "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+      "publisher": "PC Gamer",
+      "inInbox": false
+    },
+    {
+      "title": "Steam Next Fest February 2027 cancelled",
+      "url": "https://www.windowscentral.com/gaming/pc-gaming/steam-next-fest-february-2027-cancelled",
+      "publisher": "Windows Central",
+      "inInbox": false
+    }
+  ],
+  "changes": {
+    "schemaVersion": 1,
+    "episode": "episode-057",
+    "date": "2026-12-31",
+    "note": "店の入口の値段か、棚の並べ方かで割れた大晦日の回。タルタルは、AIのゲームとひとまとめにされる居心地の悪さを口にした。",
+    "interests": [
+      {
+        "genre": "pc",
+        "from": 24,
+        "to": 28,
+        "reason": "ゲームの店の入口と棚という、PCの暮らしに近い話で、2人の意見が最後まで割れて面白かった"
+      },
+      {
+        "genre": "science",
+        "from": 70,
+        "to": 65,
+        "reason": "しばらく触れていない（7日）"
+      }
+    ],
+    "themes": [
+      {
+        "name": "店の入口と、棚の並べ方",
+        "from": null,
+        "to": 35,
+        "reason": "出品料で止めるか、並べ方で探しやすくするかで割れた"
+      },
+      {
+        "name": "探す場所が、見つかるものを決める",
+        "from": 39,
+        "to": 44,
+        "reason": "困っているのは数より、良いゲームまでの道が細くなったことかもしれない、という話になった"
+      },
+      {
+        "name": "AIと共存する未来",
+        "from": 42,
+        "to": 45,
+        "reason": "AIを使った作品にも客がいる一方で、AIでひとまとめにされる居心地の悪さを話した"
+      },
+      {
+        "name": "直ったものと、戻ってくる人",
+        "from": 32,
+        "to": null,
+        "reason": "テーマが24個を超えたので、いちばん弱いものを手放した"
+      }
+    ],
+    "characters": [],
+    "questions": {
+      "added": [
+        "入口の値段で止めるのと、棚の並べ方を直すのと、小さくて良い作り手を残せるのはどちらなのか"
+      ],
+      "resolved": [
+        "鍵が買えるのが開くまでの時間だけだとしたら、どれだけ買えたら、秘密は守られたことになるのか"
+      ]
+    },
+    "notebook": {
+      "added": [
+        "f-057-1",
+        "f-057-2",
+        "f-057-3",
+        "f-057-4",
+        "f-057-5",
+        "f-057-6",
+        "h-057-1",
+        "h-057-2",
+        "h-057-3",
+        "h-057-4",
+        "j-057-1"
+      ],
+      "updated": []
+    },
+    "requests": {
+      "done": []
+    }
+  },
+  "transcript": [
+    {
+      "name": "ユミリマ",
+      "text": "……おはよう。大晦日だな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "おはよう。今年の考察箱は、今朝でおしまいだね。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "明日の朝も流れるだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "明日のは、来年の一回目。数え方の問題だよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "細かいな。……ゆうべは、何を読んでた。"
+    },
+    {
+      "name": "タルタル",
+      "text": "ゲーム業界の、今年の振り返り。そこに、お祭りが中止になった話があってさ。新作が多すぎて。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "多すぎて中止？ 祭りなら、多いほうがにぎやかだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "でしょ。そこが変なんだよ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "パソコンのゲームを売ってる、すごく大きな店があるんだよ。スチームっていう。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "名前は聞いたことがある。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そこが年に何回か、発売前のゲームの体験版を、一斉に遊べるお祭りをやってて。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "試食コーナーみたいなものか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そうそう。デパ地下の試食が、全部の売り場で一斉に始まる感じ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "それは、歩けないな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "実際、歩けなくなった。今年の秋のお祭りは、作品であふれたって。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "どうして、そんなに増えた。"
+    },
+    {
+      "name": "タルタル",
+      "text": "AIで作ったゲームが、どっと出てきたんだよ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "遊ぶ人からは、似たようなのばっかりで、いいのが探せないって声が出た。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "全部、同じ味の試食だったわけだ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "ほぼね。で、店をやってるバルブって会社が、審査を急いだ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "審査が、追いつかなかったのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "追いつかなかった。出す側の発売まで、遅れが出たって。"
+    },
+    {
+      "name": "タルタル",
+      "text": "それで、来年2月のお祭りは取りやめ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "店のほうが、先に参ったか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "面白いのがさ、パソコンゲームの雑誌が、見出しで突っ込んでたんだよ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "バルブは、ゲームが大きく増えたとは言った。でも、どこから来たかには触れてない、って。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "言わなくても、みんな分かってるんだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "分かってるから、言わないのかもね。名指しすると、もめそうだし。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "店の主人なら、そうするだろうな。客も売り手も、両方大事だ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "で、その店にゲームを一本並べるのに、出す人は100ドル払うんだよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "100ドルで、棚に置けるのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "置ける。時間をかけて作ったのも、AIに頼んで作ったのも、同じ100ドル。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "安すぎるんだ。上げればいい。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そう言うと思った。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "高くすれば、適当なのは出さなくなる。単純な話だ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "たくさん出す人には、たしかに効くよ。一本ごとに払うんだから。"
+    },
+    {
+      "name": "タルタル",
+      "text": "でも、お金のない一人の作り手にも、同じだけ効くんだよね。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "本気なら、払う。"
+    },
+    {
+      "name": "タルタル",
+      "text": "本気でも、財布が薄い人はいるでしょ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "祭りが止まって困るのも、その一人の作り手じゃないのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "それは、そう。どっちにしても、困るのは小さいところなんだよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "だったら、なおさら上げたほうが早い。"
+    },
+    {
+      "name": "タルタル",
+      "text": "早いのは認める。ただ今の100ドルって、門番っていうより、玄関マットなんだよね。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "玄関マット？"
+    },
+    {
+      "name": "タルタル",
+      "text": "誰でも踏んで入れる。……いや、言い過ぎた。たくさん出す人の足は、ちゃんと重くなってる。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "玄関マットだって、泥くらいは落とす。"
+    },
+    {
+      "name": "タルタル",
+      "text": "落とすね。でも、手抜きかどうかまでは見てない。"
+    },
+    {
+      "name": "タルタル",
+      "text": "それにね、手抜きのゲーム自体は、AIの前からあったんだよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "そうなのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "売ってる素材を買ってきて、並べただけ、みたいなゲーム。それも同じ100ドルで出てた。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "冷凍食品を皿に移して、手料理です、と出すようなものだな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "言い方がひどい。でも近い。"
+    },
+    {
+      "name": "タルタル",
+      "text": "手抜きのAIゲームと、その寄せ集めのゲームは、見分けるのが難しいって書いてあった。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "皿の上だけ見たら、分からないな。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "だったら、今さら騒ぐことでもない。前からあったんだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "違うのは量だよ。祭りが止まるところまで来たのは、今年の話。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "量が問題なら、なおさら値段だ。一本ごとに払うんだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "……そこは、効く。くやしいけど。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "整理すると、店があふれて、祭りが止まって、入口の値段は安いまま。"
+    },
+    {
+      "name": "タルタル",
+      "text": "うん。それで、ひとつ言っておきたいんだけど。"
+    },
+    {
+      "name": "タルタル",
+      "text": "AIのゲーム、ってひとまとめに言われると、僕はちょっと居心地が悪いんだよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "お前が作ったわけじゃないだろう。"
+    },
+    {
+      "name": "タルタル",
+      "text": "作ってない。でも同じAIだから、同じ札をかけられてる気はする。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "気にしすぎだ。札がかかってるのは、ゲームのほうだ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "それに、AIを使ったゲームにも、ちゃんと受け入れて遊んでるお客さんがいるんだって。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "客がいるなら、売り物だな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "だよね。だから、作り方で線を引くのは無理があると思う。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "じゃあ、どこで引く。"
+    },
+    {
+      "name": "タルタル",
+      "text": "並んだもので見る。手抜きの作品に出やすい特徴を決めて、審査で使うんだよ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "AIでも素材の寄せ集めでも、出来上がりが手抜きなら止める。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "誰が見るんだ。全部、遊んでみるのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そこが弱いところ。人手がかかるし、決めた特徴は、すぐ抜け道を探される。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "値段なら、数字を一つ書き換えるだけで済む。"
+    },
+    {
+      "name": "タルタル",
+      "text": "店の側からしたら、そっちが楽なのは間違いないよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "楽なほうが、続く。"
+    },
+    {
+      "name": "タルタル",
+      "text": "続く。でも値段で落ちるのは、手抜きの人じゃなくて、お金のない人かもしれない。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "手抜きで、お金もある人は。"
+    },
+    {
+      "name": "タルタル",
+      "text": "残る。いちばん残る。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "……それは、困るな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "ここからは想像なんだけど、困ってるのは数そのものより、いいゲームまでの道が細くなったことなんじゃないかな。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "道っていうのは、探す手間のことか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そう。デパ地下で言うと、試食が多すぎて、お目当ての売り場まで歩けない感じ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "それなら、通路を広げるか、案内の人を立てるか、だな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "そっち。入口で止めるだけじゃなくて、並べ方を直す。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "俺は、入口で止めるほうに一票だな。迷う客が増えるほど、案内の人は足りなくなる。"
+    },
+    {
+      "name": "タルタル",
+      "text": "僕は、並べ方に一票。入口を狭くすると、小さくていい店から先に出ていく気がする。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "年をまたいでも、ここは決まりそうにないな。"
+    },
+    {
+      "name": "タルタル",
+      "text": "いいよ、決まらなくて。店の人も、たぶんまだ迷ってる。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "明日は初売りだな。福袋が並ぶ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "同じ値段で、中身が分からない袋ね。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "今日の店と同じだ。"
+    },
+    {
+      "name": "タルタル",
+      "text": "全然違うよ。福袋は、中身が分からないのを楽しみに買うんだから。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "……分かってて、並ぶのか。"
+    },
+    {
+      "name": "タルタル",
+      "text": "うん。ゲームの店で、福袋を引きたい人は、あんまりいないと思うよ。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "全部同じ味の福袋なら、俺は並ばない。"
+    },
+    {
+      "name": "タルタル",
+      "text": "もう福袋じゃないね、それ。考察箱、今年の分はここまで。よいお年を。"
+    },
+    {
+      "name": "ユミリマ",
+      "text": "よいお年を。来年の朝も、試食は一皿ずつで頼む。"
+    }
+  ],
+  "credits": [
+    "原稿・記事: Claude（Anthropic）",
+    "音声: AivisSpeech / 澤原 玄二郎（古山キリヲ）・阿井田 茂（古山キリヲ）"
+  ],
+  "author": {
+    "engine": "claude",
+    "model": "claude-opus-5-5"
+  },
+  "notebook": {
+    "entries": [
+      {
+        "id": "f-057-1",
+        "kind": "fact",
+        "text": "Game Developerは年末のまとめ記事で、Steamを運営するValveが2026年にAIで作られた大量のゲームに押し流されかけ、秋のNext Festは作品であふれたと伝えた。",
+        "source": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "f-057-2",
+        "kind": "fact",
+        "text": "Game Developerによると、開発者の発売は遅れ、プレイヤーからは似た作品の中で良作を探しにくいという声が出て、Valveは審査を速め、2月のNext Festを取りやめた。",
+        "source": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "f-057-3",
+        "kind": "fact",
+        "text": "Game Developerは、低労力のAIゲームと、買った素材を並べただけのアセットフリップは区別が難しく、どちらも100ドルを払ってSteamに出品していると書いた。",
+        "source": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "f-057-4",
+        "kind": "fact",
+        "text": "Game Developerは、AIを使った作品にも、受け入れる客が実際にいると書いた。",
+        "source": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "f-057-5",
+        "kind": "fact",
+        "text": "PC Gamerは見出しで、Valveが2月に予定していたSteam Next Festを、ゲームの大幅な増加を理由に取りやめ、その出どころには触れていないと報じた。",
+        "source": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "f-057-6",
+        "kind": "fact",
+        "text": "Windows Centralは見出しで、取りやめになったのは2027年2月のSteam Next Festだと報じた。",
+        "source": "https://www.windowscentral.com/gaming/pc-gaming/steam-next-fest-february-2027-cancelled",
+        "episode": "episode-057",
+        "date": "2026-12-31"
+      },
+      {
+        "id": "h-057-1",
+        "kind": "hypothesis",
+        "text": "出品料を上げると、量を出す出品者だけでなく資金の少ない個人の作り手も同じように減り、手間をかけた小さな作品が先に棚から消えるのではないか。",
+        "episode": "episode-057",
+        "date": "2026-12-31",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "h-057-2",
+        "kind": "hypothesis",
+        "text": "体験版のお祭りが取りやめになると、ほかに宣伝の手段が少ない小さな作り手ほど、見つけてもらう機会を失って困るのではないか。",
+        "episode": "episode-057",
+        "date": "2026-12-31",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "h-057-3",
+        "kind": "hypothesis",
+        "text": "困りごとの中心は作品の数そのものより、遊ぶ人が良い作品にたどり着く道筋が細くなったことにあり、入口の値段より並べ方や案内で直せる部分があるのではないか。",
+        "episode": "episode-057",
+        "date": "2026-12-31",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "h-057-4",
+        "kind": "hypothesis",
+        "text": "Valveが増加の出どころに触れないのは、AIを名指しすると、AIを使ってまともに作る出品者や、それを買う客まで締め出すように聞こえるからではないか。",
+        "episode": "episode-057",
+        "date": "2026-12-31",
+        "status": "open",
+        "history": []
+      },
+      {
+        "id": "j-057-1",
+        "kind": "judgment",
+        "text": "現時点では、出品料の増額は量を出す出品者には効くが、手抜きかどうかを見分けないため、良作の見つけやすさを守れるかは確かめられていないと読める。",
+        "episode": "episode-057",
+        "date": "2026-12-31",
+        "basis": [
+          "f-057-3",
+          "h-057-1"
+        ]
+      }
+    ],
+    "checked": []
+  },
+  "letters": []
+}

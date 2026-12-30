@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-29T00:02:14.335Z",
+  "updatedAt": "2026-12-30T01:40:49.438Z",
   "hypotheses": [
+    {
+      "id": "c4df0426-d96c-4498-be8f-997ee95b8d4d:1",
+      "text": "AI作品の急増への対策は、掲載料の増額より審査基準の明文化の方が、作品の探しやすさに効く。",
+      "check": "配信店の審査方針の更新後に、新作一覧の質への評価や出品数の推移が出るかを確認する。",
+      "status": "open",
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "checks": []
+    },
+    {
+      "id": "c4df0426-d96c-4498-be8f-997ee95b8d4d:2",
+      "text": "メモリ価格の高騰は、AI作品の洪水とは別の経路で、ゲーム産業の入口の費用を押し上げている。",
+      "check": "ハードの価格や出品数に関する業界調査で、両者の時期と規模を比べる。",
+      "status": "open",
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "checks": []
+    },
+    {
+      "id": "c4df0426-d96c-4498-be8f-997ee95b8d4d:3",
+      "text": "対抗する見方: 低品質は昔からあり、AIで増えたのは量だけである。問うべきは作った道具ではなく、探す側に届く並べ方と評価の仕組みだという見方。",
+      "check": "料金や基準の変更前後での出品数と、良作の発見のしやすさを示す数字。",
+      "status": "open",
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "checks": []
+    },
     {
       "id": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90:1",
       "text": "F2で中位の順位でも、F1の練習走行やテストの機会を得る選手が出るのではないか。",
@@ -468,6 +492,36 @@
     }
   ],
   "relations": [
+    {
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "subject": "低労力のAIゲーム",
+      "relation": "区別しにくい",
+      "object": "アセットフリップ"
+    },
+    {
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "subject": "Valve",
+      "relation": "中止した",
+      "object": "2月のNext Fest"
+    },
+    {
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "subject": "AI作品の殺到",
+      "relation": "遅らせた",
+      "object": "開発者のリリース"
+    },
+    {
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "subject": "生成AI",
+      "relation": "価格高騰を招いた",
+      "object": "メモリ"
+    },
+    {
+      "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "subject": "Valve",
+      "relation": "値上げを示唆した",
+      "object": "Steam Machine"
+    },
     {
       "noteId": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90",
       "subject": "トムス",
@@ -963,6 +1017,94 @@
   ],
   "topics": [
     {
+      "id": "03407c32-ed67-4ed1-89cb-3d2948a96c3b",
+      "question": "脳モデルの知識は、人の自己理解を良い方向へ変えるのか。",
+      "status": "suspended",
+      "conclusion": "心の理解が変わる可能性は高そうだが、良い方向かは分からない。今日の資料だけでは暫定の答えである。",
+      "confidence": 35,
+      "updatedAt": "2026-12-30T01:40:49.118Z",
+      "evidence": [
+        {
+          "noteId": "708aff6a-cd80-4a60-a0ce-49284619454b",
+          "stance": "neutral",
+          "note": "記事は知識が人の自己理解を必ず変えると述べるが、良い変化かどうかを示す記述は引用の範囲にない。",
+          "at": "2026-12-23T09:03:37.689Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "708aff6a-cd80-4a60-a0ce-49284619454b",
+          "conclusion": "心の理解が変わる可能性は高そうだが、良い方向かは分からない。今日の資料だけでは暫定の答えである。",
+          "confidence": 35,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-23T09:03:37.689Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "whole-brain modelling review",
+          "why": "手法の限界と到達点を一次資料で確かめるため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "neuroscience self-understanding survey",
+          "why": "知識が自己理解に与える影響の実測を探すため。",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
+      "id": "cef312f8-5a90-4283-b951-20da40ec1447",
+      "question": "ゲーム配信店は、AI作品の急増に、掲載料と審査基準のどちらで対応すれば、良作の探しやすさを守れるのか。",
+      "status": "verifying",
+      "conclusion": "掲載料の増額だけでは、低労力作品の見分けにつながりにくそうだ。審査基準を作る方が効く可能性があるが、暫定の見立てである。",
+      "confidence": 30,
+      "updatedAt": "2026-12-30T01:40:49.118Z",
+      "evidence": [
+        {
+          "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+          "stance": "neutral",
+          "note": "記事は、低労力のAIゲームと素材流用ゲームがどちらも100ドルで載る点と、Valveが審査に追われた点を挙げている。ただし、対策の効果を示す記述はない。",
+          "at": "2026-12-30T01:40:49.118Z",
+          "surprise": 50
+        }
+      ],
+      "revisions": [
+        {
+          "noteId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+          "conclusion": "掲載料の増額だけでは、低労力作品の見分けにつながりにくそうだ。審査基準を作る方が効く可能性があるが、暫定の見立てである。",
+          "confidence": 30,
+          "previous": null,
+          "reason": "",
+          "at": "2026-12-30T01:40:49.118Z"
+        }
+      ],
+      "needs": [
+        {
+          "query": "Steam 新作 本数 推移 AI 開示",
+          "why": "出品数と良作の見つけやすさの変化を数字で比べるため。",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "AI生成コンテンツ 著作権 審査基準",
+          "why": "自己批判: 結論に都合の悪い資料を探す",
+          "status": "open",
+          "noteId": null
+        },
+        {
+          "query": "ゲーム業界 2026年 AI規制 収益モデル",
+          "why": "自己批判: 結論に都合の悪い資料を探す",
+          "status": "open",
+          "noteId": null
+        }
+      ]
+    },
+    {
       "id": "b303d128-abe2-47e8-b96f-15d66eac05a8",
       "question": "公的機関の公開データ提供システムの障害発表は、利用者が取るべき行動と復旧の確かさをどこまで伝えるのか。",
       "status": "suspended",
@@ -1409,47 +1551,6 @@
       ]
     },
     {
-      "id": "03407c32-ed67-4ed1-89cb-3d2948a96c3b",
-      "question": "脳モデルの知識は、人の自己理解を良い方向へ変えるのか。",
-      "status": "verifying",
-      "conclusion": "心の理解が変わる可能性は高そうだが、良い方向かは分からない。今日の資料だけでは暫定の答えである。",
-      "confidence": 35,
-      "updatedAt": "2026-12-23T09:03:37.689Z",
-      "evidence": [
-        {
-          "noteId": "708aff6a-cd80-4a60-a0ce-49284619454b",
-          "stance": "neutral",
-          "note": "記事は知識が人の自己理解を必ず変えると述べるが、良い変化かどうかを示す記述は引用の範囲にない。",
-          "at": "2026-12-23T09:03:37.689Z",
-          "surprise": 50
-        }
-      ],
-      "revisions": [
-        {
-          "noteId": "708aff6a-cd80-4a60-a0ce-49284619454b",
-          "conclusion": "心の理解が変わる可能性は高そうだが、良い方向かは分からない。今日の資料だけでは暫定の答えである。",
-          "confidence": 35,
-          "previous": null,
-          "reason": "",
-          "at": "2026-12-23T09:03:37.689Z"
-        }
-      ],
-      "needs": [
-        {
-          "query": "whole-brain modelling review",
-          "why": "手法の限界と到達点を一次資料で確かめるため。",
-          "status": "open",
-          "noteId": null
-        },
-        {
-          "query": "neuroscience self-understanding survey",
-          "why": "知識が自己理解に与える影響の実測を探すため。",
-          "status": "open",
-          "noteId": null
-        }
-      ]
-    },
-    {
       "id": "01764a2b-18b0-422a-aaf0-7e6c27a93446",
       "question": "暗い塵の領域を写した画像の紹介は、星形成の実態をどこまで読み手に伝えられるのか。",
       "status": "suspended",
@@ -1493,18 +1594,18 @@
   ],
   "beliefs": [],
   "chainMeasure": {
-    "topics": 13,
+    "topics": 14,
     "chained": 0,
     "needsFound": 0,
-    "needsAsked": 28,
+    "needsAsked": 31,
     "surprise": 50
   },
   "knowledge": [],
   "musing": {
-    "a": "建築の「浮いて見える形」は、どの程度まで機能上の必要から生まれ、どの程度が見た目の演出なのか。",
-    "b": "年末年始の無料アニメ企画は、作品数の多さより放送時間の合いやすさで満足度が決まるのか。",
-    "idea": "問いAの「浮いて見える形」が、機能的な制約（構造的な必要性）と視覚的な演出（見せたい形）のバランスを探るように、問いBも「作品数の多さ」という量的な魅力と、「放送時間の合いやすさ」という体験的な制約（スケジュール上の必要性）のバランスで満足度を測っている点で共通している。",
-    "at": "2026-12-28T23:33:06.908Z"
+    "a": "脳モデルの知識は、人の自己理解を良い方向へ変えるのか。",
+    "b": "画像について、法律や制度はどうなっているか？",
+    "idea": "自己理解の構造（A）を、画像への権利や制度（B）の構築プロセスに当てはめると、自己の「境界線」や「所有権」といった概念が、デジタルな「画像」という客体に対する権利の定義に共通する構造として現れる可能性がある。",
+    "at": "2026-12-30T01:40:50.857Z"
   },
   "reflection": {
     "lessons": [

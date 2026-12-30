@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-29T00:02:14.335Z"
+    "lastSeenAt": "2026-12-30T01:40:49.438Z"
   },
   "notes": [
+    {
+      "id": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "jobId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
+      "title": "「The five major events that shaped the game industry in 2026」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2026-12-30T01:40:49.438Z",
+      "genre": "games",
+      "status": "needs_review",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "100ドルの門番は、AIゲームの洪水を止められるのか"
+    },
     {
       "id": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90",
       "jobId": "0d4da803-5c5c-4fb9-8be5-d280b49ddb90",
@@ -1537,6 +1549,22 @@
   ],
   "news": [
     {
+      "id": "dd881ea9-de7d-487a-8d78-4823c1605b29",
+      "title": "The five major events that shaped the game industry in 2026",
+      "source": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "publishedAt": "2026-12-29T20:51:23.000Z",
+      "fetchedAt": "2026-12-30T01:37:26.164Z",
+      "summary": "The count is ticking down on 2026, and as with every year, the game industry went through a roller coaster",
+      "content": "The count is ticking down on 2026, and as with every year, the game industry went through a roller coaster",
+      "truncated": true,
+      "genre": "games",
+      "summaryJa": [
+        "Valveは、Steam Machineの発売準備の時点で、生成AI由来のメモリ価格高騰のため値上げが必要になると示した。"
+      ],
+      "titleJa": "2026年にゲーム業界を形作った5つの主要な出来事"
+    },
+    {
       "id": "f22725b3-e65e-43b5-b2da-5e744007cd78",
       "title": "F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」",
       "source": "Car Watch",
@@ -2689,6 +2717,15 @@
   ],
   "jobs": [
     {
+      "id": "d504d64a-b568-431f-acf2-3e4dd6b56c88",
+      "topic": "「The five major events that shaped the game industry in 2026」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2026-12-30T01:37:27.726Z"
+    },
+    {
       "id": "a8f20147-f83e-46d8-a403-dde315c3ecf5",
       "topic": "「F2参戦を決めた坪井翔選手に聞く、「F1へのチャレンジのチャンスがあるのに自ら蹴る理由はない」」について、自分の見方を変えるのはどんな情報か。",
       "status": "succeeded",
@@ -3712,8 +3749,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-29T21:00:00.000Z",
-    "lastRunAt": "2026-12-29T00:00:05.674Z",
+    "nextRunAt": "2026-12-30T03:00:00.000Z",
+    "lastRunAt": "2026-12-30T01:36:33.104Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -4894,26 +4931,120 @@
       {
         "day": "2026-12-30@06:00",
         "dueAt": "2026-12-29T21:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2026-12-30T01:36:33.104Z",
         "articles": []
       },
       {
         "day": "2026-12-30@09:00",
         "dueAt": "2026-12-30T00:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2026-12-30T01:36:33.104Z",
+        "finishedAt": "2026-12-30T01:40:50.097Z",
+        "articles": [
+          {
+            "jobId": "d504d64a-b568-431f-acf2-3e4dd6b56c88",
+            "genre": "games",
+            "title": "The five major events that shaped the game industry in 2026",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2026-12-30T01:37:27.726Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 198846,
+              "error": "MODEL_FAILED_OR_LIMITED",
+              "status": "partial",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 336,
+                "summaryMs": 0,
+                "generationMs": 198419,
+                "validationMs": 60
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "338e999ff21340c94090f09814cbedb22541d577c02ce53ffa0c4c34d116e1b7",
+                  "inputCharacters": 23629,
+                  "outputCharacters": 5032,
+                  "elapsedMs": 126858,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 85899,
+                  "outputTokens": 17622,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "1e9985ed66056842218c6af8f38cd025d70a92c8d74ad6c94c98a326eef2aafa",
+                  "inputCharacters": 1134,
+                  "outputCharacters": 578,
+                  "elapsedMs": 62949,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 321,
+                  "outputTokens": 283,
+                  "totalMs": 62914.3803,
+                  "loadMs": 33645.3001,
+                  "evaluationMs": 27029.891,
+                  "validationIssues": [
+                    "SUMMARY_MODALITY_LOST:E4"
+                  ]
+                },
+                {
+                  "phase": "summary",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "0cd8e1dcb11807e21848d75ddbb02ebc5f87ea5f8362a8858417d20331600552",
+                  "inputCharacters": 14141,
+                  "outputCharacters": 213,
+                  "elapsedMs": 8042,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 1100
+                  },
+                  "thinking": false,
+                  "promptTokens": 6774,
+                  "outputTokens": 664,
+                  "transport": "claude-code"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2026-12-30@12:00",
@@ -5478,11 +5609,95 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2027-01-06@06:00",
+        "dueAt": "2027-01-05T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@09:00",
+        "dueAt": "2027-01-06T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@12:00",
+        "dueAt": "2027-01-06T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@15:00",
+        "dueAt": "2027-01-06T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@18:00",
+        "dueAt": "2027-01-06T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@20:00",
+        "dueAt": "2027-01-06T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-06@22:00",
+        "dueAt": "2027-01-06T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 28,
+    "openInquiries": 31,
     "exhaustedInquiries": 88,
     "interestScores": [
       {
@@ -5491,7 +5706,7 @@
       },
       {
         "genre": "games",
-        "score": 62
+        "score": 68
       },
       {
         "genre": "vehicles",
@@ -5538,20 +5753,20 @@
         "score": 32
       },
       {
-        "genre": "world",
-        "score": 22
-      },
-      {
         "genre": "ai",
         "score": 19.5
       },
       {
-        "genre": "culture",
-        "score": 19
+        "genre": "world",
+        "score": 17
       },
       {
         "genre": "environment",
         "score": 16
+      },
+      {
+        "genre": "culture",
+        "score": 14
       },
       {
         "genre": "pc",
@@ -5565,22 +5780,7 @@
         "observations": 1
       },
       {
-        "label": "データ",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "地球",
-        "score": 36,
-        "observations": 1
-      },
-      {
         "label": "株式会社",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "観測",
         "score": 36,
         "observations": 1
       },
@@ -5618,6 +5818,21 @@
         "label": "scientists",
         "score": 31,
         "observations": 1
+      },
+      {
+        "label": "solargraph",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "thirty",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "データ",
+        "score": 31,
+        "observations": 1
       }
     ],
     "lastSelection": {
@@ -5628,17 +5843,17 @@
           "candidateLimit": 9
         },
         {
+          "id": "electrek",
+          "score": 56,
+          "candidateLimit": 7
+        },
+        {
           "id": "gamedeveloper",
           "score": 62,
           "candidateLimit": 8
         },
         {
-          "id": "atlasobscura",
-          "score": 50,
-          "candidateLimit": 7
-        },
-        {
-          "id": "carwatch",
+          "id": "dezeen",
           "score": 50,
           "candidateLimit": 7
         }
@@ -5646,12 +5861,12 @@
     }
   },
   "archive": {
-    "saved": 109,
-    "selected": 109,
+    "saved": 110,
+    "selected": 110,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-29T00:02:14.335Z",
+    "readAt": "2026-12-30T01:40:49.438Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,

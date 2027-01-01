@@ -3787,7 +3787,7 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2027-01-01T06:00:00.000Z",
+    "nextRunAt": "2027-01-01T21:00:00.000Z",
     "lastRunAt": "2027-01-01T05:34:51.498Z",
     "days": [
       {
@@ -5338,49 +5338,49 @@
       {
         "day": "2027-01-01@15:00",
         "dueAt": "2027-01-01T06:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:44:58.550Z",
         "articles": []
       },
       {
         "day": "2027-01-01@18:00",
         "dueAt": "2027-01-01T09:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:44:58.550Z",
         "articles": []
       },
       {
         "day": "2027-01-01@20:00",
         "dueAt": "2027-01-01T11:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:44:58.550Z",
         "articles": []
       },
       {
         "day": "2027-01-01@22:00",
         "dueAt": "2027-01-01T13:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:44:58.550Z",
         "articles": []
       },
       {

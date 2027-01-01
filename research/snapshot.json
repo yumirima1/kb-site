@@ -316,9 +316,21 @@
   ],
   "worker": {
     "active": false,
-    "lastSeenAt": "2026-12-30T01:40:49.438Z"
+    "lastSeenAt": "2027-01-01T05:38:35.027Z"
   },
   "notes": [
+    {
+      "id": "e5489676-b693-4157-82d9-b4d3e8a05287",
+      "jobId": "e5489676-b693-4157-82d9-b4d3e8a05287",
+      "title": "「Salt River Salt Deposits in Salt River, Northwest Territories」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "createdAt": "2027-01-01T05:38:35.027Z",
+      "genre": "living",
+      "status": "generated",
+      "provider": "claude-code",
+      "model": "sonnet",
+      "published": true,
+      "article": "塩の「最初の記録」は、誰の歴史の入口か"
+    },
     {
       "id": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
       "jobId": "c4df0426-d96c-4498-be8f-997ee95b8d4d",
@@ -1549,6 +1561,23 @@
   ],
   "news": [
     {
+      "id": "ca8becfa-1705-443d-b272-4b47e6a5ef21",
+      "title": "Salt River Salt Deposits in Salt River, Northwest Territories",
+      "source": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/places/salt-river-salt-deposits",
+      "publishedAt": "2026-12-30T21:46:00.000Z",
+      "fetchedAt": "2027-01-01T05:35:39.028Z",
+      "summary": "The documentation of these salt deposits is often associated with John Franklin, but the first European recordings were by Alexander",
+      "content": "The documentation of these salt deposits is often associated with John Franklin, but the first European recordings were by Alexander",
+      "truncated": true,
+      "genre": "living",
+      "summaryJa": [
+        "記事は、この塩の鉱床の最初のヨーロッパ人による記録は1789年のAlexander Mackenzieで、1790年にPhilip TurnorとPeter Fidlerが続いたと述べている。",
+        "記事は、Dene族がYellowknifeから200マイル移動して塩を集め、さらに400マイル超北のContwoyto Lakeへ運びInuitと交易したと伝えている。"
+      ],
+      "titleJa": "ノースウェストテリトリーのソルトリバーにある岩塩鉱床"
+    },
+    {
       "id": "dd881ea9-de7d-487a-8d78-4823c1605b29",
       "title": "The five major events that shaped the game industry in 2026",
       "source": "Game Developer",
@@ -2717,6 +2746,15 @@
   ],
   "jobs": [
     {
+      "id": "08094395-326f-4c78-a7e7-4f0eae78fde8",
+      "topic": "「Salt River Salt Deposits in Salt River, Northwest Territories」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
+      "status": "succeeded",
+      "stage": "export",
+      "error": null,
+      "queue": "done",
+      "createdAt": "2027-01-01T05:35:39.864Z"
+    },
+    {
       "id": "d504d64a-b568-431f-acf2-3e4dd6b56c88",
       "topic": "「The five major events that shaped the game industry in 2026」を手掛かりに、資料の具体的な内容から何が分かり、どの条件では別の説明が成り立つか。",
       "status": "succeeded",
@@ -3749,8 +3787,8 @@
     },
     "timezone": "Asia/Tokyo",
     "state": "active",
-    "nextRunAt": "2026-12-30T21:00:00.000Z",
-    "lastRunAt": "2026-12-30T01:36:33.104Z",
+    "nextRunAt": "2027-01-01T06:00:00.000Z",
+    "lastRunAt": "2027-01-01T05:34:51.498Z",
     "days": [
       {
         "day": "2026-12-23@06:00",
@@ -5109,122 +5147,193 @@
       {
         "day": "2026-12-31@06:00",
         "dueAt": "2026-12-30T21:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@09:00",
         "dueAt": "2026-12-31T00:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@12:00",
         "dueAt": "2026-12-31T03:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@15:00",
         "dueAt": "2026-12-31T06:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@18:00",
         "dueAt": "2026-12-31T09:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@20:00",
         "dueAt": "2026-12-31T11:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2026-12-31@22:00",
         "dueAt": "2026-12-31T13:00:00.000Z",
-        "state": "pending",
+        "state": "missed",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2027-01-01@06:00",
         "dueAt": "2026-12-31T21:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2027-01-01@09:00",
         "dueAt": "2027-01-01T00:00:00.000Z",
-        "state": "pending",
+        "state": "superseded",
         "sourceFailures": 0,
         "success": 0,
         "failed": 0,
         "pending": 0,
         "startedAt": null,
-        "finishedAt": null,
+        "finishedAt": "2027-01-01T05:34:51.498Z",
         "articles": []
       },
       {
         "day": "2027-01-01@12:00",
         "dueAt": "2027-01-01T03:00:00.000Z",
-        "state": "pending",
+        "state": "succeeded",
         "sourceFailures": 0,
-        "success": 0,
+        "success": 1,
         "failed": 0,
         "pending": 0,
-        "startedAt": null,
-        "finishedAt": null,
-        "articles": []
+        "startedAt": "2027-01-01T05:34:51.498Z",
+        "finishedAt": "2027-01-01T05:38:35.694Z",
+        "articles": [
+          {
+            "jobId": "08094395-326f-4c78-a7e7-4f0eae78fde8",
+            "genre": "living",
+            "title": "Salt River Salt Deposits in Salt River, Northwest Territories",
+            "status": "succeeded",
+            "queue": "done",
+            "error": null,
+            "attempts": 1,
+            "nextAttemptAt": "2027-01-01T05:35:39.864Z",
+            "model": {
+              "requested": "claude-code/sonnet",
+              "used": "claude-code/sonnet",
+              "elapsedMs": 174139,
+              "error": null,
+              "status": "succeeded",
+              "responseReceived": true,
+              "method": "model",
+              "timings": {
+                "retrievalMs": 180,
+                "summaryMs": 0,
+                "generationMs": 172350,
+                "validationMs": 84
+              },
+              "calls": [
+                {
+                  "phase": "analysis",
+                  "model": "sonnet",
+                  "promptVersion": 35,
+                  "promptHash": "a0c5d74092332cc52558f5e701ec20f183a30274ef3293c43e9f72d32f7b34cd",
+                  "inputCharacters": 19272,
+                  "outputCharacters": 5992,
+                  "elapsedMs": 88829,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.3,
+                    "num_ctx": 10240,
+                    "num_predict": 4000
+                  },
+                  "thinking": true,
+                  "promptTokens": 18668,
+                  "outputTokens": 11137,
+                  "transport": "claude-code"
+                },
+                {
+                  "phase": "summary",
+                  "model": "gemma4:e4b",
+                  "promptVersion": 35,
+                  "promptHash": "526753c2244ef3a77ff10b33bb330bcbe13b10b1970f78caf56feed59acc8ebf",
+                  "inputCharacters": 1589,
+                  "outputCharacters": 815,
+                  "elapsedMs": 82426,
+                  "attempts": 1,
+                  "status": "succeeded",
+                  "options": {
+                    "temperature": 0.1,
+                    "num_ctx": 4096,
+                    "num_predict": 1400
+                  },
+                  "thinking": false,
+                  "transport": "ollama-translation",
+                  "promptTokens": 441,
+                  "outputTokens": 437,
+                  "totalMs": 82415.3188,
+                  "loadMs": 35937.7121,
+                  "evaluationMs": 44115.033
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "day": "2027-01-01@15:00",
@@ -5693,16 +5802,184 @@
         "startedAt": null,
         "finishedAt": null,
         "articles": []
+      },
+      {
+        "day": "2027-01-07@06:00",
+        "dueAt": "2027-01-06T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@09:00",
+        "dueAt": "2027-01-07T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@12:00",
+        "dueAt": "2027-01-07T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@15:00",
+        "dueAt": "2027-01-07T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@18:00",
+        "dueAt": "2027-01-07T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@20:00",
+        "dueAt": "2027-01-07T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-07@22:00",
+        "dueAt": "2027-01-07T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@06:00",
+        "dueAt": "2027-01-07T21:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@09:00",
+        "dueAt": "2027-01-08T00:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@12:00",
+        "dueAt": "2027-01-08T03:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@15:00",
+        "dueAt": "2027-01-08T06:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@18:00",
+        "dueAt": "2027-01-08T09:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@20:00",
+        "dueAt": "2027-01-08T11:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
+      },
+      {
+        "day": "2027-01-08@22:00",
+        "dueAt": "2027-01-08T13:00:00.000Z",
+        "state": "pending",
+        "sourceFailures": 0,
+        "success": 0,
+        "failed": 0,
+        "pending": 0,
+        "startedAt": null,
+        "finishedAt": null,
+        "articles": []
       }
     ]
   },
   "research": {
-    "openInquiries": 31,
+    "openInquiries": 34,
     "exhaustedInquiries": 88,
     "interestScores": [
       {
         "genre": "science",
-        "score": 76
+        "score": 71
       },
       {
         "genre": "games",
@@ -5713,48 +5990,44 @@
         "score": 56
       },
       {
+        "genre": "living",
+        "score": 51
+      },
+      {
         "genre": "arts",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "city",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "history",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "letters",
-        "score": 50
-      },
-      {
-        "genre": "living",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "mind",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "philosophy",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "society",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "space",
-        "score": 50
+        "score": 45
       },
       {
         "genre": "economy",
-        "score": 32
-      },
-      {
-        "genre": "ai",
-        "score": 19.5
+        "score": 27
       },
       {
         "genre": "world",
@@ -5763,6 +6036,10 @@
       {
         "genre": "environment",
         "score": 16
+      },
+      {
+        "genre": "ai",
+        "score": 14.5
       },
       {
         "genre": "culture",
@@ -5776,26 +6053,6 @@
     "themes": [
       {
         "label": "jaxa",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "株式会社",
-        "score": 36,
-        "observations": 1
-      },
-      {
-        "label": "coalsack",
-        "score": 31,
-        "observations": 1
-      },
-      {
-        "label": "nebula",
-        "score": 31,
-        "observations": 1
-      },
-      {
-        "label": "northern",
         "score": 31,
         "observations": 1
       },
@@ -5805,17 +6062,7 @@
         "observations": 1
       },
       {
-        "label": "perseverance",
-        "score": 31,
-        "observations": 1
-      },
-      {
         "label": "pinhole",
-        "score": 31,
-        "observations": 1
-      },
-      {
-        "label": "scientists",
         "score": 31,
         "observations": 1
       },
@@ -5825,13 +6072,43 @@
         "observations": 1
       },
       {
-        "label": "thirty",
+        "label": "データ",
         "score": 31,
         "observations": 1
       },
       {
-        "label": "データ",
+        "label": "地球",
         "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "株式会社",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "観測",
+        "score": 31,
+        "observations": 1
+      },
+      {
+        "label": "coalsack",
+        "score": 26,
+        "observations": 1
+      },
+      {
+        "label": "nebula",
+        "score": 26,
+        "observations": 1
+      },
+      {
+        "label": "northern",
+        "score": 26,
+        "observations": 1
+      },
+      {
+        "label": "perseverance",
+        "score": 26,
         "observations": 1
       }
     ],
@@ -5839,8 +6116,13 @@
       "sources": [
         {
           "id": "quanta-science",
-          "score": 76,
+          "score": 71,
           "candidateLimit": 9
+        },
+        {
+          "id": "4gamer",
+          "score": 68,
+          "candidateLimit": 8
         },
         {
           "id": "electrek",
@@ -5848,25 +6130,20 @@
           "candidateLimit": 7
         },
         {
-          "id": "gamedeveloper",
-          "score": 62,
-          "candidateLimit": 8
-        },
-        {
-          "id": "dezeen",
-          "score": 50,
-          "candidateLimit": 7
+          "id": "atlasobscura",
+          "score": 45,
+          "candidateLimit": 6
         }
       ]
     }
   },
   "archive": {
-    "saved": 110,
-    "selected": 110,
+    "saved": 111,
+    "selected": 111,
     "excluded": {}
   },
   "system": {
-    "readAt": "2026-12-30T01:40:49.438Z",
+    "readAt": "2027-01-01T05:38:35.027Z",
     "supervisorActive": false,
     "pollSeconds": 60,
     "maxJobsPerCycle": 3,
